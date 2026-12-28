@@ -1,0 +1,2697 @@
+{
+  "about": "What our iPhone and Android kits draw. Generated, not edited by hand. String keys only, never a reader’s words. A release build refuses while any value is marked awaiting-owner.",
+  "parityVersion": 1,
+  "sources": {
+    "cases.json": "dd546724a049a307922358b32415590d0f12eb259ac4c52a4835df71b3f831cd",
+    "app-words.json": "067924ac59118e1c047bc7f9b5b4203ba1c1835165bee2b386abad126dbb5610",
+    "layout.ts": "1bb975602bb9495dfc9c03ea9b35f8c17c4b48bbd351fb67ed64e017ffa34128"
+  },
+  "words": {
+    "status": "approved",
+    "ledger": "app-banner.words"
+  },
+  "approved": {
+    "cookie-banner.card.middle": "NG",
+    "cookie-banner.buttons": "glass",
+    "cookie-banner.first.links": "choose policy",
+    "cookie-banner.policy.desktop": "after the text",
+    "cookie-banner.ground": "auto"
+  },
+  "gaps": [
+    {
+      "id": "cookie-banner.ground",
+      "value": "auto",
+      "ios": "Light and dark from the member are followed. On auto, the phone's dark setting, or the app's own (overrideUserInterfaceStyle), picks the dark card. There is no page behind to read.",
+      "android": "Light and dark from the member are followed. On auto, the night setting of the screen the card is on picks the dark card, one the app set for that screen included. There is no page behind to read.",
+      "status": "approved"
+    }
+  ],
+  "vars": {
+    "g": [
+      "groundLight",
+      "groundDark"
+    ],
+    "k": [
+      "inkLight",
+      "inkDark"
+    ],
+    "fg": [
+      "textLight",
+      "textDark"
+    ],
+    "inv": [
+      "invertLight",
+      "invertDark"
+    ],
+    "rim": [
+      "rimLight",
+      "rimDark"
+    ],
+    "edge": [
+      "edgeLight",
+      "edgeDark"
+    ],
+    "low": [
+      "lowLight",
+      "lowDark"
+    ],
+    "sheen": [
+      "sheenLight",
+      "sheenDark"
+    ],
+    "btn": [
+      "buttonFillLight",
+      "buttonFillDark"
+    ],
+    "ring": [
+      "outlineLight",
+      "outlineDark"
+    ],
+    "a": [
+      "tintLight",
+      "tintDark"
+    ]
+  },
+  "choicesVars": {
+    "a": [
+      "choicesTintLight",
+      "choicesTintDark"
+    ]
+  },
+  "look": {
+    "cardWidth": {
+      "css": "600px",
+      "read": {
+        "t": "px",
+        "v": 600
+      },
+      "kind": "ledger",
+      "ledger": "cookie-banner.card.width",
+      "value": 600,
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "cardBottom": {
+      "css": "24px",
+      "read": {
+        "t": "px",
+        "v": 24
+      },
+      "kind": "ledger",
+      "ledger": "cookie-banner.card.bottom",
+      "value": 24,
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "cardRadius": {
+      "css": "28px",
+      "read": {
+        "t": "px",
+        "v": 28
+      },
+      "kind": "ledger",
+      "ledger": "cookie-banner.card.radius",
+      "value": 28,
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "tintLight": {
+      "css": ".68",
+      "read": {
+        "t": "num",
+        "v": 0.68
+      },
+      "kind": "ledger",
+      "ledger": "cookie-banner.card.tint.light",
+      "value": 0.68,
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "nearest",
+        "how": "The light card is solid (1): Android draws no blur behind a view inside the app's window, and the website's own answer where it can't blur is the solid ground.",
+        "value": {
+          "t": "num",
+          "v": 1
+        }
+      },
+      "status": "approved"
+    },
+    "tintDark": {
+      "css": ".68",
+      "read": {
+        "t": "num",
+        "v": 0.68
+      },
+      "kind": "ledger",
+      "ledger": "cookie-banner.card.tint.dark",
+      "value": 0.68,
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "nearest",
+        "how": "The dark card is solid (1), for the same reason.",
+        "value": {
+          "t": "num",
+          "v": 1
+        }
+      },
+      "status": "approved"
+    },
+    "glassBlur": {
+      "css": "18px",
+      "read": {
+        "t": "px",
+        "v": 18
+      },
+      "kind": "ledger",
+      "ledger": "cookie-banner.glass.blur",
+      "value": 18,
+      "ios": {
+        "draws": "nearest",
+        "how": "The system's thinnest material behind the tint (UIBlurEffect .systemUltraThinMaterial, its light or dark variant). Its blur radius is the system's own and can't be set to 18.",
+        "value": {
+          "t": "material",
+          "v": "systemUltraThinMaterial"
+        }
+      },
+      "android": {
+        "draws": "nearest",
+        "how": "No blur. Android 12 and later blur only across windows, the phone may turn it off, and Android 8 to 11 draw none; the card stays in the app's own window.",
+        "value": {
+          "t": "px",
+          "v": 0
+        }
+      },
+      "status": "approved"
+    },
+    "glassColour": {
+      "css": "3",
+      "read": {
+        "t": "num",
+        "v": 3
+      },
+      "kind": "ledger",
+      "ledger": "cookie-banner.glass.colour",
+      "value": 3,
+      "ios": {
+        "draws": "nearest",
+        "how": "The same material's own vibrancy. A saturation of 3 can't be set on a system material.",
+        "value": {
+          "t": "material",
+          "v": "systemUltraThinMaterial"
+        }
+      },
+      "android": {
+        "draws": "nearest",
+        "how": "No saturation, with no blur to saturate.",
+        "value": {
+          "t": "num",
+          "v": 1
+        }
+      },
+      "status": "approved"
+    },
+    "outlineLight": {
+      "css": ".4",
+      "read": {
+        "t": "num",
+        "v": 0.4
+      },
+      "kind": "ledger",
+      "ledger": "cookie-banner.buttons.outline.light",
+      "value": 0.4,
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "outlineDark": {
+      "css": ".45",
+      "read": {
+        "t": "num",
+        "v": 0.45
+      },
+      "kind": "ledger",
+      "ledger": "cookie-banner.buttons.outline.dark",
+      "value": 0.45,
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "cardMaxHeight": {
+      "css": "calc(100vh - 48px)",
+      "read": {
+        "t": "viewportLess",
+        "v": 48
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "cardPadding": {
+      "css": "12px 24px 6px",
+      "read": {
+        "t": "box",
+        "v": [
+          12,
+          24,
+          6,
+          24
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "sheen": {
+      "css": "linear-gradient(175deg,rgba(255,255,255,var(--sheen)),transparent 42%)",
+      "read": {
+        "t": "gradient",
+        "angle": 175,
+        "stops": [
+          {
+            "colour": {
+              "t": "colour",
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "alphaVar": "sheen"
+            },
+            "at": null
+          },
+          {
+            "colour": {
+              "t": "colour",
+              "rgb": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 0
+            },
+            "at": 42
+          }
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "cardShadow": {
+      "css": "inset 0 1px 0 var(--rim),inset 0 -1px 0 var(--low),inset 0 0 0 1px var(--low),inset 0 0 14px 0 var(--low),0 0 0 1px var(--edge),0 20px 50px -10px rgba(0,0,0,.3),0 3px 10px rgba(0,0,0,.09)",
+      "read": {
+        "t": "shadows",
+        "v": [
+          {
+            "inset": true,
+            "x": 0,
+            "y": 1,
+            "blur": 0,
+            "spread": 0,
+            "colour": {
+              "t": "colour",
+              "colourVar": "rim"
+            }
+          },
+          {
+            "inset": true,
+            "x": 0,
+            "y": -1,
+            "blur": 0,
+            "spread": 0,
+            "colour": {
+              "t": "colour",
+              "colourVar": "low"
+            }
+          },
+          {
+            "inset": true,
+            "x": 0,
+            "y": 0,
+            "blur": 0,
+            "spread": 1,
+            "colour": {
+              "t": "colour",
+              "colourVar": "low"
+            }
+          },
+          {
+            "inset": true,
+            "x": 0,
+            "y": 0,
+            "blur": 14,
+            "spread": 0,
+            "colour": {
+              "t": "colour",
+              "colourVar": "low"
+            }
+          },
+          {
+            "inset": false,
+            "x": 0,
+            "y": 0,
+            "blur": 0,
+            "spread": 1,
+            "colour": {
+              "t": "colour",
+              "colourVar": "edge"
+            }
+          },
+          {
+            "inset": false,
+            "x": 0,
+            "y": 20,
+            "blur": 50,
+            "spread": -10,
+            "colour": {
+              "t": "colour",
+              "rgb": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 0.3
+            }
+          },
+          {
+            "inset": false,
+            "x": 0,
+            "y": 3,
+            "blur": 10,
+            "spread": 0,
+            "colour": {
+              "t": "colour",
+              "rgb": [
+                0,
+                0,
+                0
+              ],
+              "alpha": 0.09
+            }
+          }
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "nearest",
+        "how": "The two outer shadows as SwiftUI shadows (0 20 blur 50 at .3, 0 3 blur 10 at .09; a spread of -10 can't be drawn) and the rims as hairline strokes: the top rim, the edge and the inner glow's line. The 14 px inner glow is not drawn.",
+        "value": {
+          "t": "shadows-nearest",
+          "shadows": [
+            {
+              "y": 20,
+              "blur": 50,
+              "alpha": 0.3
+            },
+            {
+              "y": 3,
+              "blur": 10,
+              "alpha": 0.09
+            }
+          ],
+          "strokes": [
+            "rim",
+            "edge",
+            "low"
+          ]
+        }
+      },
+      "android": {
+        "draws": "nearest",
+        "how": "The rims as 1 dp strokes (the top rim, the edge, the inner glow's line) and the outer shadow as the view's elevation (24 dp), whose colour and spread are the system's. The 14 px inner glow is not drawn.",
+        "value": {
+          "t": "shadows-nearest",
+          "elevation": 24,
+          "strokes": [
+            "rim",
+            "edge",
+            "low"
+          ]
+        }
+      },
+      "status": "approved"
+    },
+    "opaqueGround": {
+      "css": "rgb(var(--g))",
+      "read": {
+        "t": "colour",
+        "rgbVar": "g",
+        "alpha": 1
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "entranceTime": {
+      "css": ".18s",
+      "read": {
+        "t": "s",
+        "v": 0.18
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "entranceEasing": {
+      "css": "ease-out",
+      "read": {
+        "t": "ease",
+        "v": "ease-out",
+        "bezier": [
+          0,
+          0,
+          0.58,
+          1
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "entranceFrom": {
+      "css": "0",
+      "read": {
+        "t": "num",
+        "v": 0
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "entranceTo": {
+      "css": "1",
+      "read": {
+        "t": "num",
+        "v": 1
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "groundLight": {
+      "css": "255,255,255",
+      "read": {
+        "t": "rgb",
+        "v": [
+          255,
+          255,
+          255
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "inkLight": {
+      "css": "11,11,13",
+      "read": {
+        "t": "rgb",
+        "v": [
+          11,
+          11,
+          13
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "textLight": {
+      "css": "#0b0b0d",
+      "read": {
+        "t": "colour",
+        "rgb": [
+          11,
+          11,
+          13
+        ],
+        "alpha": 1
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "invertLight": {
+      "css": "#fff",
+      "read": {
+        "t": "colour",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "alpha": 1
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "rimLight": {
+      "css": "rgba(255,255,255,.95)",
+      "read": {
+        "t": "colour",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "alpha": 0.95
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "edgeLight": {
+      "css": "rgba(0,0,0,.16)",
+      "read": {
+        "t": "colour",
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "alpha": 0.16
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "lowLight": {
+      "css": "rgba(255,255,255,.7)",
+      "read": {
+        "t": "colour",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "alpha": 0.7
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "sheenLight": {
+      "css": ".28",
+      "read": {
+        "t": "num",
+        "v": 0.28
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "buttonFillLight": {
+      "css": "rgba(255,255,255,.35)",
+      "read": {
+        "t": "colour",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "alpha": 0.35
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "groundDark": {
+      "css": "20,20,24",
+      "read": {
+        "t": "rgb",
+        "v": [
+          20,
+          20,
+          24
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "inkDark": {
+      "css": "255,255,255",
+      "read": {
+        "t": "rgb",
+        "v": [
+          255,
+          255,
+          255
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "textDark": {
+      "css": "#fff",
+      "read": {
+        "t": "colour",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "alpha": 1
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "invertDark": {
+      "css": "#0b0b0d",
+      "read": {
+        "t": "colour",
+        "rgb": [
+          11,
+          11,
+          13
+        ],
+        "alpha": 1
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "rimDark": {
+      "css": "rgba(255,255,255,.5)",
+      "read": {
+        "t": "colour",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "alpha": 0.5
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "edgeDark": {
+      "css": "rgba(255,255,255,.2)",
+      "read": {
+        "t": "colour",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "alpha": 0.2
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "lowDark": {
+      "css": "rgba(255,255,255,.12)",
+      "read": {
+        "t": "colour",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "alpha": 0.12
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "sheenDark": {
+      "css": ".07",
+      "read": {
+        "t": "num",
+        "v": 0.07
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "buttonFillDark": {
+      "css": "rgba(255,255,255,.07)",
+      "read": {
+        "t": "colour",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "alpha": 0.07
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "textSize": {
+      "css": "clamp(15px,1em,18px)",
+      "read": {
+        "t": "clamp",
+        "min": 15,
+        "em": 1,
+        "max": 18
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "platform",
+        "how": "The system body font at the app's text size: 17 pt at the default size (inside the website's 15 to 18), and up to the largest accessibility sizes.",
+        "value": {
+          "t": "px",
+          "v": 17
+        }
+      },
+      "android": {
+        "draws": "platform",
+        "how": "The system font at 16 sp, scaled by the phone's font size: 16 at the default (inside the website's 15 to 18), 32 at font scale 2.0.",
+        "value": {
+          "t": "px",
+          "v": 16
+        }
+      },
+      "status": "approved"
+    },
+    "textLeading": {
+      "css": "1.45",
+      "read": {
+        "t": "num",
+        "v": 1.45
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "titleSize": {
+      "css": "1.1em",
+      "read": {
+        "t": "em",
+        "v": 1.1
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "titleWeight": {
+      "css": "650",
+      "read": {
+        "t": "num",
+        "v": 650
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "nearest",
+        "how": "Semibold (600): the system font has no 650.",
+        "value": {
+          "t": "num",
+          "v": 600
+        }
+      },
+      "android": {
+        "draws": "nearest",
+        "how": "600 on Android 9 and later (the system font has no 650); medium (500) on Android 8, which can't set a weight.",
+        "value": {
+          "t": "num",
+          "v": 600
+        }
+      },
+      "status": "approved"
+    },
+    "titleLeading": {
+      "css": "1.3",
+      "read": {
+        "t": "num",
+        "v": 1.3
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "titlePadding": {
+      "css": "8px 0",
+      "read": {
+        "t": "box",
+        "v": [
+          8,
+          0,
+          8,
+          0
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "paragraphGap": {
+      "css": "8px",
+      "read": {
+        "t": "px",
+        "v": 8
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "smallSize": {
+      "css": ".86em",
+      "read": {
+        "t": "em",
+        "v": 0.86
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "smallLinkSize": {
+      "css": "1em",
+      "read": {
+        "t": "em",
+        "v": 1
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "smallGap": {
+      "css": "3px",
+      "read": {
+        "t": "px",
+        "v": 3
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "idGap": {
+      "css": "8px",
+      "read": {
+        "t": "px",
+        "v": 8
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "topGap": {
+      "css": "0 16px",
+      "read": {
+        "t": "box",
+        "v": [
+          0,
+          16,
+          0,
+          16
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "firstPaddingTop": {
+      "css": "20px",
+      "read": {
+        "t": "px",
+        "v": 20
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "firstPaddingBottom": {
+      "css": "24px",
+      "read": {
+        "t": "px",
+        "v": 24
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "inlineLinkMargin": {
+      "css": "-8px 0",
+      "read": {
+        "t": "box",
+        "v": [
+          -8,
+          0,
+          -8,
+          0
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "platform",
+        "how": "A link inside a sentence is part of the sentence's text; VoiceOver reaches it as a link. Its tap area is its own words, not stretched over the lines around it.",
+        "value": {
+          "t": "box",
+          "v": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "android": {
+        "draws": "platform",
+        "how": "A link inside a sentence is part of the sentence's text; TalkBack reaches it as a link. Its tap area is its own words.",
+        "value": {
+          "t": "box",
+          "v": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "status": "approved"
+    },
+    "inlineLinkPadding": {
+      "css": "8px 0",
+      "read": {
+        "t": "box",
+        "v": [
+          8,
+          0,
+          8,
+          0
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "platform",
+        "how": "As above: no padding is drawn around a link inside a sentence.",
+        "value": {
+          "t": "box",
+          "v": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "android": {
+        "draws": "platform",
+        "how": "As above: no padding is drawn around a link inside a sentence.",
+        "value": {
+          "t": "box",
+          "v": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "status": "approved"
+    },
+    "inlineLinkSize": {
+      "css": "1em",
+      "read": {
+        "t": "em",
+        "v": 1
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "underline": {
+      "css": "rgba(var(--k),.7)",
+      "read": {
+        "t": "colour",
+        "rgbVar": "k",
+        "alpha": 0.7
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "nearest",
+        "how": "The underline in the text's own colour: Android 8 and 9 can't colour an underline apart from its words.",
+        "value": {
+          "t": "colour",
+          "rgbVar": "k",
+          "alpha": 1
+        }
+      },
+      "status": "approved"
+    },
+    "underlineOffset": {
+      "css": "3px",
+      "read": {
+        "t": "px",
+        "v": 3
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "nearest",
+        "how": "The system's own underline position: iOS 15 can't set the distance.",
+        "value": {
+          "t": "px",
+          "v": 0
+        }
+      },
+      "android": {
+        "draws": "nearest",
+        "how": "The system's own underline position.",
+        "value": {
+          "t": "px",
+          "v": 0
+        }
+      },
+      "status": "approved"
+    },
+    "policyLow": {
+      "css": "-1px",
+      "read": {
+        "t": "px",
+        "v": -1
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "nearest",
+        "how": "Applied through the policy rule itself: where the policy link starts a line under the settings link, it is drawn as its own line 28 pt below that link's top, so the margin is not drawn.",
+        "value": {
+          "t": "px",
+          "v": 0
+        }
+      },
+      "android": {
+        "draws": "nearest",
+        "how": "Applied through the policy rule itself, as on iPhone: the policy link's own line stands 28 dp below the settings link's top where it wraps.",
+        "value": {
+          "t": "px",
+          "v": 0
+        }
+      },
+      "status": "approved"
+    },
+    "iconAlign": {
+      "css": "-1px",
+      "read": {
+        "t": "px",
+        "v": -1
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "iconGap": {
+      "css": "9px",
+      "read": {
+        "t": "px",
+        "v": 9
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "rowGap": {
+      "css": "10px",
+      "read": {
+        "t": "px",
+        "v": 10
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "rowMargin": {
+      "css": "14px 0 0",
+      "read": {
+        "t": "box",
+        "v": [
+          14,
+          0,
+          0,
+          0
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "buttonHeight": {
+      "css": "46px",
+      "read": {
+        "t": "px",
+        "v": 46
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "platform",
+        "how": "48 dp, Android's least tap size, where the website draws 46.",
+        "value": {
+          "t": "px",
+          "v": 48
+        }
+      },
+      "status": "approved"
+    },
+    "buttonPadding": {
+      "css": "10px 18px",
+      "read": {
+        "t": "box",
+        "v": [
+          10,
+          18,
+          10,
+          18
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "buttonRadius": {
+      "css": "23px",
+      "read": {
+        "t": "px",
+        "v": 23
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "buttonOutline": {
+      "css": "inset 0 0 0 1.5px rgba(var(--k),var(--ring))",
+      "read": {
+        "t": "shadows",
+        "v": [
+          {
+            "inset": true,
+            "x": 0,
+            "y": 0,
+            "blur": 0,
+            "spread": 1.5,
+            "colour": {
+              "t": "colour",
+              "rgbVar": "k",
+              "alphaVar": "ring"
+            }
+          }
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "buttonWeight": {
+      "css": "600",
+      "read": {
+        "t": "num",
+        "v": 600
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "nearest",
+        "how": "600 on Android 9 and later, exactly; medium (500) on Android 8, which can't set a weight.",
+        "value": {
+          "t": "num",
+          "v": 600
+        }
+      },
+      "status": "approved"
+    },
+    "wideMargin": {
+      "css": "12px 0 14px",
+      "read": {
+        "t": "box",
+        "v": [
+          12,
+          0,
+          14,
+          0
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "linksGap": {
+      "css": "0 16px",
+      "read": {
+        "t": "box",
+        "v": [
+          0,
+          16,
+          0,
+          16
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "linkHeight": {
+      "css": "44px",
+      "read": {
+        "t": "px",
+        "v": 44
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "platform",
+        "how": "48 dp, Android's least tap size, where the website draws 44.",
+        "value": {
+          "t": "px",
+          "v": 48
+        }
+      },
+      "status": "approved"
+    },
+    "linkSize": {
+      "css": ".9em",
+      "read": {
+        "t": "em",
+        "v": 0.9
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "choicesTintLight": {
+      "css": ".86",
+      "read": {
+        "t": "num",
+        "v": 0.86
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "nearest",
+        "how": "The choices window is solid (1), for the same reason.",
+        "value": {
+          "t": "num",
+          "v": 1
+        }
+      },
+      "status": "approved"
+    },
+    "choicesTintDark": {
+      "css": ".84",
+      "read": {
+        "t": "num",
+        "v": 0.84
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "nearest",
+        "how": "The choices window is solid (1), for the same reason.",
+        "value": {
+          "t": "num",
+          "v": 1
+        }
+      },
+      "status": "approved"
+    },
+    "choicesPaddingTop": {
+      "css": "16px",
+      "read": {
+        "t": "px",
+        "v": 16
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "backdrop": {
+      "css": "rgba(0,0,0,.28)",
+      "read": {
+        "t": "colour",
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "alpha": 0.28
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "closeSize": {
+      "css": "44px",
+      "read": {
+        "t": "px",
+        "v": 44
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "platform",
+        "how": "48 dp, Android's least tap size, where the website draws 44.",
+        "value": {
+          "t": "px",
+          "v": 48
+        }
+      },
+      "status": "approved"
+    },
+    "closeMargin": {
+      "css": "-4px -12px -4px 0",
+      "read": {
+        "t": "box",
+        "v": [
+          -4,
+          -12,
+          -4,
+          0
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "closeRadius": {
+      "css": "22px",
+      "read": {
+        "t": "px",
+        "v": 22
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "closeGlyph": {
+      "css": "22px",
+      "read": {
+        "t": "px",
+        "v": 22
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "closeLeading": {
+      "css": "1",
+      "read": {
+        "t": "num",
+        "v": 1
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "choicesRowMargin": {
+      "css": "10px 0 6px",
+      "read": {
+        "t": "box",
+        "v": [
+          10,
+          0,
+          6,
+          0
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "introGap": {
+      "css": "10px",
+      "read": {
+        "t": "px",
+        "v": 10
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "purposeRule": {
+      "css": "1px solid rgba(var(--k),.2)",
+      "read": {
+        "t": "border",
+        "width": 1,
+        "colour": {
+          "t": "colour",
+          "rgbVar": "k",
+          "alpha": 0.2
+        }
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "purposePadding": {
+      "css": "6px 0 12px",
+      "read": {
+        "t": "box",
+        "v": [
+          6,
+          0,
+          12,
+          0
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "labelGap": {
+      "css": "14px",
+      "read": {
+        "t": "px",
+        "v": 14
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "labelHeight": {
+      "css": "44px",
+      "read": {
+        "t": "px",
+        "v": 44
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "platform",
+        "how": "48 dp, Android's least tap size, where the website draws 44.",
+        "value": {
+          "t": "px",
+          "v": 48
+        }
+      },
+      "status": "approved"
+    },
+    "labelWeight": {
+      "css": "650",
+      "read": {
+        "t": "num",
+        "v": 650
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "nearest",
+        "how": "Semibold (600): the system font has no 650.",
+        "value": {
+          "t": "num",
+          "v": 600
+        }
+      },
+      "android": {
+        "draws": "nearest",
+        "how": "600 on Android 9 and later; medium (500) on Android 8.",
+        "value": {
+          "t": "num",
+          "v": 600
+        }
+      },
+      "status": "approved"
+    },
+    "switchWidth": {
+      "css": "50px",
+      "read": {
+        "t": "px",
+        "v": 50
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "switchHeight": {
+      "css": "30px",
+      "read": {
+        "t": "px",
+        "v": 30
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "switchRadius": {
+      "css": "15px",
+      "read": {
+        "t": "px",
+        "v": 15
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "switchOutline": {
+      "css": "inset 0 0 0 2px rgba(var(--k),.65)",
+      "read": {
+        "t": "shadows",
+        "v": [
+          {
+            "inset": true,
+            "x": 0,
+            "y": 0,
+            "blur": 0,
+            "spread": 2,
+            "colour": {
+              "t": "colour",
+              "rgbVar": "k",
+              "alpha": 0.65
+            }
+          }
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "knobInset": {
+      "css": "6px",
+      "read": {
+        "t": "px",
+        "v": 6
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "knobSize": {
+      "css": "18px",
+      "read": {
+        "t": "px",
+        "v": 18
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "knobRadius": {
+      "css": "50%",
+      "read": {
+        "t": "pct",
+        "v": 50
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "knobOffOpacity": {
+      "css": ".75",
+      "read": {
+        "t": "num",
+        "v": 0.75
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "knobOn": {
+      "css": "26px",
+      "read": {
+        "t": "px",
+        "v": 26
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "knobOnOpacity": {
+      "css": "1",
+      "read": {
+        "t": "num",
+        "v": 1
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "switchDisabled": {
+      "css": ".5",
+      "read": {
+        "t": "num",
+        "v": 0.5
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "focusRing": {
+      "css": "2px solid var(--fg)",
+      "read": {
+        "t": "border",
+        "width": 2,
+        "colour": {
+          "t": "colour",
+          "colourVar": "fg"
+        }
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "platform",
+        "how": "The system's own focus ring for a hardware keyboard.",
+        "value": {
+          "t": "system",
+          "v": "focus"
+        }
+      },
+      "android": {
+        "draws": "platform",
+        "how": "The system's own focus highlight for a hardware keyboard.",
+        "value": {
+          "t": "system",
+          "v": "focus"
+        }
+      },
+      "status": "approved"
+    },
+    "focusOffset": {
+      "css": "2px",
+      "read": {
+        "t": "px",
+        "v": 2
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "platform",
+        "how": "The system's own focus ring.",
+        "value": {
+          "t": "system",
+          "v": "focus"
+        }
+      },
+      "android": {
+        "draws": "platform",
+        "how": "The system's own focus highlight.",
+        "value": {
+          "t": "system",
+          "v": "focus"
+        }
+      },
+      "status": "approved"
+    },
+    "focusInset": {
+      "css": "-6px",
+      "read": {
+        "t": "px",
+        "v": -6
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "platform",
+        "how": "The system's own focus ring.",
+        "value": {
+          "t": "system",
+          "v": "focus"
+        }
+      },
+      "android": {
+        "draws": "platform",
+        "how": "The system's own focus highlight.",
+        "value": {
+          "t": "system",
+          "v": "focus"
+        }
+      },
+      "status": "approved"
+    },
+    "narrow": {
+      "css": "(max-width:640px)",
+      "read": {
+        "t": "media",
+        "maxWidth": 640
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "phoneBottom": {
+      "css": "10px",
+      "read": {
+        "t": "px",
+        "v": 10
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "phoneSides": {
+      "css": "20px",
+      "read": {
+        "t": "px",
+        "v": 20
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "phoneMaxHeight": {
+      "css": "calc(100vh - 20px)",
+      "read": {
+        "t": "viewportLess",
+        "v": 20
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "phonePadding": {
+      "css": "16px 18px 4px",
+      "read": {
+        "t": "box",
+        "v": [
+          16,
+          18,
+          4,
+          18
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "phoneLinksGap": {
+      "css": "0 14px",
+      "read": {
+        "t": "box",
+        "v": [
+          0,
+          14,
+          0,
+          14
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "phoneTitlePadding": {
+      "css": "0 0 6px",
+      "read": {
+        "t": "box",
+        "v": [
+          0,
+          0,
+          6,
+          0
+        ]
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "phoneChoicesPaddingTop": {
+      "css": "14px",
+      "read": {
+        "t": "px",
+        "v": 14
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "phoneFirstPadding": {
+      "css": "18px",
+      "read": {
+        "t": "px",
+        "v": 18
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "iconPaper": {
+      "css": "#fff",
+      "read": {
+        "t": "colour",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "alpha": 1
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "iconBlue": {
+      "css": "#0066ff",
+      "read": {
+        "t": "colour",
+        "rgb": [
+          0,
+          102,
+          255
+        ],
+        "alpha": 1
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "linkGap": {
+      "css": "  ",
+      "read": {
+        "t": "chars",
+        "v": "  ",
+        "count": 2
+      },
+      "kind": "ledger",
+      "ledger": "cookie-banner.first.links.gap",
+      "value": 2,
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "policyPhoneGap": {
+      "css": "28px",
+      "read": {
+        "t": "px",
+        "v": 28
+      },
+      "kind": "ledger",
+      "ledger": "cookie-banner.policy.phone-gap",
+      "value": 28,
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    },
+    "privacyChoicesIcon": {
+      "css": null,
+      "read": {
+        "t": "icon",
+        "shape": {
+          "width": 30,
+          "height": 14,
+          "rect": {
+            "x": 0.75,
+            "y": 0.75,
+            "width": 28.5,
+            "height": 12.5,
+            "rx": 6.25,
+            "strokeWidth": 1.5
+          },
+          "blue": "M7 0.75h10.5L13.5 13.25H7A6.25 6.25 0 0 1 7 0.75z",
+          "tick": "M5.2 7.1l1.9 1.9 3.4-3.7",
+          "cross": "M19.6 4.8l4.4 4.4M24 4.8l-4.4 4.4"
+        },
+        "paper": "iconPaper",
+        "blue": "iconBlue"
+      },
+      "kind": "unapproved",
+      "ios": {
+        "draws": "exact"
+      },
+      "android": {
+        "draws": "exact"
+      },
+      "status": "approved"
+    }
+  },
+  "screens": [
+    {
+      "id": "first",
+      "shown": "decideAsk says first",
+      "elements": [
+        {
+          "element": "title, for a screen reader only",
+          "keys": [
+            "title"
+          ],
+          "when": "always"
+        },
+        {
+          "element": "what runs without a question",
+          "keys": [
+            "notice.text",
+            "purpose.*",
+            "google",
+            "list.separator",
+            "list.and"
+          ],
+          "when": "running purposes"
+        },
+        {
+          "element": "the question",
+          "keys": [
+            "text.more | text",
+            "purpose.*",
+            "google",
+            "list.separator",
+            "list.and"
+          ],
+          "when": "always"
+        },
+        {
+          "element": "the withdrawal sentence, the settings link inside it",
+          "keys": [
+            "text.withdraw",
+            "privacyChoices | reopen"
+          ],
+          "when": "always",
+          "action": "choose"
+        },
+        {
+          "element": "the policy link, a sentence",
+          "keys": [
+            "policy",
+            "newTab"
+          ],
+          "when": "config.policyUrl"
+        },
+        {
+          "element": "the privacy signal’s line",
+          "keys": [
+            "gpcHonoured.sold | gpcHonoured"
+          ],
+          "when": "privacy signal"
+        },
+        {
+          "element": "button",
+          "keys": [
+            "rejectAll"
+          ],
+          "when": "always",
+          "action": "reject_all"
+        },
+        {
+          "element": "button",
+          "keys": [
+            "acceptAll"
+          ],
+          "when": "always",
+          "action": "accept_all"
+        }
+      ]
+    },
+    {
+      "id": "notice",
+      "shown": "decideAsk says notice",
+      "elements": [
+        {
+          "element": "the notice",
+          "keys": [
+            "notice.label",
+            "notice.text",
+            "purpose.*",
+            "google",
+            "list.separator",
+            "list.and"
+          ],
+          "when": "always"
+        },
+        {
+          "element": "that information may be sold",
+          "keys": [
+            "notice.sale"
+          ],
+          "when": "rule.texts === us && (config.purposes has marketing || config.measuringSold)"
+        },
+        {
+          "element": "Do Not Sell or Share, a sentence",
+          "keys": [
+            "doNotSell"
+          ],
+          "when": "rule.usLinks && config.ownReopenLink",
+          "action": "do-not-sell"
+        },
+        {
+          "element": "the policy link, a sentence",
+          "keys": [
+            "policy",
+            "newTab"
+          ],
+          "when": "config.policyUrl"
+        },
+        {
+          "element": "the privacy signal’s line",
+          "keys": [
+            "gpcHonoured.sold | gpcHonoured"
+          ],
+          "when": "privacy signal"
+        },
+        {
+          "element": "button",
+          "keys": [
+            "ok"
+          ],
+          "when": "always",
+          "action": "notice_ok"
+        },
+        {
+          "element": "button, with California’s icon under a US rule",
+          "keys": [
+            "privacyChoices"
+          ],
+          "when": "always",
+          "action": "choose"
+        }
+      ]
+    },
+    {
+      "id": "choices",
+      "shown": "a press of the settings link or button",
+      "elements": [
+        {
+          "element": "title",
+          "keys": [
+            "privacyChoices | reopen"
+          ],
+          "when": "always"
+        },
+        {
+          "element": "close",
+          "keys": [
+            "choices.close"
+          ],
+          "when": "always",
+          "action": "close"
+        },
+        {
+          "element": "the window’s first sentence",
+          "keys": [
+            "choices.intro",
+            "choices.change",
+            "privacyChoices | reopen"
+          ],
+          "when": "always"
+        },
+        {
+          "element": "Do Not Sell or Share, across the window",
+          "keys": [
+            "doNotSell"
+          ],
+          "when": "rule.usLinks",
+          "action": "do-not-sell-now"
+        },
+        {
+          "element": "the California line",
+          "keys": [
+            "limit.yes | limit.none | limit.unknown",
+            "limit.link",
+            "newTab"
+          ],
+          "when": "rule.usLinks"
+        },
+        {
+          "element": "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock",
+          "keys": [
+            "row.*.title",
+            "row.*.text",
+            "usedBy",
+            "gpcLocked"
+          ],
+          "when": "always"
+        },
+        {
+          "element": "the companies that receive data",
+          "keys": [
+            "recipients",
+            "list.separator",
+            "newTab"
+          ],
+          "when": "config.recipients"
+        },
+        {
+          "element": "where they may be",
+          "keys": [
+            "recipients.abroad.us | recipients.abroad"
+          ],
+          "when": "rule.texts === eu"
+        },
+        {
+          "element": "button",
+          "keys": [
+            "save"
+          ],
+          "when": "always",
+          "action": "save"
+        },
+        {
+          "element": "button",
+          "keys": [
+            "rejectAll"
+          ],
+          "when": "always",
+          "action": "reject_all"
+        },
+        {
+          "element": "button",
+          "keys": [
+            "acceptAll"
+          ],
+          "when": "always",
+          "action": "accept_all"
+        },
+        {
+          "element": "the consent ID",
+          "keys": [
+            "consentId"
+          ],
+          "when": "always"
+        },
+        {
+          "element": "the policy link",
+          "keys": [
+            "policy",
+            "newTab"
+          ],
+          "when": "config.policyUrl"
+        }
+      ]
+    }
+  ],
+  "rows": {
+    "first": [
+      {
+        "key": "rejectAll",
+        "action": "reject_all"
+      },
+      {
+        "key": "acceptAll",
+        "action": "accept_all"
+      }
+    ],
+    "notice": [
+      {
+        "key": "ok",
+        "action": "notice_ok"
+      },
+      {
+        "key": "privacyChoices",
+        "action": "choose"
+      }
+    ],
+    "choices": [
+      {
+        "key": "save",
+        "action": "save"
+      },
+      {
+        "key": "rejectAll",
+        "action": "reject_all"
+      },
+      {
+        "key": "acceptAll",
+        "action": "accept_all"
+      }
+    ]
+  },
+  "rules": {
+    "policy": {
+      "place": "after the text",
+      "placeLedger": "cookie-banner.policy.desktop",
+      "phoneGap": "policyPhoneGap",
+      "tolerance": 4
+    },
+    "row": {
+      "order": "as written",
+      "sameHeight": true,
+      "threeFirst": "the first across the top, the other two side by side below",
+      "slack": 1
+    }
+  },
+  "omits": {
+    "gpcHonoured": "an app has no privacy signal",
+    "gpcHonoured.sold": "an app has no privacy signal",
+    "gpcLocked": "an app has no privacy signal",
+    "newTab": "a kit opens a link in the phone’s browser and says so in its own platform’s words"
+  },
+  "platform": {
+    "ios": {
+      "minTap": 44,
+      "font": "system",
+      "textStyle": "body"
+    },
+    "android": {
+      "minTap": 48,
+      "font": "system",
+      "textSp": 16
+    }
+  },
+  "strictRule": {
+    "id": "default-opt-in",
+    "model": "opt-in",
+    "perPurpose": {
+      "functional": "ask",
+      "analytics": "ask",
+      "marketing": "ask"
+    },
+    "gpc": false,
+    "usLinks": false,
+    "texts": "default"
+  }
+}

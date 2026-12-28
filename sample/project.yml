@@ -1,0 +1,118 @@
+# The sample apps and their tests. `brew install xcodegen`, then `xcodegen generate` in this folder.
+name: ConsentSample
+options:
+  bundleIdPrefix: com.documarium.consent
+  deploymentTarget:
+    iOS: "15.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CODE_SIGNING_ALLOWED: "NO"
+packages:
+  ConsentKit:
+    path: ..
+  # The services' newest releases: CI builds against them, so a renamed call fails the build.
+  Firebase:
+    url: https://github.com/firebase/firebase-ios-sdk
+    from: "12.0.0"
+  Facebook:
+    url: https://github.com/facebook/facebook-ios-sdk
+    from: "18.0.0"
+  AppsFlyerLib:
+    url: https://github.com/AppsFlyerSDK/AppsFlyerFramework-Static
+    from: "7.0.0"
+  AdjustSdk:
+    url: https://github.com/adjust/ios_sdk
+    from: "5.0.0"
+targets:
+  ConsentSample:
+    type: application
+    platform: iOS
+    sources: [App, Plain, Resources]
+    dependencies:
+      - package: ConsentKit
+    info:
+      path: Generated/Plain-Info.plist
+      properties: &info
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        NSUserTrackingUsageDescription: "Lets our partners show you ads that fit you."
+  ConsentSampleServices:
+    type: application
+    platform: iOS
+    sources: [App, Services, Resources]
+    dependencies:
+      - package: ConsentKit
+      - package: Firebase
+        product: FirebaseAnalytics
+      - package: Firebase
+        product: FirebaseCrashlytics
+      - package: Facebook
+        product: FacebookCore
+      - package: AppsFlyerLib
+        product: AppsFlyerLib-Static
+      - package: AdjustSdk
+        product: AdjustSdk
+    settings:
+      base:
+        OTHER_LDFLAGS: "-ObjC"
+    info:
+      path: Generated/Services-Info.plist
+      properties:
+        <<: *info
+        # Each service waits for a yes: see Services/ReadyLines.swift.
+        FIREBASE_ANALYTICS_COLLECTION_ENABLED: false
+        GOOGLE_ANALYTICS_DEFAULT_ALLOW_ANALYTICS_STORAGE: false
+        GOOGLE_ANALYTICS_DEFAULT_ALLOW_AD_STORAGE: false
+        GOOGLE_ANALYTICS_DEFAULT_ALLOW_AD_USER_DATA: false
+        GOOGLE_ANALYTICS_DEFAULT_ALLOW_AD_PERSONALIZATION_SIGNALS: false
+        FirebaseCrashlyticsCollectionEnabled: false
+        FacebookAutoLogAppEventsEnabled: false
+        FacebookAdvertiserIDCollectionEnabled: false
+        FBSDKAutoLogMetaDataEnabled: false
+        FBSDKAutoLogProductImprovementEnabled: false
+  ConsentSampleTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [HostTests]
+    dependencies:
+      - target: ConsentSample
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: "YES"
+  ConsentSampleUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [UITests]
+    dependencies:
+      - target: ConsentSample
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: "YES"
+  ConsentSampleServicesUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [ServicesUITests]
+    dependencies:
+      - target: ConsentSampleServices
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: "YES"
+schemes:
+  ConsentSample:
+    build:
+      targets:
+        ConsentSample: all
+    test:
+      targets: [ConsentSampleTests, ConsentSampleUITests]
+  ConsentSampleServices:
+    build:
+      targets:
+        ConsentSampleServices: all
+    test:
+      targets: [ConsentSampleServicesUITests]

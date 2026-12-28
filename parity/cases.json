@@ -1,0 +1,3304 @@
+{
+  "about": "The cases the website banner and both app kits answer alike: whether to ask, what is allowed and which language. Answers written by hand. A case is only ever added; a changed answer is a changed product.",
+  "version": 1,
+  "cases": [
+    {
+      "name": "EU, nothing stored: the first screen, nothing allowed",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "de-AT",
+        "en"
+      ],
+      "expect": {
+        "language": "de",
+        "noAds": false,
+        "noSold": false,
+        "ask": "first",
+        "allowed": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "EU, an acceptance in force: nothing shown, everything it said",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": true,
+            "marketing": true
+          },
+          "a": "accept_all",
+          "m": "opt-in",
+          "at": 1797501600000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "none",
+        "allowed": {
+          "functional": true,
+          "analytics": true,
+          "marketing": true
+        }
+      }
+    },
+    {
+      "name": "EU, the purposes changed since: asked again",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": true,
+            "marketing": true
+          },
+          "a": "accept_all",
+          "m": "opt-in",
+          "at": 1797501600000,
+          "cv": 3,
+          "pv": 1,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "first",
+        "allowed": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "EU, an acceptance older than six months: asked again",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": true,
+            "marketing": true
+          },
+          "a": "accept_all",
+          "m": "opt-in",
+          "at": 1782554400000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "first",
+        "allowed": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "EU, an acceptance just inside six months: in force",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": true,
+            "marketing": true
+          },
+          "a": "accept_all",
+          "m": "opt-in",
+          "at": 1782640800000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "none",
+        "allowed": {
+          "functional": true,
+          "analytics": true,
+          "marketing": true
+        }
+      }
+    },
+    {
+      "name": "EU, an acceptance before the member asked again: asked again",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": true,
+            "marketing": true
+          },
+          "a": "accept_all",
+          "m": "opt-in",
+          "at": 1797501600000,
+          "cv": 2,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "first",
+        "allowed": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "EU, a refusal before the member asked again: still in force",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": false,
+            "analytics": false,
+            "marketing": false
+          },
+          "a": "reject_all",
+          "m": "opt-in",
+          "at": 1797501600000,
+          "cv": 2,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "none",
+        "allowed": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "EU, a notice taken in a notice country: never grants here",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": true,
+            "marketing": true
+          },
+          "a": "notice_ok",
+          "m": "notice",
+          "at": 1797501600000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "first",
+        "allowed": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "EU, a yes given under a notice rule by a press: in force",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": true,
+            "marketing": true
+          },
+          "a": "accept_all",
+          "m": "notice",
+          "at": 1797501600000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "none",
+        "allowed": {
+          "functional": true,
+          "analytics": true,
+          "marketing": true
+        }
+      }
+    },
+    {
+      "name": "EU, a newer refusal beats an older acceptance",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": true,
+            "marketing": true
+          },
+          "a": "accept_all",
+          "m": "opt-in",
+          "at": 1796637600000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 1
+        },
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": false,
+            "analytics": false,
+            "marketing": false
+          },
+          "a": "reject_all",
+          "m": "opt-in",
+          "at": 1798192800000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "none",
+        "allowed": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "EU, a clock half a day ahead is forgiven",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": true,
+            "marketing": true
+          },
+          "a": "accept_all",
+          "m": "opt-in",
+          "at": 1798408800000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "none",
+        "allowed": {
+          "functional": true,
+          "analytics": true,
+          "marketing": true
+        }
+      }
+    },
+    {
+      "name": "EU, a choice dated two days ahead is not",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": true,
+            "marketing": true
+          },
+          "a": "accept_all",
+          "m": "opt-in",
+          "at": 1798538400000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "first",
+        "allowed": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "EU, measuring counted as sold changes nothing outside the US rule",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ],
+        "measuringSold": true
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": true,
+            "marketing": true
+          },
+          "a": "accept_all",
+          "m": "opt-in",
+          "at": 1797501600000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "none",
+        "allowed": {
+          "functional": true,
+          "analytics": true,
+          "marketing": true
+        }
+      }
+    },
+    {
+      "name": "No law: a notice, everything allowed",
+      "rule": {
+        "id": "no-law-notice",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "default"
+      },
+      "config": {
+        "purposes": [
+          "analytics"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "notice",
+        "allowed": {
+          "functional": true,
+          "analytics": true,
+          "marketing": true
+        }
+      }
+    },
+    {
+      "name": "No law: a no to advertising whose year is over still stands",
+      "rule": {
+        "id": "no-law-notice",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "default"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": false,
+            "analytics": false,
+            "marketing": false
+          },
+          "a": "reject_all",
+          "m": "notice",
+          "at": 1763805600000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 1,
+          "n": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": true,
+        "noSold": true,
+        "ask": "notice",
+        "allowed": {
+          "functional": true,
+          "analytics": true,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "No law: an old refusal from before the flag counts as a no to advertising",
+      "rule": {
+        "id": "no-law-notice",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "default"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": true,
+            "marketing": false
+          },
+          "a": "custom",
+          "m": "notice",
+          "at": 1795773600000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": true,
+        "noSold": false,
+        "ask": "none",
+        "allowed": {
+          "functional": true,
+          "analytics": true,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "No law: a notice taken before the member asked again is shown again",
+      "rule": {
+        "id": "no-law-notice",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "default"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": true,
+            "marketing": true
+          },
+          "a": "notice_ok",
+          "m": "notice",
+          "at": 1797501600000,
+          "cv": 2,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "notice",
+        "allowed": {
+          "functional": true,
+          "analytics": true,
+          "marketing": true
+        }
+      }
+    },
+    {
+      "name": "No law: a refusal of everything before the member asked again stays",
+      "rule": {
+        "id": "no-law-notice",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "default"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": false,
+            "analytics": false,
+            "marketing": false
+          },
+          "a": "reject_all",
+          "m": "notice",
+          "at": 1797501600000,
+          "cv": 2,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": true,
+        "noSold": true,
+        "ask": "none",
+        "allowed": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "US, no signal: a notice, everything allowed",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "notice",
+        "allowed": {
+          "functional": true,
+          "analytics": true,
+          "marketing": true
+        }
+      }
+    },
+    {
+      "name": "US, the privacy signal: no advertising",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "gpc": true,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "notice",
+        "allowed": {
+          "functional": true,
+          "analytics": true,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "US, the signal and measuring sold: no measuring either",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ],
+        "measuringSold": true
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "gpc": true,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "notice",
+        "allowed": {
+          "functional": true,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "US, measuring sold and no signal: measuring allowed",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ],
+        "measuringSold": true
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "notice",
+        "allowed": {
+          "functional": true,
+          "analytics": true,
+          "marketing": true
+        }
+      }
+    },
+    {
+      "name": "US, measuring sold and an old no to it: still no",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ],
+        "measuringSold": true
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": false,
+            "marketing": true
+          },
+          "a": "custom",
+          "m": "notice",
+          "at": 1763805600000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 1,
+          "s": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": true,
+        "ask": "notice",
+        "allowed": {
+          "functional": true,
+          "analytics": false,
+          "marketing": true
+        }
+      }
+    },
+    {
+      "name": "US, a no to measuring with nothing sold: measuring allowed again once the year is over",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": false,
+            "marketing": true
+          },
+          "a": "custom",
+          "m": "notice",
+          "at": 1763805600000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 1,
+          "s": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": true,
+        "ask": "notice",
+        "allowed": {
+          "functional": true,
+          "analytics": true,
+          "marketing": true
+        }
+      }
+    },
+    {
+      "name": "US raised by the member: asked about everything",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "default"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "gpc": true,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "first",
+        "allowed": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "Switzerland: asked about measuring, settings allowed",
+      "rule": {
+        "id": "ch-mixed",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "ch"
+      },
+      "config": {
+        "purposes": [
+          "functional",
+          "analytics"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "first",
+        "allowed": {
+          "functional": true,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "Switzerland: a yes to settings only, before the member asked again, stays",
+      "rule": {
+        "id": "ch-mixed",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "ch"
+      },
+      "config": {
+        "purposes": [
+          "functional",
+          "analytics"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": false,
+            "marketing": false
+          },
+          "a": "custom",
+          "m": "opt-in",
+          "at": 1797501600000,
+          "cv": 2,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "none",
+        "allowed": {
+          "functional": true,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "Canada: settings and measuring only, a notice",
+      "rule": {
+        "id": "ca-notice",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "ca"
+      },
+      "config": {
+        "purposes": [
+          "functional",
+          "analytics"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "notice",
+        "allowed": {
+          "functional": true,
+          "analytics": true,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "Nothing declared: nothing shown",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "none",
+        "allowed": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "Brazil: a phone in Japanese hears Portuguese",
+      "rule": {
+        "id": "br-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "br"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "ja-JP"
+      ],
+      "expect": {
+        "language": "pt-BR",
+        "noAds": false,
+        "noSold": false,
+        "ask": "first",
+        "allowed": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "Québec: a phone in Japanese hears French",
+      "rule": {
+        "id": "ca-qc-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "ca-qc"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "ja-JP"
+      ],
+      "expect": {
+        "language": "fr",
+        "noAds": false,
+        "noSold": false,
+        "ask": "first",
+        "allowed": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "Taiwan’s Chinese",
+      "rule": {
+        "id": "default-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "default"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "zh-Hant"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "zh-TW"
+      ],
+      "expect": {
+        "language": "zh-Hant",
+        "noAds": false,
+        "noSold": false,
+        "ask": "first",
+        "allowed": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "Norwegian as no",
+      "rule": {
+        "id": "default-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "default"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "nb"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "no"
+      ],
+      "expect": {
+        "language": "nb",
+        "noAds": false,
+        "noSold": false,
+        "ask": "first",
+        "allowed": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "No language matches: the first the member listed",
+      "rule": {
+        "id": "default-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "default"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "de",
+          "en"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "ja"
+      ],
+      "expect": {
+        "language": "de",
+        "noAds": false,
+        "noSold": false,
+        "ask": "first",
+        "allowed": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    }
+  ],
+  "aboutWords": "What the banner does to its words as it draws them, for a site called Shop. Answers written by hand from the words files. lead and end are the first screen's words around its settings link, given only where that screen asks; signal is gpcHonoured.",
+  "words": [
+    {
+      "name": "EU, English: the question names both purposes, and nothing runs before it",
+      "lang": "en",
+      "rule": "eu-opt-in",
+      "purposes": [
+        "analytics",
+        "marketing"
+      ],
+      "asking": [
+        "analytics",
+        "marketing"
+      ],
+      "scripts": [],
+      "ownReopenLink": false,
+      "measuringSold": false,
+      "expect": {
+        "lead": "Allow cookies for analysing visits and personalised ads? You can withdraw your consent at any time in ",
+        "end": ".",
+        "settings": "Cookie settings",
+        "whole": true,
+        "notice": "Shop uses cookies for analysing visits and personalised ads.",
+        "stop": ".",
+        "signal": "Your browser's privacy signal was honoured: advertising is off."
+      }
+    },
+    {
+      "name": "EU, English, Google measures: Google is named last, after every purpose",
+      "lang": "en",
+      "rule": "eu-opt-in",
+      "purposes": [
+        "functional",
+        "analytics",
+        "marketing"
+      ],
+      "asking": [
+        "functional",
+        "analytics",
+        "marketing"
+      ],
+      "scripts": [
+        {
+          "purpose": "analytics",
+          "google": true
+        }
+      ],
+      "ownReopenLink": false,
+      "measuringSold": false,
+      "expect": {
+        "lead": "Allow cookies for remembering your settings, analysing visits, personalised ads and sharing data with Google? You can withdraw your consent at any time in ",
+        "end": ".",
+        "settings": "Cookie settings",
+        "whole": true,
+        "notice": "Shop uses cookies for remembering your settings, analysing visits, personalised ads and sharing data with Google.",
+        "stop": "."
+      }
+    },
+    {
+      "name": "EU, English: a Google script for a purpose not in the sentence names no Google",
+      "lang": "en",
+      "rule": "eu-opt-in",
+      "purposes": [
+        "analytics"
+      ],
+      "asking": [
+        "analytics"
+      ],
+      "scripts": [
+        {
+          "purpose": "marketing",
+          "google": true
+        },
+        {
+          "purpose": "essential",
+          "google": true
+        }
+      ],
+      "ownReopenLink": false,
+      "measuringSold": false,
+      "expect": {
+        "lead": "Allow cookies for analysing visits? You can withdraw your consent at any time in ",
+        "end": ".",
+        "settings": "Cookie settings",
+        "whole": true,
+        "notice": "Shop uses cookies for analysing visits.",
+        "stop": "."
+      }
+    },
+    {
+      "name": "Switzerland: what runs without a question comes first, then the question about the rest",
+      "lang": "en",
+      "rule": "ch-mixed",
+      "purposes": [
+        "functional",
+        "analytics",
+        "marketing"
+      ],
+      "asking": [
+        "analytics",
+        "marketing"
+      ],
+      "scripts": [],
+      "ownReopenLink": false,
+      "measuringSold": false,
+      "expect": {
+        "lead": "Shop uses cookies for remembering your settings. Also allow cookies for analysing visits and personalised ads? You can withdraw your consent at any time in ",
+        "end": ".",
+        "settings": "Cookie settings",
+        "whole": true,
+        "notice": "Shop uses cookies for remembering your settings, analysing visits and personalised ads.",
+        "stop": "."
+      }
+    },
+    {
+      "name": "Canada: two purposes run first, advertising is asked",
+      "lang": "en",
+      "rule": "ca-notice",
+      "purposes": [
+        "functional",
+        "analytics",
+        "marketing"
+      ],
+      "asking": [
+        "marketing"
+      ],
+      "scripts": [],
+      "ownReopenLink": false,
+      "measuringSold": false,
+      "expect": {
+        "lead": "Shop uses cookies for remembering your settings and analysing visits. Also allow cookies for personalised ads? You can withdraw your consent at any time in ",
+        "end": ".",
+        "settings": "Cookie settings",
+        "whole": true,
+        "notice": "Shop uses cookies for remembering your settings, analysing visits and personalised ads.",
+        "stop": "."
+      }
+    },
+    {
+      "name": "California, English: American spelling, the sale said, the window is Your privacy choices",
+      "lang": "en",
+      "rule": "us-notice-gpc",
+      "purposes": [
+        "analytics",
+        "marketing"
+      ],
+      "asking": [],
+      "scripts": [],
+      "ownReopenLink": false,
+      "measuringSold": false,
+      "expect": {
+        "settings": "Your privacy choices",
+        "whole": true,
+        "notice": "Shop uses cookies for analyzing visits and personalized ads. We may sell or share your personal information.",
+        "stop": ".",
+        "signal": "Your browser's privacy signal was honored: advertising is off."
+      }
+    },
+    {
+      "name": "California, the website's own settings link: Cookie settings, and measuring alone is no sale",
+      "lang": "en",
+      "rule": "us-notice-gpc",
+      "purposes": [
+        "analytics"
+      ],
+      "asking": [],
+      "scripts": [],
+      "ownReopenLink": true,
+      "measuringSold": false,
+      "expect": {
+        "settings": "Cookie settings",
+        "whole": true,
+        "notice": "Shop uses cookies for analyzing visits.",
+        "stop": "."
+      }
+    },
+    {
+      "name": "California: measuring that counts as a sale is said to be one",
+      "lang": "en",
+      "rule": "us-notice-gpc",
+      "purposes": [
+        "analytics"
+      ],
+      "asking": [],
+      "scripts": [],
+      "ownReopenLink": false,
+      "measuringSold": true,
+      "expect": {
+        "settings": "Your privacy choices",
+        "whole": true,
+        "notice": "Shop uses cookies for analyzing visits. We may sell or share your personal information.",
+        "stop": "."
+      }
+    },
+    {
+      "name": "No law: a notice in British spelling, and no sale is said outside the United States",
+      "lang": "en",
+      "rule": "no-law-notice",
+      "purposes": [
+        "analytics",
+        "marketing"
+      ],
+      "asking": [],
+      "scripts": [],
+      "ownReopenLink": false,
+      "measuringSold": true,
+      "expect": {
+        "settings": "Cookie settings",
+        "whole": true,
+        "notice": "Shop uses cookies for analysing visits and personalised ads.",
+        "stop": "."
+      }
+    },
+    {
+      "name": "German under the EU rule: German words, German quotation marks around the link",
+      "lang": "de",
+      "rule": "eu-opt-in",
+      "purposes": [
+        "functional",
+        "marketing"
+      ],
+      "asking": [
+        "functional",
+        "marketing"
+      ],
+      "scripts": [],
+      "ownReopenLink": false,
+      "measuringSold": false,
+      "expect": {
+        "lead": "Cookies für das Speichern Ihrer Einstellungen und personalisierte Werbung erlauben? Sie können Ihre Einwilligung jederzeit unter „",
+        "end": "“ widerrufen.",
+        "settings": "Cookie-Einstellungen",
+        "whole": true,
+        "notice": "Shop verwendet Cookies für das Speichern Ihrer Einstellungen und personalisierte Werbung.",
+        "stop": "."
+      }
+    },
+    {
+      "name": "German under a US rule keeps its own words",
+      "lang": "de",
+      "rule": "us-notice-gpc",
+      "purposes": [
+        "analytics",
+        "marketing"
+      ],
+      "asking": [],
+      "scripts": [],
+      "ownReopenLink": false,
+      "measuringSold": false,
+      "expect": {
+        "settings": "Ihre Datenschutzoptionen",
+        "whole": false,
+        "notice": "Shop verwendet Cookies für die Analyse von Besuchen und personalisierte Werbung. Wir können Ihre personenbezogenen Daten verkaufen oder weitergeben.",
+        "stop": ".",
+        "signal": "Das Datenschutzsignal Ihres Browsers wurde beachtet: Werbung ist ausgeschaltet."
+      }
+    }
+  ],
+  "aboutElements": "Which of a kit screen's elements are drawn, by a closed list of conditions. Each element is named `<element>#<first key>`. In an app there is no privacy signal, so gpc is false. Answers read through by hand; both kits answer them too.",
+  "elements": [
+    {
+      "name": "EU, a policy, companies named: every first-screen element but what runs unasked",
+      "screen": "first",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "policyUrl": "https://example.com/privacy",
+        "ownReopenLink": false,
+        "recipients": {
+          "names": [
+            "Google",
+            "Meta"
+          ],
+          "abroad": "us"
+        }
+      },
+      "gpc": false,
+      "expect": [
+        "title, for a screen reader only#title",
+        "the question#text.more | text",
+        "the withdrawal sentence, the settings link inside it#text.withdraw",
+        "the policy link, a sentence#policy",
+        "button#rejectAll",
+        "button#acceptAll"
+      ]
+    },
+    {
+      "name": "EU, no policy: the first screen has no policy link",
+      "screen": "first",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics"
+        ],
+        "policyUrl": null,
+        "ownReopenLink": false
+      },
+      "gpc": false,
+      "expect": [
+        "title, for a screen reader only#title",
+        "the question#text.more | text",
+        "the withdrawal sentence, the settings link inside it#text.withdraw",
+        "button#rejectAll",
+        "button#acceptAll"
+      ]
+    },
+    {
+      "name": "Switzerland: what runs unasked comes first",
+      "screen": "first",
+      "rule": {
+        "id": "ch-mixed",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "ch"
+      },
+      "config": {
+        "purposes": [
+          "functional",
+          "analytics",
+          "marketing"
+        ],
+        "policyUrl": "https://example.com/privacy",
+        "ownReopenLink": false
+      },
+      "gpc": false,
+      "expect": [
+        "title, for a screen reader only#title",
+        "what runs without a question#notice.text",
+        "the question#text.more | text",
+        "the withdrawal sentence, the settings link inside it#text.withdraw",
+        "the policy link, a sentence#policy",
+        "button#rejectAll",
+        "button#acceptAll"
+      ]
+    },
+    {
+      "name": "EU window, companies named: where they may be is said",
+      "screen": "choices",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "policyUrl": "https://example.com/privacy",
+        "ownReopenLink": false,
+        "recipients": {
+          "names": [
+            "Google"
+          ],
+          "abroad": "us"
+        }
+      },
+      "gpc": false,
+      "expect": [
+        "title#privacyChoices | reopen",
+        "close#choices.close",
+        "the window’s first sentence#choices.intro",
+        "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
+        "the companies that receive data#recipients",
+        "where they may be#recipients.abroad.us | recipients.abroad",
+        "button#save",
+        "button#rejectAll",
+        "button#acceptAll",
+        "the consent ID#consentId",
+        "the policy link#policy"
+      ]
+    },
+    {
+      "name": "EU window, companies kept in the EEA: no sentence on where",
+      "screen": "choices",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics"
+        ],
+        "policyUrl": null,
+        "ownReopenLink": false,
+        "recipients": {
+          "names": [
+            "Matomo"
+          ],
+          "abroad": false
+        }
+      },
+      "gpc": false,
+      "expect": [
+        "title#privacyChoices | reopen",
+        "close#choices.close",
+        "the window’s first sentence#choices.intro",
+        "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
+        "the companies that receive data#recipients",
+        "button#save",
+        "button#rejectAll",
+        "button#acceptAll",
+        "the consent ID#consentId"
+      ]
+    },
+    {
+      "name": "EU window, no companies and no policy",
+      "screen": "choices",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics"
+        ],
+        "policyUrl": null,
+        "ownReopenLink": false
+      },
+      "gpc": false,
+      "expect": [
+        "title#privacyChoices | reopen",
+        "close#choices.close",
+        "the window’s first sentence#choices.intro",
+        "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
+        "button#save",
+        "button#rejectAll",
+        "button#acceptAll",
+        "the consent ID#consentId"
+      ]
+    },
+    {
+      "name": "California window: Do Not Sell and the California line, no EEA sentence",
+      "screen": "choices",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "policyUrl": "https://example.com/privacy",
+        "ownReopenLink": false,
+        "recipients": {
+          "names": [
+            "Google"
+          ],
+          "abroad": "us"
+        }
+      },
+      "gpc": false,
+      "expect": [
+        "title#privacyChoices | reopen",
+        "close#choices.close",
+        "the window’s first sentence#choices.intro",
+        "Do Not Sell or Share, across the window#doNotSell",
+        "the California line#limit.yes | limit.none | limit.unknown",
+        "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
+        "the companies that receive data#recipients",
+        "button#save",
+        "button#rejectAll",
+        "button#acceptAll",
+        "the consent ID#consentId",
+        "the policy link#policy"
+      ]
+    },
+    {
+      "name": "California notice, advertising listed: the sale is said",
+      "screen": "notice",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "policyUrl": "https://example.com/privacy",
+        "ownReopenLink": false
+      },
+      "gpc": false,
+      "expect": [
+        "the notice#notice.label",
+        "that information may be sold#notice.sale",
+        "the policy link, a sentence#policy",
+        "button#ok",
+        "button, with California’s icon under a US rule#privacyChoices"
+      ]
+    },
+    {
+      "name": "California notice, the app has its own settings row: Do Not Sell in the text",
+      "screen": "notice",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "config": {
+        "purposes": [
+          "analytics"
+        ],
+        "policyUrl": null,
+        "ownReopenLink": true
+      },
+      "gpc": false,
+      "expect": [
+        "the notice#notice.label",
+        "Do Not Sell or Share, a sentence#doNotSell",
+        "button#ok",
+        "button, with California’s icon under a US rule#privacyChoices"
+      ]
+    },
+    {
+      "name": "California notice, measuring that counts as a sale",
+      "screen": "notice",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "config": {
+        "purposes": [
+          "analytics"
+        ],
+        "policyUrl": null,
+        "ownReopenLink": false,
+        "measuringSold": true
+      },
+      "gpc": false,
+      "expect": [
+        "the notice#notice.label",
+        "that information may be sold#notice.sale",
+        "button#ok",
+        "button, with California’s icon under a US rule#privacyChoices"
+      ]
+    },
+    {
+      "name": "No law: a notice with a policy, no sale said",
+      "screen": "notice",
+      "rule": {
+        "id": "no-law-notice",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "default"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "policyUrl": "https://example.com/privacy",
+        "ownReopenLink": false,
+        "measuringSold": true
+      },
+      "gpc": false,
+      "expect": [
+        "the notice#notice.label",
+        "the policy link, a sentence#policy",
+        "button#ok",
+        "button, with California’s icon under a US rule#privacyChoices"
+      ]
+    }
+  ],
+  "aboutAppWords": "The app's first screen and notice in the app words, for an app on a banner called Shop. lead and end only where the screen asks. Answers read through by hand; both kits answer them from the words they carry.",
+  "appWords": [
+    {
+      "name": "App, EU, English: tracking, never cookies",
+      "lang": "en",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "purposes": [
+        "analytics",
+        "marketing"
+      ],
+      "asking": [
+        "analytics",
+        "marketing"
+      ],
+      "scripts": [],
+      "ownReopenLink": false,
+      "measuringSold": false,
+      "expect": {
+        "lead": "Allow tracking for measuring how the app is used and personalised ads? You can withdraw your consent at any time in ",
+        "end": ", in the app’s settings.",
+        "settings": "Privacy choices",
+        "notice": "Shop uses tracking for measuring how the app is used and personalised ads.",
+        "stop": ".",
+        "title": "Privacy choices in Shop"
+      }
+    },
+    {
+      "name": "App, EU, English, Google measures: named last",
+      "lang": "en",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "purposes": [
+        "functional",
+        "analytics",
+        "marketing"
+      ],
+      "asking": [
+        "functional",
+        "analytics",
+        "marketing"
+      ],
+      "scripts": [
+        {
+          "purpose": "analytics",
+          "google": true
+        }
+      ],
+      "ownReopenLink": false,
+      "measuringSold": false,
+      "expect": {
+        "lead": "Allow tracking for remembering your settings, measuring how the app is used, personalised ads and sharing data with Google? You can withdraw your consent at any time in ",
+        "end": ", in the app’s settings.",
+        "settings": "Privacy choices",
+        "notice": "Shop uses tracking for remembering your settings, measuring how the app is used, personalised ads and sharing data with Google.",
+        "stop": ".",
+        "title": "Privacy choices in Shop"
+      }
+    },
+    {
+      "name": "App, Switzerland: what runs unasked, then the question",
+      "lang": "en",
+      "rule": {
+        "id": "ch-mixed",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "ch"
+      },
+      "purposes": [
+        "functional",
+        "analytics",
+        "marketing"
+      ],
+      "asking": [
+        "analytics",
+        "marketing"
+      ],
+      "scripts": [],
+      "ownReopenLink": false,
+      "measuringSold": false,
+      "expect": {
+        "lead": "Shop uses tracking for remembering your settings. Also allow tracking for measuring how the app is used and personalised ads? You can withdraw your consent at any time in ",
+        "end": ", in the app’s settings.",
+        "settings": "Privacy choices",
+        "notice": "Shop uses tracking for remembering your settings, measuring how the app is used and personalised ads.",
+        "stop": ".",
+        "title": "Privacy choices in Shop"
+      }
+    },
+    {
+      "name": "App, California, English: American spelling and the sale",
+      "lang": "en",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "purposes": [
+        "analytics",
+        "marketing"
+      ],
+      "asking": [],
+      "scripts": [],
+      "ownReopenLink": false,
+      "measuringSold": false,
+      "expect": {
+        "settings": "Your privacy choices",
+        "notice": "Shop uses tracking for measuring how the app is used and personalized ads. We may sell or share your personal information.",
+        "stop": ".",
+        "title": "Privacy choices in Shop"
+      }
+    },
+    {
+      "name": "App, California, the app’s own row: Privacy choices",
+      "lang": "en",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "purposes": [
+        "analytics"
+      ],
+      "asking": [],
+      "scripts": [],
+      "ownReopenLink": true,
+      "measuringSold": false,
+      "expect": {
+        "settings": "Privacy choices",
+        "notice": "Shop uses tracking for measuring how the app is used.",
+        "stop": ".",
+        "title": "Privacy choices in Shop"
+      }
+    },
+    {
+      "name": "App, German under the EU rule",
+      "lang": "de",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "purposes": [
+        "functional",
+        "marketing"
+      ],
+      "asking": [
+        "functional",
+        "marketing"
+      ],
+      "scripts": [],
+      "ownReopenLink": false,
+      "measuringSold": false,
+      "expect": {
+        "lead": "Tracking für das Speichern Ihrer Einstellungen und personalisierte Werbung erlauben? Sie können Ihre Einwilligung jederzeit unter „",
+        "end": "“ in den Einstellungen der App widerrufen.",
+        "settings": "Datenschutzoptionen",
+        "notice": "Shop verwendet Tracking für das Speichern Ihrer Einstellungen und personalisierte Werbung.",
+        "stop": ".",
+        "title": "Datenschutzoptionen in Shop"
+      }
+    },
+    {
+      "name": "App, Japanese under the EU rule: its own full stop",
+      "lang": "ja",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "purposes": [
+        "analytics",
+        "marketing"
+      ],
+      "asking": [
+        "analytics",
+        "marketing"
+      ],
+      "scripts": [],
+      "ownReopenLink": false,
+      "measuringSold": false,
+      "expect": {
+        "lead": "アプリの利用状況の測定、パーソナライズ広告のためにトラッキングを許可しますか？ 同意は、アプリの設定の「",
+        "end": "」からいつでも撤回できます。",
+        "settings": "プライバシーの選択",
+        "notice": "Shop は、アプリの利用状況の測定、パーソナライズ広告のためにトラッキングを使用します。",
+        "stop": "。",
+        "title": "Shop のプライバシーの選択"
+      }
+    }
+  ],
+  "aboutChoose": "What a press on a kit's banner stores and records, as the website banner does. Answers written by hand. In an app there is no privacy signal.",
+  "choose": [
+    {
+      "name": "EU, first answer, Accept all: every listed purpose",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "action": "accept_all",
+      "expect": {
+        "action": "accept_all",
+        "choices": {
+          "functional": false,
+          "analytics": true,
+          "marketing": true
+        },
+        "noAds": false,
+        "noSold": false
+      }
+    },
+    {
+      "name": "EU, first answer, Reject all: nothing, and both noes kept",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "action": "reject_all",
+      "expect": {
+        "action": "reject_all",
+        "choices": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        },
+        "noAds": true,
+        "noSold": true
+      }
+    },
+    {
+      "name": "EU, saved with analytics only: advertising refused",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "action": "custom",
+      "custom": {
+        "functional": false,
+        "analytics": true,
+        "marketing": false
+      },
+      "expect": {
+        "action": "custom",
+        "choices": {
+          "functional": false,
+          "analytics": true,
+          "marketing": false
+        },
+        "noAds": true,
+        "noSold": false
+      }
+    },
+    {
+      "name": "EU, advertising switched off after Accept all: a withdrawal",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": false,
+            "analytics": true,
+            "marketing": true
+          },
+          "a": "accept_all",
+          "m": "opt-in",
+          "at": 1798279200000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 3
+        }
+      ],
+      "now": 1798365600000,
+      "action": "custom",
+      "custom": {
+        "functional": false,
+        "analytics": true,
+        "marketing": false
+      },
+      "expect": {
+        "action": "withdraw",
+        "choices": {
+          "functional": false,
+          "analytics": true,
+          "marketing": false
+        },
+        "noAds": true,
+        "noSold": false
+      }
+    },
+    {
+      "name": "EU, saved unchanged after Accept all: not a withdrawal",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": false,
+            "analytics": true,
+            "marketing": true
+          },
+          "a": "accept_all",
+          "m": "opt-in",
+          "at": 1798279200000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 3
+        }
+      ],
+      "now": 1798365600000,
+      "action": "custom",
+      "custom": {
+        "functional": false,
+        "analytics": true,
+        "marketing": true
+      },
+      "expect": {
+        "action": "custom",
+        "choices": {
+          "functional": false,
+          "analytics": true,
+          "marketing": true
+        },
+        "noAds": false,
+        "noSold": false
+      }
+    },
+    {
+      "name": "Canada, Reject all: its notice purposes too",
+      "rule": {
+        "id": "ca-notice",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "ca"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "action": "reject_all",
+      "expect": {
+        "action": "reject_all",
+        "choices": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        },
+        "noAds": true,
+        "noSold": true
+      }
+    },
+    {
+      "name": "US, OK on the notice: what runs goes on, nothing refused",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "action": "notice_ok",
+      "expect": {
+        "action": "notice_ok",
+        "choices": {
+          "functional": true,
+          "analytics": true,
+          "marketing": true
+        },
+        "noAds": false,
+        "noSold": false
+      }
+    },
+    {
+      "name": "US, Do Not Sell or Share: advertising off, and measuring where it is sold",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en"
+        ],
+        "measuringSold": true
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "action": "custom",
+      "custom": {
+        "functional": true,
+        "analytics": true,
+        "marketing": false
+      },
+      "press": "no-sale",
+      "expect": {
+        "action": "custom",
+        "choices": {
+          "functional": true,
+          "analytics": false,
+          "marketing": false
+        },
+        "noAds": true,
+        "noSold": true
+      }
+    },
+    {
+      "name": "US, Do Not Sell or Share where measuring is not sold: measuring goes on",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en"
+        ]
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "action": "custom",
+      "custom": {
+        "functional": true,
+        "analytics": true,
+        "marketing": false
+      },
+      "press": "no-sale",
+      "expect": {
+        "action": "custom",
+        "choices": {
+          "functional": true,
+          "analytics": true,
+          "marketing": false
+        },
+        "noAds": true,
+        "noSold": true
+      }
+    },
+    {
+      "name": "US, Accept all after a no: advertising back on",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": true,
+            "marketing": false
+          },
+          "a": "reject_all",
+          "m": "notice",
+          "at": 1798279200000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 3,
+          "n": 1
+        }
+      ],
+      "now": 1798365600000,
+      "action": "accept_all",
+      "expect": {
+        "action": "accept_all",
+        "choices": {
+          "functional": true,
+          "analytics": true,
+          "marketing": true
+        },
+        "noAds": false,
+        "noSold": false
+      }
+    },
+    {
+      "name": "US, sold measuring switched back on by hand: the no is taken back",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en"
+        ],
+        "measuringSold": true
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": false,
+            "marketing": false
+          },
+          "a": "custom",
+          "m": "notice",
+          "at": 1798279200000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 3,
+          "n": 1,
+          "s": 1
+        }
+      ],
+      "now": 1798365600000,
+      "action": "custom",
+      "custom": {
+        "functional": true,
+        "analytics": true,
+        "marketing": false
+      },
+      "expect": {
+        "action": "custom",
+        "choices": {
+          "functional": true,
+          "analytics": true,
+          "marketing": false
+        },
+        "noAds": true,
+        "noSold": false
+      }
+    },
+    {
+      "name": "US, saved with sold measuring off: that no is kept",
+      "rule": {
+        "id": "us-notice-gpc",
+        "model": "notice",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "notice",
+          "marketing": "notice"
+        },
+        "gpc": true,
+        "usLinks": true,
+        "texts": "us"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en"
+        ],
+        "measuringSold": true
+      },
+      "stored": [],
+      "now": 1798365600000,
+      "action": "custom",
+      "custom": {
+        "functional": true,
+        "analytics": false,
+        "marketing": true
+      },
+      "expect": {
+        "action": "custom",
+        "choices": {
+          "functional": true,
+          "analytics": false,
+          "marketing": true
+        },
+        "noAds": false,
+        "noSold": true
+      }
+    }
+  ]
+}

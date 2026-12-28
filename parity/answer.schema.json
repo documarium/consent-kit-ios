@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "answer.schema.json",
+  "title": "The settings answer this kit reads (GET /k/<app key>.json, and the starting file)",
+  "description": "Only the keys this kit's parser reads, each with the type it reads. Every object allows other keys: the answer only grows, and a key the kit doesn't know is ignored.",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["status"],
+  "properties": {
+    "status": { "enum": ["on", "test", "off"] },
+    "every": { "type": "number", "minimum": 1 },
+    "raised": { "const": true },
+    "middle": { "const": true },
+    "rule": { "$ref": "#/$defs/rule" },
+    "testRule": { "$ref": "#/$defs/rule" },
+    "config": { "$ref": "#/$defs/config" },
+    "words": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["lang", "hash", "version", "strings"],
+      "properties": {
+        "lang": { "type": "string" },
+        "hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "version": { "type": "string" },
+        "strings": { "type": "object", "additionalProperties": true }
+      }
+    },
+    "wordsByLanguage": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": ["lang", "hash", "version", "strings"]
+      }
+    }
+  },
+  "$defs": {
+    "purpose": { "enum": ["functional", "analytics", "marketing"] },
+    "rule": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["id", "model", "perPurpose", "gpc", "usLinks", "texts"],
+      "properties": {
+        "id": { "type": "string" },
+        "model": { "enum": ["opt-in", "notice"] },
+        "perPurpose": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": ["functional", "analytics", "marketing"],
+          "properties": {
+            "functional": { "enum": ["ask", "notice"] },
+            "analytics": { "enum": ["ask", "notice"] },
+            "marketing": { "enum": ["ask", "notice"] }
+          }
+        },
+        "gpc": { "type": "boolean" },
+        "usLinks": { "type": "boolean" },
+        "texts": { "type": "string" }
+      }
+    },
+    "config": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "key",
+        "name",
+        "policyUrl",
+        "languages",
+        "ownReopenLink",
+        "configVersion",
+        "purposesVersion",
+        "reaskAcceptedVersion",
+        "ruleTableVersion",
+        "purposes",
+        "scripts",
+        "textVersion"
+      ],
+      "properties": {
+        "key": { "type": "string" },
+        "name": { "type": "string" },
+        "policyUrl": { "type": ["string", "null"] },
+        "languages": { "type": "array", "items": { "type": "string" } },
+        "ground": { "type": "string" },
+        "ownReopenLink": { "type": "boolean" },
+        "configVersion": { "type": "integer" },
+        "purposesVersion": { "type": "integer" },
+        "reaskAcceptedVersion": { "type": "integer" },
+        "ruleTableVersion": { "type": "string" },
+        "purposes": { "type": "array", "items": { "$ref": "#/$defs/purpose" } },
+        "scripts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "required": ["name", "purpose"],
+            "properties": {
+              "name": { "type": "string" },
+              "purpose": { "type": "string" },
+              "google": { "type": "boolean" }
+            }
+          }
+        },
+        "textVersion": { "type": "string" },
+        "policyCopy": { "type": "integer" },
+        "measuringSold": { "const": true },
+        "recipients": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": ["names", "count", "abroad"],
+          "properties": {
+            "names": { "type": "array", "items": { "type": "string" } },
+            "count": { "type": "integer" },
+            "abroad": { "enum": ["us", "other", false] }
+          }
+        },
+        "recipientLinks": { "type": "array", "items": { "type": "string" } },
+        "limit": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": ["url"],
+          "properties": { "url": { "type": ["string", "null"] } }
+        }
+      }
+    }
+  }
+}

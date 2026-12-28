@@ -1,0 +1,93 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened, labeled]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}-${{ github.event.action }}
+  cancel-in-progress: true
+jobs:
+  logic:
+    if: github.event.action != 'labeled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generated looks are up to date
+        run: python3 -I tools/gen_look.py --check
+      - name: Rules and behaviour
+        run: swift test
+  # A Mac's minutes cost ten times a Linux runner's: by hand only, with the label `run-simulator`.
+  simulator:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.action == 'labeled' && github.event.label.name == 'run-simulator')
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make the sample project
+        run: |
+          brew install xcodegen
+          cd sample && xcodegen generate
+      - name: Start a simulated iPhone
+        run: |
+          udid=$(xcrun simctl list devices available -j | python3 -I -c '
+          import json, sys
+          runtimes = json.load(sys.stdin)["devices"]
+          for runtime in sorted((r for r in runtimes if "iOS" in r), reverse=True):
+              phones = [d for d in runtimes[runtime] if d["name"].startswith("iPhone")]
+              if phones:
+                  print(phones[0]["udid"])
+                  break
+          ')
+          test -n "$udid"
+          echo "UDID=$udid" >> "$GITHUB_ENV"
+          xcrun simctl boot "$udid"
+          xcrun simctl bootstatus "$udid"
+      - name: Walk the banner
+        run: >-
+          xcodebuild test -project sample/ConsentSample.xcodeproj -scheme ConsentSample
+          -destination "id=$UDID" -resultBundlePath walk.xcresult -derivedDataPath build
+      - name: The sample with every service starts
+        if: success() || failure()
+        run: >-
+          xcodebuild test -project sample/ConsentSample.xcodeproj -scheme ConsentSampleServices
+          -destination "id=$UDID" -resultBundlePath services.xcresult -derivedDataPath build
+      - name: Each forgotten line stops a trial copy
+        if: success() || failure()
+        run: >-
+          tools/check-trial-stops.sh "$UDID"
+          build/Build/Products/Debug-iphonesimulator/ConsentSampleServices.app
+      - name: A release builds only once the words and looks are approved
+        if: success() || failure()
+        run: |
+          release() {
+            xcodebuild build -project sample/ConsentSample.xcodeproj -scheme ConsentSample \
+              -configuration Release -destination "id=$UDID" -derivedDataPath release \
+              >release.txt 2>&1
+          }
+          if grep -q 'awaitingOwner = true' Sources/ConsentKit/Look.swift; then
+            if release; then echo "FAIL: a release was built"; exit 1; fi
+            grep "still await approval" release.txt
+          else
+            release || { tail -40 release.txt; exit 1; }
+          fi
+      - name: Keep the pictures
+        if: always()
+        run: |
+          for r in walk services; do
+            test -d "$r.xcresult" && xcrun xcresulttool export attachments \
+              --path "$r.xcresult" --output-path "pictures/$r" || true
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: simulator
+          path: |
+            pictures/
+            walk.xcresult

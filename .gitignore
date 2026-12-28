@@ -1,0 +1,10 @@
+.build/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+DerivedData/
+# The sample project is made from sample/project.yml.
+sample/*.xcodeproj/
+sample/Generated/
+build/
+*.xcresult

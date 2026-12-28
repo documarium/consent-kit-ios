@@ -1,0 +1,98 @@
+{
+  "rule": {
+    "id": "eu-opt-in",
+    "model": "opt-in",
+    "perPurpose": {
+      "functional": "ask",
+      "analytics": "ask",
+      "marketing": "ask"
+    },
+    "gpc": false,
+    "usLinks": false,
+    "texts": "eu"
+  },
+  "testRule": {
+    "id": "default-opt-in",
+    "model": "opt-in",
+    "perPurpose": {
+      "functional": "ask",
+      "analytics": "ask",
+      "marketing": "ask"
+    },
+    "gpc": false,
+    "usLinks": false,
+    "texts": "default"
+  },
+  "defaultsBeforeGpc": {
+    "ad_storage": "denied",
+    "analytics_storage": "denied",
+    "ad_user_data": "denied",
+    "ad_personalization": "denied",
+    "functionality_storage": "denied",
+    "personalization_storage": "denied",
+    "security_storage": "granted"
+  },
+  "config": {
+    "v": 1,
+    "key": "abc123def456",
+    "status": "on",
+    "name": "Shop",
+    "hosts": [
+      "example.com",
+      "shop.example.org"
+    ],
+    "shareAcrossSubdomains": false,
+    "cookieDomain": null,
+    "policyUrl": "https://example.com/privacy",
+    "languages": [
+      "en",
+      "de",
+      "ar"
+    ],
+    "ground": "auto",
+    "ownReopenLink": false,
+    "configVersion": 7,
+    "purposesVersion": 2,
+    "reaskAcceptedVersion": 1,
+    "ruleTableVersion": "2026-12-05.1",
+    "purposes": [
+      "analytics",
+      "marketing"
+    ],
+    "scripts": [
+      {
+        "name": "Google Analytics",
+        "purpose": "analytics",
+        "match": "www.googletagmanager.com",
+        "google": true
+      },
+      {
+        "name": "Ads",
+        "purpose": "marketing",
+        "match": "ads.example.net",
+        "google": false
+      },
+      {
+        "name": "Chat",
+        "purpose": "essential",
+        "match": "chat.example.com",
+        "google": false
+      }
+    ],
+    "textVersion": "2026-12-05.1:12",
+    "policyCopy": 3,
+    "recipients": {
+      "names": [
+        "Google",
+        "Meta"
+      ],
+      "count": 2,
+      "abroad": "us"
+    }
+  },
+  "uiHash": "c23093a00121e3b0c3535da9268e9761b0fdc12ada9974945fb4ca6c6e8026fa",
+  "stubSha256": "4b6637ebf9e036a8b929373a5e5c5164e415a5bca32ca184267c7715ba1982c8",
+  "base": "https://consent.documarium.com",
+  "status": "on",
+  "every": 24
+}
