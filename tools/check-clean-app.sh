@@ -36,9 +36,18 @@ public func ask() -> Bool {
 }
 END
 cd "$app"
-for configuration in Debug Release; do
+# A release refuses to build while a word or look still awaits approval.
+configurations="Debug Release"
+if grep -q 'awaitingOwner = true' "$root/Sources/ConsentKit/Look.swift"; then
+    configurations=Debug
+fi
+for configuration in $configurations; do
     xcodebuild build -scheme Clean -configuration "$configuration" \
         -destination 'generic/platform=iOS Simulator' -derivedDataPath "$app/build" \
-        -scmProvider system >build.txt 2>&1 || { tail -n 60 build.txt; exit 1; }
+        -scmProvider system >build.txt 2>&1 || {
+        grep -E 'error:|fatal:' build.txt || true
+        tail -n 60 build.txt
+        exit 1
+    }
 done
-echo "ok: a clean app builds with the kit from $url at $rev"
+echo "ok: a clean app builds ($configurations) with the kit from $url at $rev"

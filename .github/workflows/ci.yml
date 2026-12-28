@@ -82,10 +82,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           REVISION: ${{ github.event.pull_request.head.sha || github.sha }}
+          PRIVATE: ${{ github.event.repository.private }}
         run: |
-          # The address needs a sign-in only while the repository is private.
-          git config --global url."https://x-access-token:${GH_TOKEN}@github.com/".insteadOf \
-            "https://github.com/"
+          # Only a private repository needs a sign-in; a public one is added as a stranger would.
+          if [ "$PRIVATE" = true ]; then
+            git config --global url."https://x-access-token:${GH_TOKEN}@github.com/".insteadOf \
+              "https://github.com/"
+          fi
           tools/check-clean-app.sh "https://github.com/$GITHUB_REPOSITORY" "$REVISION"
       - name: Keep the pictures
         if: always()
