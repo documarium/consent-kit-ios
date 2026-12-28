@@ -77,6 +77,16 @@ jobs:
           else
             release || { tail -40 release.txt; exit 1; }
           fi
+      - name: A clean app adds the kit by its address
+        if: success() || failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REVISION: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          # The address needs a sign-in only while the repository is private.
+          git config --global url."https://x-access-token:${GH_TOKEN}@github.com/".insteadOf \
+            "https://github.com/"
+          tools/check-clean-app.sh "https://github.com/$GITHUB_REPOSITORY" "$REVISION"
       - name: Keep the pictures
         if: always()
         run: |
