@@ -12,8 +12,8 @@ In Xcode: **File, Add Package Dependencies**, the address of this repository, an
 `0.1.0`. Add the `ConsentKit` library to your app.
 
 A `consent-start.json` file in your app's target is what a first launch without a connection shows.
-The Apps page does not offer that file yet. Without it, such a launch shows nothing and allows
-nothing.
+Download it on your Apps page, under *For your developer*, and again before each release of your
+app. Without it, such a launch shows nothing and allows nothing.
 
 ## Use it
 
