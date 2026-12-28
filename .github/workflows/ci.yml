@@ -5,6 +5,11 @@ on:
   pull_request:
     types: [opened, synchronize, reopened, labeled]
   workflow_dispatch:
+    inputs:
+      version:
+        description: A released version for the clean app to add, such as 0.1.0. Empty adds this commit.
+        required: false
+        type: string
 permissions:
   contents: read
 concurrency:
@@ -81,7 +86,7 @@ jobs:
         if: success() || failure()
         env:
           GH_TOKEN: ${{ github.token }}
-          REVISION: ${{ github.event.pull_request.head.sha || github.sha }}
+          REVISION: ${{ inputs.version || github.event.pull_request.head.sha || github.sha }}
           PRIVATE: ${{ github.event.repository.private }}
         run: |
           # Only a private repository needs a sign-in; a public one is added as a stranger would.

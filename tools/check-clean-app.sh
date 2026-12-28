@@ -1,12 +1,17 @@
 #!/usr/bin/env bash
 # A blank package that adds the kit from its address, and takes nothing from this checkout, must
 # build for the iPhone, debug and release. For CI on a Mac:
-# tools/check-clean-app.sh [address] [revision]
+# tools/check-clean-app.sh [address] [revision or released version]
 set -euo pipefail
 root=$(cd "$(dirname "$0")/.." && pwd)
 url=${1:-$(git -C "$root" remote get-url origin)}
 rev=${2:-$(git -C "$root" rev-parse HEAD)}
 name=$(basename "$url" .git)
+# Three numbers are a released version, added the way a developer adds it.
+want="revision: \"$rev\""
+if [[ "$rev" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+    want="exact: \"$rev\""
+fi
 app=$(mktemp -d)
 trap 'rm -rf "$app"' EXIT
 mkdir -p "$app/Sources/Clean"
@@ -18,7 +23,7 @@ let package = Package(
     name: "Clean",
     platforms: [.iOS(.v15)],
     products: [.library(name: "Clean", targets: ["Clean"])],
-    dependencies: [.package(url: "$url", revision: "$rev")],
+    dependencies: [.package(url: "$url", $want)],
     targets: [.target(name: "Clean",
                       dependencies: [.product(name: "ConsentKit", package: "$name")])]
 )
