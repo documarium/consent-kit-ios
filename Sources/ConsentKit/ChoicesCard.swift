@@ -74,9 +74,9 @@ struct ChoicesCard: View {
         case "the companies that receive data":
             linked(recipients, width, "recipients").padding(.top, Look.paragraphGap)
         case "button":
-            ButtonRow(choices: buttons, width: width, theme: theme)
-                .padding(.top, Look.choicesRowMargin[0])
-                .padding(.bottom, Look.choicesRowMargin[2])
+            Held(theme: theme, margin: Look.choicesRowMargin) {
+                ButtonRow(choices: buttons, width: width, theme: theme)
+            }
         case "the consent ID":
             if let id = window.consentId {
                 words(id, Look.smallSize)

@@ -16,6 +16,7 @@ final class BannerUITests: XCTestCase {
         app.terminate()
         server?.stop()
         XCUIDevice.shared.appearance = .light
+        XCUIDevice.shared.orientation = .portrait
     }
 
     private func launch(answer: String? = nil, _ more: [String] = []) throws {
@@ -189,6 +190,43 @@ final class BannerUITests: XCTestCase {
         }
         button("accept_all").tap()
         gone("accept_all")
+    }
+
+    /// Sideways there is more card than screen: the choices stay at its foot.
+    func testSidewaysEveryChoiceStaysInView() throws {
+        try launch(answer: "answer-eu")
+        _ = appears("accept_all")
+        XCUIDevice.shared.orientation = .landscapeLeft
+        picture("first-sideways")
+        XCTAssertTrue(button("accept_all").isHittable)
+        XCTAssertTrue(button("reject_all").isHittable)
+        app.textViews["words"].links.firstMatch.tap()
+        _ = appears("save")
+        picture("choices-sideways")
+        for id in ["reject_all", "save", "accept_all"] {
+            XCTAssertTrue(button(id).isHittable, id)
+            XCTAssertGreaterThanOrEqual(button(id).frame.height, 44, id)
+        }
+        app.swipeUp()
+        app.swipeUp()
+        app.swipeUp()
+        picture("choices-sideways-end")
+        button("reject_all").tap()
+        gone("reject_all")
+        XCTAssertEqual(allowed, "nothing")
+    }
+
+    /// The first screen at the largest text shows its choices without a scroll.
+    func testTheLargestTextShowsTheChoicesAtOnce() throws {
+        try launch(answer: "answer-eu", [
+            "-UIPreferredContentSizeCategoryName",
+            "UICTContentSizeCategoryAccessibilityXXXL",
+        ])
+        _ = appears("accept_all")
+        picture("largest-first")
+        XCTAssertTrue(button("reject_all").isHittable)
+        XCTAssertTrue(button("accept_all").isHittable)
+        sameSize()
     }
 
     /// The choices window's policy link, at the phone's usual text size and at the largest.

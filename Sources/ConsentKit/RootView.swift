@@ -53,6 +53,86 @@ private struct FrameKey: PreferenceKey {
     }
 }
 
+private struct PlaceKey: PreferenceKey {
+    static var defaultValue = CGRect.zero
+    static func reduce(value: inout CGRect, nextValue: () -> CGRect) {
+        let next = nextValue()
+        if next != .zero { value = next }
+    }
+}
+
+private struct CardHeightKey: EnvironmentKey {
+    static let defaultValue: CGFloat = 0
+}
+
+private extension EnvironmentValues {
+    /// How much of the card is on the screen.
+    var cardHeight: CGFloat {
+        get { self[CardHeightKey.self] }
+        set { self[CardHeightKey.self] = newValue }
+    }
+}
+
+private let cardSpace = "consent-card"
+
+/// The row of choices, with these margins around it. Where there is more card than screen it stays
+/// at the card's foot while the words scroll behind it. Where it would take more than 60% of the
+/// card, as at the largest text on a phone held sideways, it scrolls with them.
+struct Held<Content: View>: View {
+    let theme: Theme
+    let top: CGFloat
+    let bottom: CGFloat
+    let content: Content
+
+    @Environment(\.cardHeight) private var card
+    /// The row's own place, wherever it is drawn.
+    @State private var place = CGRect.zero
+
+    init(theme: Theme, margin: [CGFloat], @ViewBuilder content: () -> Content) {
+        self.theme = theme
+        top = margin[0]
+        bottom = margin[2]
+        self.content = content()
+    }
+
+    private var move: CGFloat {
+        guard card > 0, place.height <= card * 0.6 else { return 0 }
+        return min(0, card - place.maxY)
+    }
+
+    var body: some View {
+        // The air is the row's own, so that nothing moves where it need not stay.
+        let air = Look.rowGap
+        let held = move < -0.5
+        content
+            .padding(.vertical, air)
+            .background(
+                // While held it is solid, and takes the touches that land on it.
+                ZStack {
+                    theme.ground
+                    VStack(spacing: 0) {
+                        theme.edge.frame(height: 1)
+                        Spacer(minLength: 0)
+                        theme.edge.frame(height: 1)
+                    }
+                }
+                .contentShape(Rectangle())
+                .onTapGesture {}
+                .opacity(held ? 1 : 0)
+                .allowsHitTesting(held)
+                .accessibilityHidden(true))
+            .offset(y: move)
+            // Read after the offset, so this is the place in the layout and not where it is drawn.
+            .background(GeometryReader { g in
+                Color.clear.preference(key: PlaceKey.self, value: g.frame(in: .named(cardSpace)))
+            })
+            .onPreferenceChange(PlaceKey.self) { place = $0 }
+            .padding(.top, top - air)
+            .padding(.bottom, bottom - air)
+            .zIndex(1)
+    }
+}
+
 /// The card, where the website puts it: at the foot, as wide as the website's where there is room,
 /// the full width less its margins where there is not. It scrolls rather than leave the screen.
 struct CardView<Content: View>: View {
@@ -112,6 +192,8 @@ struct CardView<Content: View>: View {
                 })
         }
         .onPreferenceChange(HeightKey.self) { height = $0 }
+        .environment(\.cardHeight, min(height, limit))
+        .coordinateSpace(name: cardSpace)
         .frame(width: width, height: min(height, limit))
         .background(Glass(theme: theme, choices: choices))
         .clipShape(radius)

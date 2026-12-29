@@ -76,9 +76,9 @@ struct BannerCard: View {
                     }
                 }
                 .sized
-                ButtonRow(choices: buttons, width: width, theme: theme)
-                    .padding(.top, Look.rowMargin[0])
-                    .padding(.bottom, Look.rowMargin[2])
+                Held(theme: theme, margin: Look.rowMargin) {
+                    ButtonRow(choices: buttons, width: width, theme: theme)
+                }
             }
         }
         // Read as one card, the title first.
