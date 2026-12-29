@@ -1,7 +1,8 @@
 # Privacy choices banner for iPhone
 
 An **early version**. It has been tested on simulated phones only: no real phone, and nobody has
-listened to it with a screen reader. Version `0.1.0` is the first one.
+listened to it with a screen reader. Version `0.1.1` is the current one. The iPhone kit works the
+same as in `0.1.0`.
 
 A native screen that asks your app's users what they allow, drawn from the settings on your Apps page
 in Documarium. iOS 15 and later, iPhone and iPad. No web view, no other library, no device ID.
@@ -9,7 +10,7 @@ in Documarium. iOS 15 and later, iPhone and iPad. No web view, no other library,
 ## Add it
 
 In Xcode: **File, Add Package Dependencies**, the address of this repository, and the version
-`0.1.0`. Add the `ConsentKit` library to your app.
+`0.1.1`. Add the `ConsentKit` library to your app.
 
 A `consent-start.json` file in your app's target is what a first launch without a connection shows.
 Download it on your Apps page, under *For your developer*, and again before each release of your
