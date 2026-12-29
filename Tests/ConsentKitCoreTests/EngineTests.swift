@@ -586,6 +586,57 @@ final class EngineTests: XCTestCase {
         XCTAssertEqual(0, other.waitingRecords)
     }
 
+    /// The app as it opens with another key.
+    private func otherKey(_ phone: Phone, _ appKey: String) -> Engine {
+        let e = engine(phone, appKey)
+        e.start()
+        return e
+    }
+
+    func testANewAppKeyKeepsEarlierRefusalsAndNeverAYes() {
+        let phone = Phone()
+        phone.answerText = answer("answer-us")
+        let e = started(phone)
+        let s = Screen()
+        e.openChoices(s)
+        e.choose(s.windows[0].drawn, "reject_all")
+        XCTAssertEqual([], allowed(e))
+
+        XCTAssertEqual([], allowed(otherKey(phone, "zzzz0000zzzz0000")))
+        // Still so on the next launch, and under a third key.
+        XCTAssertEqual([], allowed(otherKey(phone, "zzzz0000zzzz0000")))
+        XCTAssertEqual([], allowed(otherKey(phone, "yyyy0000yyyy0000")))
+
+        // A new choice speaks for itself.
+        let second = Screen()
+        let other = otherKey(phone, "zzzz0000zzzz0000")
+        other.openChoices(second)
+        other.choose(second.windows[0].drawn, "accept_all")
+        XCTAssertEqual(Set(Purpose.allCases), allowed(otherKey(phone, "zzzz0000zzzz0000")))
+    }
+
+    func testACarriedRefusalLastsAsLongAsTheChoiceWouldButANoToAdvertisingStays() {
+        let phone = Phone()
+        phone.answerText = answer("answer-us")
+        let e = started(phone)
+        let s = Screen()
+        e.openChoices(s)
+        e.choose(s.windows[0].drawn, "reject_all")
+        phone.now += 400 * 24 * 60 * 60_000
+        let other = otherKey(phone, "zzzz0000zzzz0000")
+        XCTAssertFalse(other.isAllowed(.marketing))
+        XCTAssertTrue(other.isAllowed(.analytics))
+    }
+
+    func testANewAppKeyDoesNotCarryAYesWhereAYesIsNeeded() {
+        let phone = Phone()
+        let e = started(phone)
+        let s = Screen()
+        e.showIfNeeded(s)
+        press(e, s, "accept_all")
+        XCTAssertEqual([], allowed(otherKey(phone, "zzzz0000zzzz0000")))
+    }
+
     func testTheConsentIdStaysAndIsShownOnlyOnceThereIsOne() {
         let phone = Phone()
         let e = started(phone)

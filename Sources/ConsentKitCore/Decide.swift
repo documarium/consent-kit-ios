@@ -14,11 +14,11 @@ public enum Decide {
         public let asking: [Purpose]
         /// The stored choice, if still in force.
         public let valid: Stored?
-        public let noAds: Bool
-        public let noSold: Bool
+        public fileprivate(set) var noAds: Bool
+        public fileprivate(set) var noSold: Bool
         /// Under the US rule, measuring by a company that may use the data itself is a sale.
         public let sold: Bool
-        public let granted: Choices
+        public fileprivate(set) var granted: Choices
         public let ask: Ask
     }
 
@@ -46,6 +46,30 @@ public enum Decide {
         // A notice or a dismissal made under a notice rule never grants in an opt-in region.
         if rule.optIn && !s.optInModel && !explicit.contains(s.a) { return false }
         return true
+    }
+
+    /// Takes away what the person refused under an app key the app no longer uses, until they choose
+    /// again under this one. Only a no is carried, never a yes. It lasts as long as that choice
+    /// would have; a no to advertising or to sold measuring stays, as it does under one key.
+    static func carry(_ d: inout Decision, _ rule: Rule, _ earlier: Stored, _ now: Int64) {
+        d.noAds = storedNo(earlier, earlier.n, .marketing)
+        d.noSold = storedNo(earlier, earlier.s, .analytics)
+        var c = d.granted
+        if withinConsentAge(earlier, now) {
+            for p in Purpose.allCases where refused(earlier, p) { c[p] = false }
+        }
+        d.granted = lessRefused(c, rule, gpc: false, noAds: d.noAds,
+                                noMeasuring: d.sold && d.noSold)
+    }
+
+    private static func refused(_ s: Stored, _ p: Purpose) -> Bool {
+        switch s.a {
+        case "reject_all": return true
+        case "custom", "withdraw": return !s.c[p]
+        // Under a notice, what is off was refused before; under opt-in it was never asked.
+        case "notice_ok": return !s.optInModel && !s.c[p]
+        default: return false
+        }
     }
 
     /// The no a stored choice carries for a purpose, whatever its age.
