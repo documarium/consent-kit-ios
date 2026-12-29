@@ -86,6 +86,8 @@ public final class Engine {
 
     // The stored state.
     private var choice: Stored?
+    /// The choice made under an app key used before, kept only for what it refused.
+    private var earlier: Stored?
     private var answer: String?
     private var answerAt: Int64 = 0
     private var highestConfigVersion = 0
@@ -231,6 +233,8 @@ public final class Engine {
                                      previous: d.valid?.c)
         let id = choice?.id ?? host.newId()
         let now = host.now
+        // OK on a notice chooses nothing: what was refused before it still speaks.
+        if action != "notice_ok" { earlier = nil }
         choice = Stored(id: id, c: o.choices, a: o.action, optInModel: drawn.rule.optIn, at: now,
                         cv: drawn.config.configVersion, pv: drawn.config.purposesVersion,
                         rv: drawn.config.reaskAcceptedVersion, n: o.noAds, s: o.noSold)
@@ -294,10 +298,13 @@ public final class Engine {
 
     private func decide(_ d: Drawn) -> Decide.Decision {
         let c = d.config
-        return Decide.decide(rule: d.rule, declared: c.purposes, purposesVersion: c.purposesVersion,
-                             reaskAcceptedVersion: c.reaskAcceptedVersion,
-                             measuringSold: c.measuringSold, stored: choice, now: host.now,
-                             gpc: false)
+        var decision = Decide.decide(rule: d.rule, declared: c.purposes,
+                                     purposesVersion: c.purposesVersion,
+                                     reaskAcceptedVersion: c.reaskAcceptedVersion,
+                                     measuringSold: c.measuringSold, stored: choice, now: host.now,
+                                     gpc: false)
+        if let earlier = earlier { Decide.carry(&decision, d.rule, earlier, host.now) }
+        return decision
     }
 
     /// Works out what is allowed and tells the listeners when it changed, or when told to.
@@ -538,9 +545,16 @@ public final class Engine {
                                 refusedAt: Int64(item["refusedAt"]?.number ?? 0),
                                 notFoundAt: Int64(item["notFoundAt"]?.number ?? 0)))
         }
-        // Another app key is another banner: its settings and choices are not this one's.
-        guard o["appKey"]?.string == appKey else { return }
+        // Another app key is another banner: its settings and choices are not this one's,
+        // but a no given before is still a no.
+        guard o["appKey"]?.string == appKey else {
+            let last = Stored(json: o["choice"])
+            let before = Stored(json: o["earlier"])
+            earlier = before != nil && last?.a == "notice_ok" ? before : last ?? before
+            return
+        }
         choice = Stored(json: o["choice"])
+        earlier = Stored(json: o["earlier"])
         answer = o["answer"]?.string
         answerAt = Int64(o["answerAt"]?.number ?? 0)
         highestConfigVersion = o["highestConfigVersion"]?.int ?? 0
@@ -568,6 +582,7 @@ public final class Engine {
             "queue": .array(queue.map { $0.json }),
         ]
         if let c = choice { o["choice"] = c.json }
+        if let e = earlier { o["earlier"] = e.json }
         if let a = answer { o["answer"] = .string(a) }
         host.save(JSON.object(o).text)
     }

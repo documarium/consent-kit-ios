@@ -586,6 +586,123 @@ final class EngineTests: XCTestCase {
         XCTAssertEqual(0, other.waitingRecords)
     }
 
+    /// The app as it opens with another key.
+    private func otherKey(_ phone: Phone, _ appKey: String) -> Engine {
+        let e = engine(phone, appKey)
+        e.start()
+        return e
+    }
+
+    func testANewAppKeyKeepsEarlierRefusalsAndNeverAYes() {
+        let phone = Phone()
+        phone.answerText = answer("answer-us")
+        let e = started(phone)
+        let s = Screen()
+        e.openChoices(s)
+        e.choose(s.windows[0].drawn, "reject_all")
+        XCTAssertEqual([], allowed(e))
+
+        XCTAssertEqual([], allowed(otherKey(phone, "zzzz0000zzzz0000")))
+        // Still so on the next launch, and under a third key.
+        XCTAssertEqual([], allowed(otherKey(phone, "zzzz0000zzzz0000")))
+        XCTAssertEqual([], allowed(otherKey(phone, "yyyy0000yyyy0000")))
+
+        // A new choice speaks for itself.
+        let second = Screen()
+        let other = otherKey(phone, "zzzz0000zzzz0000")
+        other.openChoices(second)
+        other.choose(second.windows[0].drawn, "accept_all")
+        XCTAssertEqual(Set(Purpose.allCases), allowed(otherKey(phone, "zzzz0000zzzz0000")))
+    }
+
+    func testACarriedRefusalLastsAsLongAsTheChoiceWouldButANoToAdvertisingStays() {
+        let phone = Phone()
+        phone.answerText = answer("answer-us")
+        let e = started(phone)
+        let s = Screen()
+        e.openChoices(s)
+        e.choose(s.windows[0].drawn, "reject_all")
+        phone.now += 400 * 24 * 60 * 60_000
+        let other = otherKey(phone, "zzzz0000zzzz0000")
+        XCTAssertFalse(other.isAllowed(.marketing))
+        XCTAssertTrue(other.isAllowed(.analytics))
+    }
+
+    func testANewAppKeyDoesNotCarryAYesWhereAYesIsNeeded() {
+        let phone = Phone()
+        let e = started(phone)
+        let s = Screen()
+        e.showIfNeeded(s)
+        press(e, s, "accept_all")
+        XCTAssertEqual([], allowed(otherKey(phone, "zzzz0000zzzz0000")))
+    }
+
+    /// Canada's rule: it asks before advertising and only tells about the rest.
+    private func underCanadasRule(_ text: String) -> String {
+        changed(text, "rule", JSON.parse("""
+            {"id":"ca-notice","model":"opt-in","perPurpose":{"functional":"notice",\
+            "analytics":"notice","marketing":"ask"},"gpc":false,"usLinks":false,"texts":"ca"}
+            """)!)
+    }
+
+    func testOKOnANoticeUnderANewKeyKeepsWhatWasRefused() {
+        let phone = Phone()
+        let e = started(phone)
+        let s = Screen()
+        e.showIfNeeded(s)
+        press(e, s, "reject_all")
+
+        phone.answerText = answer("answer-us")
+        let other = otherKey(phone, "zzzz0000zzzz0000")
+        let notice = Screen()
+        other.showIfNeeded(notice)
+        XCTAssertEqual(1, notice.banners.count)
+        press(other, notice, "notice_ok")
+        XCTAssertEqual([], allowed(other))
+        XCTAssertFalse(other.mayAskTracking)
+
+        // The rule moves to one that only tells about measuring: the no still holds.
+        phone.answerText = underCanadasRule(answer("answer-us"))
+        phone.now += 25 * 60 * 60_000
+        other.foreground()
+        XCTAssertEqual([], allowed(other))
+        XCTAssertEqual([], allowed(otherKey(phone, "yyyy0000yyyy0000")))
+    }
+
+    func testOKOnANoticeUnderOneNewKeyDoesNotLoseTheNoForTheNext() {
+        let phone = Phone()
+        phone.answerText = underCanadasRule(
+            changed(answer("answer-us"), "config.purposes", JSON.parse("[\"analytics\"]")!))
+        let e = started(phone)
+        let s = Screen()
+        e.openChoices(s)
+        e.choose(s.windows[0].drawn, "reject_all")
+        let other = otherKey(phone, "zzzz0000zzzz0000")
+        let notice = Screen()
+        other.showIfNeeded(notice)
+        press(other, notice, "notice_ok")
+        XCTAssertEqual([], allowed(other))
+        XCTAssertEqual([], allowed(otherKey(phone, "yyyy0000yyyy0000")))
+    }
+
+    func testASavedSwitchIsCarriedByItself() {
+        let phone = Phone()
+        phone.answerText = answer("answer-us")
+        let e = started(phone)
+        let s = Screen()
+        e.openChoices(s)
+        var saved = e.granted
+        saved[.marketing] = false
+        e.choose(s.windows[0].drawn, "custom", custom: saved)
+        let other = otherKey(phone, "zzzz0000zzzz0000")
+        XCTAssertFalse(other.isAllowed(.marketing))
+        XCTAssertTrue(other.isAllowed(.analytics))
+        // The choices window shows it off.
+        XCTAssertFalse(other.granted[.marketing])
+        XCTAssertTrue(other.granted[.analytics])
+        XCTAssertFalse(other.mayAskTracking)
+    }
+
     func testTheConsentIdStaysAndIsShownOnlyOnceThereIsOne() {
         let phone = Phone()
         let e = started(phone)
