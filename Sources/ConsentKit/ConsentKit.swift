@@ -20,7 +20,7 @@ public typealias Purpose = ConsentKitCore.Purpose
 /// Call everything but `isAllowed` on the main thread; from elsewhere the call moves there.
 public enum ConsentKit {
     /// This release of the kit.
-    public static let version = "0.1.0"
+    public static let version = "0.1.1"
 
     static let base = "https://consent.documarium.com"
 
