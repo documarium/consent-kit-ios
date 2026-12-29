@@ -64,10 +64,13 @@ public final class Engine {
         var refusals: Int
         /// When the last one was counted.
         var refusedAt: Int64 = 0
+        /// When our address last didn't know the key, one the app no longer has.
+        var notFoundAt: Int64 = 0
 
         var json: JSON {
             .object(["key": .string(key), "body": body, "refusals": .number(Double(refusals)),
-                     "refusedAt": .number(Double(refusedAt))])
+                     "refusedAt": .number(Double(refusedAt)),
+                     "notFoundAt": .number(Double(notFoundAt))])
         }
     }
 
@@ -96,7 +99,8 @@ public final class Engine {
     private var asking = false
     /// After a failed ask, nothing asks again before this.
     private var askAfter: Int64 = 0
-    private var sending = false
+    /// The record being sent, by its event ID, if one is.
+    private var inFlight: String?
     private var sendRetries = 0
     /// Only the newest timer for sending does anything.
     private var sendTimer = 0
@@ -459,20 +463,33 @@ public final class Engine {
     private func enqueue(_ item: Queued) {
         queue.append(item)
         // The newest is never dropped, nor is the one being sent.
-        var i = sending ? 1 : 0
+        var i = 0
         while queue.count > Engine.queueMax && i < queue.count - 1 {
-            if Engine.droppable(queue[i]) { queue.remove(at: i) } else { i += 1 }
+            if queue[i].id != inFlight && Engine.droppable(queue[i]) { queue.remove(at: i) } else { i += 1 }
         }
     }
 
     public func flush() {
-        guard !sending, let head = queue.first else { return }
-        sending = true
-        host.post("/a/\(head.key)", head.body.text) { status in self.sent(head.id, status) }
+        guard inFlight == nil, let item = next() else { return }
+        inFlight = item.id
+        host.post("/a/\(item.key)", item.body.text) { status in self.sent(item.id, status) }
+    }
+
+    /// The oldest record that may go now. One whose key the app no longer has, and that our address
+    /// did not know, waits a day so that it holds nothing back. It is kept: that key may work again.
+    private func next() -> Queued? {
+        let now = host.now
+        return queue.first { $0.key == appKey || abs(now - $0.notFoundAt) >= Engine.dayMs }
     }
 
     private func sent(_ id: String, _ status: Int) {
-        sending = false
+        inFlight = nil
+        if status == 404, let at = queue.firstIndex(where: { $0.id == id }), queue[at].key != appKey {
+            queue[at].notFoundAt = host.now
+            save()
+            flush()
+            return
+        }
         let arrived = status >= 200 && status < 300
         let malformed = status == 400 || status == 413 || status == 415
         if let at = queue.firstIndex(where: { $0.id == id }) {
@@ -482,7 +499,7 @@ public final class Engine {
             }
             // A refused yes with a later record behind it goes now: that one stands in for it, and
             // would otherwise wait for days. A refused no is never passed.
-            let stoodInFor = malformed && queue.count > 1 && Engine.droppable(queue[at])
+            let stoodInFor = malformed && at < queue.count - 1 && Engine.droppable(queue[at])
             if arrived || stoodInFor || (malformed && queue[at].refusals >= Engine.refusalsMax) {
                 queue.remove(at: at)
                 save()
@@ -518,7 +535,8 @@ public final class Engine {
             else { continue }
             queue.append(Queued(id: id, key: key, body: body,
                                 refusals: item["refusals"]?.int ?? 0,
-                                refusedAt: Int64(item["refusedAt"]?.number ?? 0)))
+                                refusedAt: Int64(item["refusedAt"]?.number ?? 0),
+                                notFoundAt: Int64(item["notFoundAt"]?.number ?? 0)))
         }
         // Another app key is another banner: its settings and choices are not this one's.
         guard o["appKey"]?.string == appKey else { return }
