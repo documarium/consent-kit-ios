@@ -110,15 +110,26 @@ public struct Words: Sendable {
                 parts.count > 1 ? String(parts[1]) : "")
     }
 
+    /// How many companies would receive personal data, and that it may leave the European
+    /// Economic Area where one of them may process it there. `nil` where no company is listed.
+    public func receivesWords(_ recipients: Config.Recipients?) -> String? {
+        guard let r = recipients, !r.names.isEmpty else { return nil }
+        let text = t("text.receives", ["count": String(r.count)])
+        return r.abroad == nil ? text : text + " " + t("text.receives.abroad")
+    }
+
     /// The first screen's words before its settings link and after it.
-    public func firstWords(_ name: String, running: String?, asking: String) -> (String, String) {
+    /// `receives` is `receivesWords`, where it is said.
+    public func firstWords(_ name: String, running: String?, asking: String,
+                           receives: String? = nil) -> (String, String) {
         let question = t(running == nil ? "text" : "text.more", ["purposes": asking])
         var before = ""
         if let running = running {
             before = t("notice.text", ["name": name, "purposes": running]) + " "
         }
         let withdraw = splitAt("text.withdraw", "button")
-        return (before + question + " " + withdraw.0, withdraw.1)
+        let said = receives.map { $0 + " " } ?? ""
+        return (before + question + " " + said + withdraw.0, withdraw.1)
     }
 
     /// The notice's sentence, and that information may be sold where it may.

@@ -19,7 +19,9 @@ struct ChoicesCard: View {
     private var parts: [String] {
         var seen = Set<String>()
         return names.filter {
-            $0 != "close" && $0 != "where they may be" && seen.insert($0).inserted
+            $0 != "close" && $0 != "where they may be"
+                && $0 != "that data may be processed in other countries"
+                && seen.insert($0).inserted
         }
     }
 
@@ -60,6 +62,10 @@ struct ChoicesCard: View {
         case "the window\u{2019}s first sentence":
             words(window.intro, 1).padding(.bottom, Look.introGap)
                 .accessibilityIdentifier("intro")
+        case "the right Do Not Sell or Share is for":
+            words(window.doNotSellRight ?? "", Look.smallSize)
+                .padding(.top, Look.paragraphGap)
+                .accessibilityIdentifier("do-not-sell-right")
         case "Do Not Sell or Share, across the window":
             ButtonRow(choices: [Choice(id: "do-not-sell-now", label: window.doNotSell ?? "") {
                 press.choose(window.drawn, "custom",

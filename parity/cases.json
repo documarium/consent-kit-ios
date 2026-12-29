@@ -1820,6 +1820,188 @@
           "marketing": false
         }
       }
+    },
+    {
+      "name": "Morocco: an acceptance 181 days old is still in force",
+      "rule": {
+        "id": "default-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "default"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": true,
+            "marketing": true
+          },
+          "a": "accept_all",
+          "m": "opt-in",
+          "at": 1782727200000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "days": 181,
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "none",
+        "allowed": {
+          "functional": true,
+          "analytics": true,
+          "marketing": true
+        }
+      }
+    },
+    {
+      "name": "Morocco: an acceptance older than 181 days is asked again",
+      "rule": {
+        "id": "default-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "default"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": true,
+            "marketing": true
+          },
+          "a": "accept_all",
+          "m": "opt-in",
+          "at": 1782684000000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "days": 181,
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "first",
+        "allowed": {
+          "functional": false,
+          "analytics": false,
+          "marketing": false
+        }
+      }
+    },
+    {
+      "name": "EU: an acceptance 181 and a half days old is in force",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "purposesVersion": 2,
+        "reaskAcceptedVersion": 3,
+        "languages": [
+          "en",
+          "de"
+        ]
+      },
+      "stored": [
+        {
+          "v": 1,
+          "id": "6f1c2b3a-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+          "c": {
+            "functional": true,
+            "analytics": true,
+            "marketing": true
+          },
+          "a": "accept_all",
+          "m": "opt-in",
+          "at": 1782684000000,
+          "cv": 3,
+          "pv": 2,
+          "rv": 1
+        }
+      ],
+      "now": 1798365600000,
+      "gpc": false,
+      "visitor": [
+        "en-GB"
+      ],
+      "expect": {
+        "language": "en",
+        "noAds": false,
+        "noSold": false,
+        "ask": "none",
+        "allowed": {
+          "functional": true,
+          "analytics": true,
+          "marketing": true
+        }
+      }
     }
   ],
   "aboutWords": "What the banner does to its words as it draws them, for a site called Shop. Answers written by hand from the words files. lead and end are the first screen's words around its settings link, given only where that screen asks; signal is gpcHonoured.",
@@ -2116,6 +2298,7 @@
       "expect": [
         "title, for a screen reader only#title",
         "the question#text.more | text",
+        "how many companies would receive data#text.receives",
         "the withdrawal sentence, the settings link inside it#text.withdraw",
         "the policy link, a sentence#policy",
         "button#rejectAll",
@@ -2341,6 +2524,7 @@
         "title#privacyChoices | reopen",
         "close#choices.close",
         "the window’s first sentence#choices.intro",
+        "the right Do Not Sell or Share is for#doNotSell.right",
         "Do Not Sell or Share, across the window#doNotSell",
         "the California line#limit.yes | limit.none | limit.unknown",
         "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
@@ -2476,6 +2660,184 @@
         "button#ok",
         "button, with California’s icon under a US rule#privacyChoices"
       ]
+    },
+    {
+      "name": "Switzerland window, companies named: data may be processed in other countries",
+      "screen": "choices",
+      "rule": {
+        "id": "ch-mixed",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "ch"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "policyUrl": "https://example.com/privacy",
+        "ownReopenLink": false,
+        "recipients": {
+          "names": [
+            "Google"
+          ],
+          "abroad": "us"
+        }
+      },
+      "gpc": false,
+      "expect": [
+        "title#privacyChoices | reopen",
+        "close#choices.close",
+        "the window’s first sentence#choices.intro",
+        "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
+        "the companies that receive data#recipients",
+        "that data may be processed in other countries#recipients.elsewhere.us | recipients.elsewhere",
+        "button#save",
+        "button#rejectAll",
+        "button#acceptAll",
+        "the consent ID#consentId",
+        "the policy link#policy"
+      ],
+      "elsewhere": true
+    },
+    {
+      "name": "Switzerland window, the answer says nothing of other countries: no sentence on where",
+      "screen": "choices",
+      "rule": {
+        "id": "ch-mixed",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "notice",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "ch"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "policyUrl": "https://example.com/privacy",
+        "ownReopenLink": false,
+        "recipients": {
+          "names": [
+            "Google"
+          ],
+          "abroad": "us"
+        }
+      },
+      "gpc": false,
+      "expect": [
+        "title#privacyChoices | reopen",
+        "close#choices.close",
+        "the window’s first sentence#choices.intro",
+        "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
+        "the companies that receive data#recipients",
+        "button#save",
+        "button#rejectAll",
+        "button#acceptAll",
+        "the consent ID#consentId",
+        "the policy link#policy"
+      ]
+    },
+    {
+      "name": "EU texts outside Europe, companies kept in the EEA: other countries is said",
+      "screen": "choices",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "policyUrl": "https://example.com/privacy",
+        "ownReopenLink": false,
+        "recipients": {
+          "names": [
+            "Google"
+          ],
+          "abroad": false
+        }
+      },
+      "gpc": false,
+      "expect": [
+        "title#privacyChoices | reopen",
+        "close#choices.close",
+        "the window’s first sentence#choices.intro",
+        "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
+        "the companies that receive data#recipients",
+        "that data may be processed in other countries#recipients.elsewhere.us | recipients.elsewhere",
+        "button#save",
+        "button#rejectAll",
+        "button#acceptAll",
+        "the consent ID#consentId",
+        "the policy link#policy"
+      ],
+      "elsewhere": true
+    },
+    {
+      "name": "EU texts, companies abroad, other countries flagged: the EEA sentence alone",
+      "screen": "choices",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "policyUrl": "https://example.com/privacy",
+        "ownReopenLink": false,
+        "recipients": {
+          "names": [
+            "Google"
+          ],
+          "abroad": "us"
+        }
+      },
+      "gpc": false,
+      "expect": [
+        "title#privacyChoices | reopen",
+        "close#choices.close",
+        "the window’s first sentence#choices.intro",
+        "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
+        "the companies that receive data#recipients",
+        "where they may be#recipients.abroad.us | recipients.abroad",
+        "button#save",
+        "button#rejectAll",
+        "button#acceptAll",
+        "the consent ID#consentId",
+        "the policy link#policy"
+      ],
+      "elsewhere": true
     }
   ],
   "aboutAppWords": "The app's first screen and notice in the app words, for an app on a banner called Shop. lead and end only where the screen asks. Answers read through by hand; both kits answer them from the words they carry.",
@@ -2720,6 +3082,91 @@
         "notice": "Shop は、アプリの利用状況の測定、パーソナライズ広告のためにトラッキングを使用します。",
         "stop": "。",
         "title": "Shop のプライバシーの選択"
+      }
+    },
+    {
+      "name": "App, EU, English, companies listed: how many, and that data may leave the EEA",
+      "lang": "en",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "purposes": [
+        "analytics",
+        "marketing"
+      ],
+      "asking": [
+        "analytics",
+        "marketing"
+      ],
+      "scripts": [],
+      "ownReopenLink": false,
+      "measuringSold": false,
+      "expect": {
+        "lead": "Allow tracking for measuring how the app is used and personalised ads? Companies that would receive personal data: 3. It may be processed outside the European Economic Area. You can withdraw your consent at any time in ",
+        "end": ", in the app’s settings.",
+        "settings": "Privacy choices",
+        "notice": "Shop uses tracking for measuring how the app is used and personalised ads.",
+        "stop": ".",
+        "title": "Privacy choices in Shop"
+      },
+      "recipients": {
+        "names": [
+          "Google",
+          "Meta"
+        ],
+        "count": 3,
+        "abroad": "us"
+      }
+    },
+    {
+      "name": "App, EU, English, companies kept in the EEA: how many, nothing on abroad",
+      "lang": "en",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "purposes": [
+        "analytics",
+        "marketing"
+      ],
+      "asking": [
+        "analytics",
+        "marketing"
+      ],
+      "scripts": [],
+      "ownReopenLink": false,
+      "measuringSold": false,
+      "expect": {
+        "lead": "Allow tracking for measuring how the app is used and personalised ads? Companies that would receive personal data: 1. You can withdraw your consent at any time in ",
+        "end": ", in the app’s settings.",
+        "settings": "Privacy choices",
+        "notice": "Shop uses tracking for measuring how the app is used and personalised ads.",
+        "stop": ".",
+        "title": "Privacy choices in Shop"
+      },
+      "recipients": {
+        "names": [
+          "Google"
+        ],
+        "count": 1,
+        "abroad": false
       }
     }
   ],

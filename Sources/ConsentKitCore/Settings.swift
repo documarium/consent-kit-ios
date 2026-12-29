@@ -32,6 +32,9 @@ public struct Settings: Sendable {
     public var rule: Rule?
     public let testRule: Rule?
     public let middle: Bool
+    public private(set) var elsewhere = false
+    /// How long a choice made under an opt-in rule is kept here, where the answer says.
+    public private(set) var optInDays = Decide.consentOptInDays
     /// Words the text carried, by language.
     public var words: [String: WordSet]
 
@@ -67,6 +70,8 @@ public struct Settings: Sendable {
         }
         testRule = Rule(json: o["testRule"])
         middle = o["middle"]?.bool ?? false
+        elsewhere = o["elsewhere"]?.bool ?? false
+        if let days = o["days"]?.number, days >= 1, days <= 36500 { optInDays = Int(days) }
         var words: [String: WordSet] = [:]
         Settings.add(&words, o["words"])
         for (_, w) in o["wordsByLanguage"]?.object ?? [:] { Settings.add(&words, w) }

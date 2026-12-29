@@ -286,7 +286,8 @@ public final class Engine {
         var lang = Words.pickLanguage(mine, host.languages, ruleId: rule.id)
         if bundledWords[lang] == nil { lang = "en" }
         return Drawn(rule: rule, ruleFrom: from, config: config, lang: lang,
-                     wordsHash: wordsFor(lang, s.words).hash)
+                     wordsHash: wordsFor(lang, s.words).hash,
+                     elsewhere: s.elsewhere, optInDays: s.optInDays)
     }
 
     private func words(_ d: Drawn, _ s: Settings) -> Words {
@@ -302,8 +303,10 @@ public final class Engine {
                                      purposesVersion: c.purposesVersion,
                                      reaskAcceptedVersion: c.reaskAcceptedVersion,
                                      measuringSold: c.measuringSold, stored: choice, now: host.now,
-                                     gpc: false)
-        if let earlier = earlier { Decide.carry(&decision, d.rule, earlier, host.now) }
+                                     gpc: false, optInDays: d.optInDays)
+        if let earlier = earlier {
+            Decide.carry(&decision, d.rule, earlier, host.now, d.optInDays)
+        }
         return decision
     }
 

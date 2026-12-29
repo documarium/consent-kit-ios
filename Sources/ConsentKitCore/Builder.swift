@@ -5,7 +5,7 @@ enum Builder {
         return Elements.Input(rule: d.rule, purposes: c.purposes, policyUrl: c.policyUrl,
                               ownReopenLink: c.ownReopenLink, measuringSold: c.measuringSold,
                               recipients: c.recipients?.names.count ?? 0,
-                              abroad: c.recipients?.abroad)
+                              abroad: c.recipients?.abroad, elsewhere: d.elsewhere)
     }
 
     private static func buttons(_ parity: Parity, _ screen: String, _ w: Words) -> [Action] {
@@ -32,7 +32,9 @@ enum Builder {
             let first = w.firstWords(c.name,
                                      running: running.isEmpty ? nil
                                          : w.purposeList(running, c.scripts),
-                                     asking: w.purposeList(decision.asking, c.scripts))
+                                     asking: w.purposeList(decision.asking, c.scripts),
+                                     receives: d.rule.texts == "eu"
+                                         ? w.receivesWords(c.recipients) : nil)
             b.lead = first.0
             b.end = first.1
             b.settings = w.settings(usLinks: d.rule.usLinks, ownReopenLink: c.ownReopenLink)
@@ -58,6 +60,7 @@ enum Builder {
             + w.t("choices.change", ["button": m.title])
         if d.rule.usLinks {
             m.doNotSell = w.t("doNotSell")
+            m.doNotSellRight = w.t("doNotSell.right")
             if let url = Links.safe(c.limitUrl) {
                 m.limitText = w.t("limit.yes")
                 m.limit = Link(label: w.t("limit.link"), url: url)
@@ -91,6 +94,10 @@ enum Builder {
             var abroad = ""
             if d.rule.texts == "eu", let where_ = r.abroad {
                 abroad = " " + w.t(where_ == "us" ? "recipients.abroad.us" : "recipients.abroad")
+            } else if d.elsewhere {
+                // A company that keeps the data in Europe keeps it in another country too.
+                abroad = " " + w.t(r.abroad == "us"
+                                   ? "recipients.elsewhere.us" : "recipients.elsewhere")
             }
             m.recipientsAfter = (r.count > r.names.count ? " …" : "") + around.1 + abroad
         }

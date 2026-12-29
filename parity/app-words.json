@@ -1,9 +1,9 @@
 {
   "about": "The app words our kits carry, as of this kit release, one entry a language. hash is the wordsHash a kit record names: the sha256 of the words as the server sends them (compact JSON).",
-  "version": "1",
+  "version": "2",
   "languages": {
     "bg": {
-      "hash": "3626e1f45846afdf7aa33d2e482174011f8e979cd826902a658953435fa2ede9",
+      "hash": "96bc8e0a65d8c9de4b3681002396a638ee08ad6fc3efcec7b9f8ea65face2c0a",
       "strings": {
         "lang": "bg",
         "reviewed": false,
@@ -11,6 +11,8 @@
         "text": "Разрешавате ли проследяване за {purposes}?",
         "text.more": "Разрешавате ли проследяване и за {purposes}?",
         "text.withdraw": "Можете да оттеглите съгласието си по всяко време от „{button}“ в настройките на приложението.",
+        "text.receives": "Компании, които биха получили лични данни: {count}.",
+        "text.receives.abroad": "Данните може да се обработват извън Европейското икономическо пространство.",
         "purpose.functional": "запомняне на вашите настройки",
         "purpose.analytics": "измерване на използването на приложението",
         "purpose.marketing": "персонализирана реклама",
@@ -25,6 +27,8 @@
         "recipients": "Компании, които получават данни, ако разрешите всичко ({count}): {names}.",
         "recipients.abroad": "Данните може да се обработват извън Европейското икономическо пространство.",
         "recipients.abroad.us": "Данните може да се обработват извън Европейското икономическо пространство, например в САЩ.",
+        "recipients.elsewhere": "Данните може да се обработват в други държави.",
+        "recipients.elsewhere.us": "Данните може да се обработват в други държави, например в САЩ.",
         "row.functional.title": "Запомняне на вашите настройки",
         "row.functional.text": "Запазва неща като език или оформление всеки път, когато отворите приложението.",
         "row.analytics.title": "Измерване на използването на приложението",
@@ -41,6 +45,7 @@
         "ok": "OK",
         "privacyChoices": "Вашият избор за поверителност",
         "doNotSell": "Не продавайте и не споделяйте личната ми информация",
+        "doNotSell.right": "Ако живеете в Калифорния, имате право да кажете на компанията зад дадено приложение да не продава и да не споделя личната ви информация. С този бутон можете да го направите тук.",
         "limit.unknown": "Ако живеете в Калифорния, може да имате право да поискате от компанията зад дадено приложение да ограничи начина, по който използва чувствителна лична информация, например за здравето или точното ви местоположение.",
         "limit.none": "Не използваме чувствителна лична информация, за да правим изводи за вас.",
         "limit.yes": "Можете също да поискате от нас да ограничим начина, по който използваме чувствителната ви лична информация:",
@@ -49,7 +54,7 @@
       }
     },
     "cs": {
-      "hash": "1f1718e597f11c9e93eb834fee3071098041b03d420f114f59b2bb3ba506ba47",
+      "hash": "a1a0a9254dfa68db6c3a069c2d2c2d0edcfd811e25e4d257de847642bc45aa2f",
       "strings": {
         "lang": "cs",
         "reviewed": false,
@@ -57,6 +62,8 @@
         "text": "Povolit sledování pro tyto účely: {purposes}?",
         "text.more": "Povolit sledování i pro tyto účely: {purposes}?",
         "text.withdraw": "Svůj souhlas můžete kdykoli odvolat v části „{button}“ v nastavení aplikace.",
+        "text.receives": "Společnosti, které by získaly osobní údaje: {count}.",
+        "text.receives.abroad": "Údaje mohou být zpracovávány mimo Evropský hospodářský prostor.",
         "purpose.functional": "zapamatování vašeho nastavení",
         "purpose.analytics": "měření používání aplikace",
         "purpose.marketing": "personalizovaná reklama",
@@ -71,6 +78,8 @@
         "recipients": "Společnosti, které získají data, pokud povolíte vše ({count}): {names}.",
         "recipients.abroad": "Data mohou být zpracovávána mimo Evropský hospodářský prostor.",
         "recipients.abroad.us": "Data mohou být zpracovávána mimo Evropský hospodářský prostor, například ve Spojených státech.",
+        "recipients.elsewhere": "Data mohou být zpracovávána v jiných zemích.",
+        "recipients.elsewhere.us": "Data mohou být zpracovávána v jiných zemích, například ve Spojených státech.",
         "row.functional.title": "Zapamatování vašeho nastavení",
         "row.functional.text": "Při každém otevření aplikace uchovává například váš jazyk nebo rozvržení.",
         "row.analytics.title": "Měření používání aplikace",
@@ -87,6 +96,7 @@
         "ok": "OK",
         "privacyChoices": "Vaše volby ochrany soukromí",
         "doNotSell": "Neprodávat ani nesdílet mé osobní údaje",
+        "doNotSell.right": "Pokud žijete v Kalifornii, máte právo říct společnosti, která za aplikací stojí, aby vaše osobní údaje neprodávala ani nesdílela. Tady to můžete udělat tímto tlačítkem.",
         "limit.unknown": "Pokud žijete v Kalifornii, můžete mít právo požádat společnost, která za aplikací stojí, aby omezila používání citlivých osobních údajů, například o vašem zdraví nebo přesné poloze.",
         "limit.none": "Citlivé osobní údaje nepoužíváme k tomu, abychom o vás vyvozovali závěry.",
         "limit.yes": "Můžete nás také požádat, abychom omezili používání vašich citlivých osobních údajů:",
@@ -95,7 +105,7 @@
       }
     },
     "da": {
-      "hash": "290a83ada72ac3256d273d67b75973f901a8154fc6325206331558468a46916b",
+      "hash": "dcaec569ecf52e03024c2e43d6c8ec86433430e7d38ac24ebef2ba0ee92c7a18",
       "strings": {
         "lang": "da",
         "reviewed": false,
@@ -103,6 +113,8 @@
         "text": "Tillad sporing til {purposes}?",
         "text.more": "Tillad også sporing til {purposes}?",
         "text.withdraw": "Du kan til enhver tid trække dit samtykke tilbage under “{button}” i appens indstillinger.",
+        "text.receives": "Virksomheder, der ville modtage personoplysninger: {count}.",
+        "text.receives.abroad": "Oplysningerne kan blive behandlet uden for Det Europæiske Økonomiske Samarbejdsområde.",
         "purpose.functional": "lagring af dine indstillinger",
         "purpose.analytics": "måling af brugen af appen",
         "purpose.marketing": "personlig tilpassede reklamer",
@@ -117,6 +129,8 @@
         "recipients": "Virksomheder, der modtager data, hvis du tillader alt ({count}): {names}.",
         "recipients.abroad": "Data kan blive behandlet uden for Det Europæiske Økonomiske Samarbejdsområde.",
         "recipients.abroad.us": "Data kan blive behandlet uden for Det Europæiske Økonomiske Samarbejdsområde, for eksempel i USA.",
+        "recipients.elsewhere": "Data kan blive behandlet i andre lande.",
+        "recipients.elsewhere.us": "Data kan blive behandlet i andre lande, for eksempel i USA.",
         "row.functional.title": "Lagring af dine indstillinger",
         "row.functional.text": "Gemmer ting som dit sprog eller dit layout, hver gang du åbner appen.",
         "row.analytics.title": "Måling af brugen af appen",
@@ -133,6 +147,7 @@
         "ok": "OK",
         "privacyChoices": "Dine privatlivsvalg",
         "doNotSell": "Sælg eller del ikke mine personlige oplysninger",
+        "doNotSell.right": "Hvis du bor i Californien, har du ret til at sige til virksomheden bag en app, at den ikke må sælge eller dele dine personlige oplysninger. Med denne knap gør du det her.",
         "limit.unknown": "Hvis du bor i Californien, kan du have ret til at bede virksomheden bag en app om at begrænse, hvordan den bruger følsomme personlige oplysninger, f.eks. om dit helbred eller din nøjagtige placering.",
         "limit.none": "Vi bruger ikke følsomme personlige oplysninger til at drage konklusioner om dig.",
         "limit.yes": "Du kan også bede os om at begrænse, hvordan vi bruger dine følsomme personlige oplysninger:",
@@ -141,7 +156,7 @@
       }
     },
     "de": {
-      "hash": "679d2f44606f7e2d73fca15b084e9c599d0d4331dfc56b5b56b52242b66a43a3",
+      "hash": "148465bf90453d529d219bc4ab5462f070e6d4691aaa620dbca7090ee5bfaf1e",
       "strings": {
         "lang": "de",
         "reviewed": false,
@@ -149,6 +164,8 @@
         "text": "Tracking für {purposes} erlauben?",
         "text.more": "Tracking auch für {purposes} erlauben?",
         "text.withdraw": "Sie können Ihre Einwilligung jederzeit unter „{button}“ in den Einstellungen der App widerrufen.",
+        "text.receives": "Unternehmen, die personenbezogene Daten erhalten würden: {count}.",
+        "text.receives.abroad": "Die Daten können außerhalb des Europäischen Wirtschaftsraums verarbeitet werden.",
         "purpose.functional": "das Speichern Ihrer Einstellungen",
         "purpose.analytics": "die Messung der App-Nutzung",
         "purpose.marketing": "personalisierte Werbung",
@@ -163,6 +180,8 @@
         "recipients": "Unternehmen, die Daten erhalten, wenn Sie alles erlauben ({count}): {names}.",
         "recipients.abroad": "Daten können außerhalb des Europäischen Wirtschaftsraums verarbeitet werden.",
         "recipients.abroad.us": "Daten können außerhalb des Europäischen Wirtschaftsraums verarbeitet werden, zum Beispiel in den USA.",
+        "recipients.elsewhere": "Daten können in anderen Ländern verarbeitet werden.",
+        "recipients.elsewhere.us": "Daten können in anderen Ländern verarbeitet werden, zum Beispiel in den USA.",
         "row.functional.title": "Speichern Ihrer Einstellungen",
         "row.functional.text": "Merkt sich z. B. Ihre Sprache oder Ihr Layout bei jedem Öffnen der App.",
         "row.analytics.title": "Messung der App-Nutzung",
@@ -179,6 +198,7 @@
         "ok": "OK",
         "privacyChoices": "Ihre Datenschutzoptionen",
         "doNotSell": "Meine personenbezogenen Daten nicht verkaufen oder weitergeben",
+        "doNotSell.right": "Wenn Sie in Kalifornien leben, haben Sie das Recht, dem Unternehmen hinter einer App zu sagen, dass es Ihre personenbezogenen Daten nicht verkaufen oder weitergeben darf. Mit dieser Schaltfläche können Sie das hier tun.",
         "limit.unknown": "Wenn Sie in Kalifornien leben, haben Sie möglicherweise das Recht, das Unternehmen hinter einer App zu bitten, die Verwendung sensibler personenbezogener Daten einzuschränken, etwa zu Ihrer Gesundheit oder Ihrem genauen Standort.",
         "limit.none": "Wir verwenden keine sensiblen personenbezogenen Daten, um Rückschlüsse auf Sie zu ziehen.",
         "limit.yes": "Sie können uns auch bitten, die Verwendung Ihrer sensiblen personenbezogenen Daten einzuschränken:",
@@ -187,7 +207,7 @@
       }
     },
     "el": {
-      "hash": "71d344b2951e1b5067480fa03fdd2e3e6fe0da0126ac047f6046d2cb5a6076f6",
+      "hash": "989b4b63b64970ba7448df986971a0a00db7406008b6783b9ba335e2ec4f591e",
       "strings": {
         "lang": "el",
         "reviewed": false,
@@ -195,6 +215,8 @@
         "text": "Να επιτρέπεται η παρακολούθηση για {purposes};",
         "text.more": "Να επιτρέπεται η παρακολούθηση και για {purposes};",
         "text.withdraw": "Μπορείτε να ανακαλέσετε τη συγκατάθεσή σας ανά πάσα στιγμή στην ενότητα «{button}», στις ρυθμίσεις της εφαρμογής.",
+        "text.receives": "Εταιρείες που θα λάμβαναν προσωπικά δεδομένα: {count}.",
+        "text.receives.abroad": "Τα δεδομένα ενδέχεται να υποβάλλονται σε επεξεργασία εκτός του Ευρωπαϊκού Οικονομικού Χώρου.",
         "purpose.functional": "απομνημόνευση των ρυθμίσεών σας",
         "purpose.analytics": "μέτρηση της χρήσης της εφαρμογής",
         "purpose.marketing": "εξατομικευμένες διαφημίσεις",
@@ -209,6 +231,8 @@
         "recipients": "Εταιρείες που λαμβάνουν δεδομένα αν τα επιτρέψετε όλα ({count}): {names}.",
         "recipients.abroad": "Τα δεδομένα ενδέχεται να υποβάλλονται σε επεξεργασία εκτός του Ευρωπαϊκού Οικονομικού Χώρου.",
         "recipients.abroad.us": "Τα δεδομένα ενδέχεται να υποβάλλονται σε επεξεργασία εκτός του Ευρωπαϊκού Οικονομικού Χώρου, για παράδειγμα στις Ηνωμένες Πολιτείες.",
+        "recipients.elsewhere": "Τα δεδομένα ενδέχεται να υποβάλλονται σε επεξεργασία σε άλλες χώρες.",
+        "recipients.elsewhere.us": "Τα δεδομένα ενδέχεται να υποβάλλονται σε επεξεργασία σε άλλες χώρες, για παράδειγμα στις Ηνωμένες Πολιτείες.",
         "row.functional.title": "Απομνημόνευση των ρυθμίσεών σας",
         "row.functional.text": "Διατηρεί στοιχεία όπως τη γλώσσα ή τη διάταξη κάθε φορά που ανοίγετε την εφαρμογή.",
         "row.analytics.title": "Μέτρηση της χρήσης της εφαρμογής",
@@ -225,6 +249,7 @@
         "ok": "OK",
         "privacyChoices": "Οι επιλογές απορρήτου σας",
         "doNotSell": "Να μην πωλούνται ή κοινοποιούνται τα προσωπικά μου στοιχεία",
+        "doNotSell.right": "Αν ζείτε στην Καλιφόρνια, έχετε το δικαίωμα να πείτε στην εταιρεία πίσω από μια εφαρμογή να μην πωλεί ή κοινοποιεί τα προσωπικά σας στοιχεία. Με αυτό το κουμπί μπορείτε να το κάνετε εδώ.",
         "limit.unknown": "Αν ζείτε στην Καλιφόρνια, ενδέχεται να έχετε το δικαίωμα να ζητήσετε από την εταιρεία πίσω από μια εφαρμογή να περιορίσει τον τρόπο με τον οποίο χρησιμοποιεί ευαίσθητα προσωπικά στοιχεία, όπως την υγεία ή την ακριβή τοποθεσία σας.",
         "limit.none": "Δεν χρησιμοποιούμε ευαίσθητα προσωπικά στοιχεία για να βγάλουμε συμπεράσματα για εσάς.",
         "limit.yes": "Μπορείτε επίσης να μας ζητήσετε να περιορίσουμε τον τρόπο με τον οποίο χρησιμοποιούμε τα ευαίσθητα προσωπικά σας στοιχεία:",
@@ -233,7 +258,7 @@
       }
     },
     "en": {
-      "hash": "6506fe6fb6feaca1f9d55c633d5fb1cd032477b1a32f2e1f4d7887153bd7fa0c",
+      "hash": "366485afa17ecc649cd7a7b79f3ec6ea1196f55e1e75096587398923a62d2796",
       "strings": {
         "lang": "en",
         "reviewed": false,
@@ -241,6 +266,8 @@
         "text": "Allow tracking for {purposes}?",
         "text.more": "Also allow tracking for {purposes}?",
         "text.withdraw": "You can withdraw your consent at any time in {button}, in the app’s settings.",
+        "text.receives": "Companies that would receive personal data: {count}.",
+        "text.receives.abroad": "It may be processed outside the European Economic Area.",
         "purpose.functional": "remembering your settings",
         "purpose.analytics": "measuring how the app is used",
         "purpose.marketing": "personalised ads",
@@ -255,6 +282,8 @@
         "recipients": "Companies that receive data if you allow everything ({count}): {names}.",
         "recipients.abroad": "Data may be processed outside the European Economic Area.",
         "recipients.abroad.us": "Data may be processed outside the European Economic Area, for example in the United States.",
+        "recipients.elsewhere": "Data may be processed in other countries.",
+        "recipients.elsewhere.us": "Data may be processed in other countries, for example in the United States.",
         "row.functional.title": "Remembering your settings",
         "row.functional.text": "Keeps things like your language or layout each time you open the app.",
         "row.analytics.title": "Measuring how the app is used",
@@ -271,6 +300,7 @@
         "ok": "OK",
         "privacyChoices": "Your privacy choices",
         "doNotSell": "Do Not Sell or Share My Personal Information",
+        "doNotSell.right": "If you live in California, you have the right to tell the company behind an app not to sell or share your personal information. Use this button to do that here.",
         "limit.unknown": "If you live in California, you may have the right to ask the company behind an app to limit how it uses sensitive personal information, such as your health or exact location.",
         "limit.none": "We don't use sensitive personal information to learn things about you.",
         "limit.yes": "You can also ask us to limit how we use your sensitive personal information:",
@@ -279,7 +309,7 @@
       }
     },
     "es": {
-      "hash": "cf56229a243c263eb93a0482e10974414fd1e502db1b76b41c545a8bec87eb86",
+      "hash": "ba916e5c62b7061dca278f6e79e4e619d778f0e830c28bfef82638a0db6dc1d7",
       "strings": {
         "lang": "es",
         "reviewed": false,
@@ -287,6 +317,8 @@
         "text": "¿Permitir el seguimiento para {purposes}?",
         "text.more": "¿Permitir también el seguimiento para {purposes}?",
         "text.withdraw": "Puede retirar su consentimiento en cualquier momento desde «{button}», en los ajustes de la aplicación.",
+        "text.receives": "Empresas que recibirían datos personales: {count}.",
+        "text.receives.abroad": "Los datos pueden tratarse fuera del Espacio Económico Europeo.",
         "purpose.functional": "recordar sus preferencias",
         "purpose.analytics": "medir cómo se usa la aplicación",
         "purpose.marketing": "mostrar publicidad personalizada",
@@ -301,6 +333,8 @@
         "recipients": "Empresas que reciben datos si lo permite todo ({count}): {names}.",
         "recipients.abroad": "Los datos pueden tratarse fuera del Espacio Económico Europeo.",
         "recipients.abroad.us": "Los datos pueden tratarse fuera del Espacio Económico Europeo, por ejemplo en Estados Unidos.",
+        "recipients.elsewhere": "Los datos pueden tratarse en otros países.",
+        "recipients.elsewhere.us": "Los datos pueden tratarse en otros países, por ejemplo en Estados Unidos.",
         "row.functional.title": "Recordar sus preferencias",
         "row.functional.text": "Conserva cosas como su idioma o su diseño cada vez que abre la aplicación.",
         "row.analytics.title": "Medir cómo se usa la aplicación",
@@ -317,6 +351,7 @@
         "ok": "Entendido",
         "privacyChoices": "Sus opciones de privacidad",
         "doNotSell": "No vender ni compartir mi información personal",
+        "doNotSell.right": "Si vive en California, tiene derecho a indicar a la empresa responsable de una aplicación que no venda ni comparta su información personal. Use este botón para hacerlo aquí.",
         "limit.unknown": "Si vive en California, es posible que tenga derecho a pedir a la empresa responsable de una aplicación que limite el uso que hace de la información personal sensible, como su salud o su ubicación exacta.",
         "limit.none": "No usamos información personal sensible para deducir cosas sobre usted.",
         "limit.yes": "También puede pedirnos que limitemos el uso que hacemos de su información personal sensible:",
@@ -325,7 +360,7 @@
       }
     },
     "et": {
-      "hash": "e7e0c3dddbeddf3d0c4750fda895f5787a10b824172da3e1db0ad8a13a1bd9c3",
+      "hash": "19f455f434e95e2d0f40ffbf898fcb1b8dd8ff189e86a62f159c7abeb9259ee4",
       "strings": {
         "lang": "et",
         "reviewed": false,
@@ -333,6 +368,8 @@
         "text": "Kas lubada jälgimist järgmistel eesmärkidel: {purposes}?",
         "text.more": "Kas lubada jälgimist ka järgmistel eesmärkidel: {purposes}?",
         "text.withdraw": "Oma nõusoleku saate igal ajal tagasi võtta rakenduse seadete jaotises „{button}“.",
+        "text.receives": "Ettevõtteid, kes saaksid isikuandmeid: {count}.",
+        "text.receives.abroad": "Andmeid võidakse töödelda väljaspool Euroopa Majanduspiirkonda.",
         "purpose.functional": "teie seadete meeldejätmine",
         "purpose.analytics": "rakenduse kasutamise mõõtmine",
         "purpose.marketing": "isikupärastatud reklaam",
@@ -347,6 +384,8 @@
         "recipients": "Ettevõtted, kes saavad andmeid, kui lubate kõik ({count}): {names}.",
         "recipients.abroad": "Andmeid võidakse töödelda väljaspool Euroopa Majanduspiirkonda.",
         "recipients.abroad.us": "Andmeid võidakse töödelda väljaspool Euroopa Majanduspiirkonda, näiteks Ameerika Ühendriikides.",
+        "recipients.elsewhere": "Andmeid võidakse töödelda teistes riikides.",
+        "recipients.elsewhere.us": "Andmeid võidakse töödelda teistes riikides, näiteks Ameerika Ühendriikides.",
         "row.functional.title": "Teie seadete meeldejätmine",
         "row.functional.text": "Säilitab näiteks teie keele või paigutuse iga kord, kui rakenduse avate.",
         "row.analytics.title": "Rakenduse kasutamise mõõtmine",
@@ -363,6 +402,7 @@
         "ok": "OK",
         "privacyChoices": "Teie privaatsusvalikud",
         "doNotSell": "Ära müü ega jaga minu isikuandmeid",
+        "doNotSell.right": "Kui elate Californias, on teil õigus öelda rakenduse taga olevale ettevõttele, et see teie isikuandmeid ei müüks ega jagaks. Siin saate seda teha selle nupuga.",
         "limit.unknown": "Kui elate Californias, võib teil olla õigus paluda rakenduse taga oleval ettevõttel piirata tundlike isikuandmete, näiteks teie tervise või täpse asukoha andmete kasutamist.",
         "limit.none": "Me ei kasuta tundlikke isikuandmeid teie kohta järelduste tegemiseks.",
         "limit.yes": "Võite ka paluda meil piirata teie tundlike isikuandmete kasutamist:",
@@ -371,7 +411,7 @@
       }
     },
     "fi": {
-      "hash": "6cb010c03b3e547dcd94f252d983d3700116cbd945578e1dd0665c54d19a101d",
+      "hash": "87a55f69efeff2f441338c82324dda4040278115b58b140b5a6fe66f071d8072",
       "strings": {
         "lang": "fi",
         "reviewed": false,
@@ -379,6 +419,8 @@
         "text": "Sallitaanko seuranta seuraaviin tarkoituksiin: {purposes}?",
         "text.more": "Sallitaanko seuranta myös seuraaviin tarkoituksiin: {purposes}?",
         "text.withdraw": "Voit peruuttaa suostumuksesi milloin tahansa sovelluksen asetusten kohdassa ”{button}”.",
+        "text.receives": "Yrityksiä, jotka saisivat henkilötietoja: {count}.",
+        "text.receives.abroad": "Tietoja voidaan käsitellä Euroopan talousalueen ulkopuolella.",
         "purpose.functional": "asetustesi muistaminen",
         "purpose.analytics": "sovelluksen käytön mittaaminen",
         "purpose.marketing": "personoitu mainonta",
@@ -393,6 +435,8 @@
         "recipients": "Yritykset, jotka saavat tietoja, jos sallit kaikki ({count}): {names}.",
         "recipients.abroad": "Tietoja voidaan käsitellä Euroopan talousalueen ulkopuolella.",
         "recipients.abroad.us": "Tietoja voidaan käsitellä Euroopan talousalueen ulkopuolella, esimerkiksi Yhdysvalloissa.",
+        "recipients.elsewhere": "Tietoja voidaan käsitellä muissa maissa.",
+        "recipients.elsewhere.us": "Tietoja voidaan käsitellä muissa maissa, esimerkiksi Yhdysvalloissa.",
         "row.functional.title": "Asetustesi muistaminen",
         "row.functional.text": "Säilyttää esimerkiksi kielesi tai asettelun aina, kun avaat sovelluksen.",
         "row.analytics.title": "Sovelluksen käytön mittaaminen",
@@ -409,6 +453,7 @@
         "ok": "OK",
         "privacyChoices": "Yksityisyysvalintasi",
         "doNotSell": "Älä myy tai jaa henkilötietojani",
+        "doNotSell.right": "Jos asut Kaliforniassa, sinulla on oikeus kieltää sovelluksen takana olevaa yritystä myymästä tai jakamasta henkilötietojasi. Tällä painikkeella voit tehdä sen täällä.",
         "limit.unknown": "Jos asut Kaliforniassa, sinulla voi olla oikeus pyytää sovelluksen takana olevaa yritystä rajoittamaan arkaluonteisten henkilötietojen, kuten terveyttäsi tai tarkkaa sijaintiasi koskevien tietojen, käyttöä.",
         "limit.none": "Emme käytä arkaluonteisia henkilötietoja päätelmien tekemiseen sinusta.",
         "limit.yes": "Voit myös pyytää meitä rajoittamaan arkaluonteisten henkilötietojesi käyttöä:",
@@ -417,7 +462,7 @@
       }
     },
     "fil": {
-      "hash": "742d89d64d52feafb49a4eb3e81f72dbfe46008867d65ed0e65de09589ce05e9",
+      "hash": "88be1ef5e24cfd6fc37573a3bdc8d0b681ed459ee4b819c6871e082b37d564c4",
       "strings": {
         "lang": "fil",
         "reviewed": false,
@@ -425,6 +470,8 @@
         "text": "Payagan ang pagsubaybay para sa {purposes}?",
         "text.more": "Payagan din ang pagsubaybay para sa {purposes}?",
         "text.withdraw": "Maaari ninyong bawiin ang inyong pahintulot anumang oras sa “{button}”, sa mga setting ng app.",
+        "text.receives": "Mga kumpanyang makakatanggap ng personal na data kung papayagan ninyo: {count}.",
+        "text.receives.abroad": "Maaaring iproseso ang data sa labas ng European Economic Area.",
         "purpose.functional": "pag-alala sa inyong mga setting",
         "purpose.analytics": "pagsukat kung paano ginagamit ang app",
         "purpose.marketing": "personalized na advertising",
@@ -439,6 +486,8 @@
         "recipients": "Mga kumpanyang tumatanggap ng data kung papayagan ninyo ang lahat ({count}): {names}.",
         "recipients.abroad": "Maaaring iproseso ang data sa labas ng European Economic Area.",
         "recipients.abroad.us": "Maaaring iproseso ang data sa labas ng European Economic Area, halimbawa sa United States.",
+        "recipients.elsewhere": "Maaaring iproseso ang data sa ibang bansa.",
+        "recipients.elsewhere.us": "Maaaring iproseso ang data sa ibang bansa, halimbawa sa United States.",
         "row.functional.title": "Pag-alala sa inyong mga setting",
         "row.functional.text": "Iniingatan ang mga bagay tulad ng inyong wika o layout tuwing bubuksan ninyo ang app.",
         "row.analytics.title": "Pagsukat kung paano ginagamit ang app",
@@ -455,6 +504,7 @@
         "ok": "OK",
         "privacyChoices": "Ang inyong mga pagpili sa privacy",
         "doNotSell": "Huwag ibenta o ibahagi ang aking personal na impormasyon",
+        "doNotSell.right": "Kung nakatira kayo sa California, may karapatan kayong sabihin sa kumpanyang nasa likod ng isang app na huwag ibenta o ibahagi ang inyong personal na impormasyon. Gamitin ang button na ito para gawin iyon dito.",
         "limit.unknown": "Kung nakatira kayo sa California, maaaring may karapatan kayong hilingin sa kumpanyang nasa likod ng isang app na limitahan kung paano nito ginagamit ang sensitibong personal na impormasyon, gaya ng inyong kalusugan o eksaktong lokasyon.",
         "limit.none": "Hindi kami gumagamit ng sensitibong personal na impormasyon para gumawa ng mga konklusyon tungkol sa inyo.",
         "limit.yes": "Maaari rin ninyong hilingin sa amin na limitahan kung paano namin ginagamit ang inyong sensitibong personal na impormasyon:",
@@ -463,7 +513,7 @@
       }
     },
     "fr": {
-      "hash": "e440c63a840a4145a3c0b9885474779c2ef32aedec7b29a2b90c3edb632465ee",
+      "hash": "21b64ca49b52a05a1d2dfd241df4fd16770e61affff0ab2f7a59f3307d2b14f6",
       "strings": {
         "lang": "fr",
         "reviewed": false,
@@ -471,6 +521,8 @@
         "text": "Autoriser le suivi pour {purposes} ?",
         "text.more": "Autoriser aussi le suivi pour {purposes} ?",
         "text.withdraw": "Vous pouvez retirer votre consentement à tout moment depuis « {button} », dans les réglages de l’app.",
+        "text.receives": "Entreprises qui recevraient des données personnelles : {count}.",
+        "text.receives.abroad": "Ces données peuvent être traitées en dehors de l’Espace économique européen.",
         "purpose.functional": "la mémorisation de vos préférences",
         "purpose.analytics": "la mesure de l’utilisation de l’app",
         "purpose.marketing": "la publicité personnalisée",
@@ -485,6 +537,8 @@
         "recipients": "Entreprises qui reçoivent des données si vous autorisez tout ({count}) : {names}.",
         "recipients.abroad": "Les données peuvent être traitées en dehors de l’Espace économique européen.",
         "recipients.abroad.us": "Les données peuvent être traitées en dehors de l’Espace économique européen, par exemple aux États-Unis.",
+        "recipients.elsewhere": "Les données peuvent être traitées dans d’autres pays.",
+        "recipients.elsewhere.us": "Les données peuvent être traitées dans d’autres pays, par exemple aux États-Unis.",
         "row.functional.title": "Mémorisation de vos préférences",
         "row.functional.text": "Conserve des éléments comme votre langue ou votre affichage chaque fois que vous ouvrez l’app.",
         "row.analytics.title": "Mesure de l’utilisation de l’app",
@@ -501,6 +555,7 @@
         "ok": "OK",
         "privacyChoices": "Vos choix de confidentialité",
         "doNotSell": "Ne pas vendre ni partager mes informations personnelles",
+        "doNotSell.right": "Si vous vivez en Californie, vous avez le droit de demander à l’entreprise qui édite une app de ne pas vendre ni partager vos informations personnelles. Utilisez ce bouton pour le faire ici.",
         "limit.unknown": "Si vous vivez en Californie, vous avez peut-être le droit de demander à l’entreprise qui édite une app de limiter l’utilisation qu’elle fait des informations personnelles sensibles, comme votre santé ou votre position exacte.",
         "limit.none": "Nous n’utilisons pas d’informations personnelles sensibles pour en déduire des choses sur vous.",
         "limit.yes": "Vous pouvez aussi nous demander de limiter l’utilisation que nous faisons de vos informations personnelles sensibles :",
@@ -509,7 +564,7 @@
       }
     },
     "ga": {
-      "hash": "755df508ef3c6de2a2cfe3587e94667d4a45208676198158596c6ea4978bde4f",
+      "hash": "fa00ca7cd8d11e6857fa3550693fd62e22abfb46492cdc741f69dcf3d5cd384b",
       "strings": {
         "lang": "ga",
         "reviewed": false,
@@ -517,6 +572,8 @@
         "text": "An gceadaíonn tú rianú chun na gcríoch seo: {purposes}?",
         "text.more": "An gceadaíonn tú rianú chun na gcríoch seo freisin: {purposes}?",
         "text.withdraw": "Is féidir leat do thoiliú a tharraingt siar am ar bith in “{button}”, i socruithe na haipe.",
+        "text.receives": "Cuideachtaí a gheobhadh sonraí pearsanta: {count}.",
+        "text.receives.abroad": "Féadfar na sonraí a phróiseáil lasmuigh den Limistéar Eorpach Eacnamaíoch.",
         "purpose.functional": "do shocruithe a mheabhrú",
         "purpose.analytics": "tomhas ar an gcaoi a n-úsáidtear an aip",
         "purpose.marketing": "fógraíocht phearsantaithe",
@@ -531,6 +588,8 @@
         "recipients": "Cuideachtaí a fhaigheann sonraí má cheadaíonn tú gach ceann ({count}): {names}.",
         "recipients.abroad": "Féadfar sonraí a phróiseáil lasmuigh den Limistéar Eorpach Eacnamaíoch.",
         "recipients.abroad.us": "Féadfar sonraí a phróiseáil lasmuigh den Limistéar Eorpach Eacnamaíoch, sna Stáit Aontaithe mar shampla.",
+        "recipients.elsewhere": "Féadfar sonraí a phróiseáil i dtíortha eile.",
+        "recipients.elsewhere.us": "Féadfar sonraí a phróiseáil i dtíortha eile, sna Stáit Aontaithe mar shampla.",
         "row.functional.title": "Do shocruithe a mheabhrú",
         "row.functional.text": "Coinníonn sé rudaí amhail do theanga nó an leagan amach gach uair a osclaíonn tú an aip.",
         "row.analytics.title": "Tomhas ar an gcaoi a n-úsáidtear an aip",
@@ -547,6 +606,7 @@
         "ok": "OK",
         "privacyChoices": "Do roghanna príobháideachais",
         "doNotSell": "Ná díol agus ná comhroinn m’fhaisnéis phearsanta",
+        "doNotSell.right": "Má tá cónaí ort i gCalifornia, tá sé de cheart agat a rá leis an gcomhlacht atá taobh thiar d’aip gan d’fhaisnéis phearsanta a dhíol ná a chomhroinnt. Úsáid an cnaipe seo chun é sin a dhéanamh anseo.",
         "limit.unknown": "Má tá cónaí ort i gCalifornia, d’fhéadfadh sé go bhfuil sé de cheart agat iarraidh ar an gcomhlacht atá taobh thiar d’aip teorainn a chur leis an gcaoi a n-úsáideann sé faisnéis phearsanta íogair, amhail do shláinte nó do shuíomh beacht.",
         "limit.none": "Ní úsáidimid faisnéis phearsanta íogair chun teacht ar chonclúidí fút.",
         "limit.yes": "Is féidir leat iarraidh orainn freisin teorainn a chur leis an gcaoi a n-úsáidimid d’fhaisnéis phearsanta íogair:",
@@ -555,7 +615,7 @@
       }
     },
     "hi": {
-      "hash": "a7aacdb6d86408caf2b7df790792dcf9d567139bfc5db3ea9748b37ebce7f414",
+      "hash": "62b945e58ff758c42014f1f8bfc21a1150aed862855ac63e1a931e5787d4248c",
       "strings": {
         "lang": "hi",
         "reviewed": false,
@@ -563,6 +623,8 @@
         "text": "{purposes} के लिए ट्रैकिंग की अनुमति दें?",
         "text.more": "{purposes} के लिए भी ट्रैकिंग की अनुमति दें?",
         "text.withdraw": "आप अपनी सहमति कभी भी ऐप की सेटिंग में “{button}” से वापस ले सकते हैं।",
+        "text.receives": "व्यक्तिगत डेटा पाने वाली कंपनियों की संख्या, यदि आप अनुमति दें: {count}।",
+        "text.receives.abroad": "इस डेटा को यूरोपीय आर्थिक क्षेत्र के बाहर प्रोसेस किया जा सकता है।",
         "purpose.functional": "आपकी सेटिंग याद रखने",
         "purpose.analytics": "ऐप के उपयोग को मापने",
         "purpose.marketing": "वैयक्तिकृत विज्ञापन दिखाने",
@@ -577,6 +639,8 @@
         "recipients": "सभी की अनुमति देने पर डेटा पाने वाली कंपनियाँ ({count}): {names}।",
         "recipients.abroad": "डेटा को यूरोपीय आर्थिक क्षेत्र के बाहर प्रोसेस किया जा सकता है।",
         "recipients.abroad.us": "डेटा को यूरोपीय आर्थिक क्षेत्र के बाहर, उदाहरण के लिए संयुक्त राज्य अमेरिका में, प्रोसेस किया जा सकता है।",
+        "recipients.elsewhere": "डेटा को दूसरे देशों में प्रोसेस किया जा सकता है।",
+        "recipients.elsewhere.us": "डेटा को दूसरे देशों में, उदाहरण के लिए संयुक्त राज्य अमेरिका में, प्रोसेस किया जा सकता है।",
         "row.functional.title": "आपकी सेटिंग याद रखना",
         "row.functional.text": "हर बार ऐप खोलने पर आपकी भाषा या लेआउट जैसी चीज़ें बनाए रखता है।",
         "row.analytics.title": "ऐप के उपयोग का मापन",
@@ -593,6 +657,7 @@
         "ok": "ठीक है",
         "privacyChoices": "आपकी गोपनीयता संबंधी पसंद",
         "doNotSell": "मेरी व्यक्तिगत जानकारी न बेचें और न साझा करें",
+        "doNotSell.right": "यदि आप कैलिफ़ोर्निया में रहते हैं, तो आपको किसी ऐप के पीछे की कंपनी से यह कहने का अधिकार है कि वह आपकी व्यक्तिगत जानकारी न बेचे और न साझा करे। यहाँ ऐसा करने के लिए इस बटन का उपयोग करें।",
         "limit.unknown": "यदि आप कैलिफ़ोर्निया में रहते हैं, तो आपको किसी ऐप के पीछे की कंपनी से यह कहने का अधिकार हो सकता है कि वह संवेदनशील व्यक्तिगत जानकारी, जैसे आपके स्वास्थ्य या सटीक स्थान की जानकारी, के उपयोग को सीमित करे।",
         "limit.none": "हम आपके बारे में निष्कर्ष निकालने के लिए संवेदनशील व्यक्तिगत जानकारी का उपयोग नहीं करते।",
         "limit.yes": "आप हमसे अपनी संवेदनशील व्यक्तिगत जानकारी के उपयोग को सीमित करने के लिए भी कह सकते हैं:",
@@ -601,7 +666,7 @@
       }
     },
     "hr": {
-      "hash": "d550159a11696ef1d58cc675b3b13813b22429b078c7a97b460eeda669d9797f",
+      "hash": "5da8b80abe3b43e9fc07ef73ebcecd86bc9156a6f7018544a0bf3af942bbe6de",
       "strings": {
         "lang": "hr",
         "reviewed": false,
@@ -609,6 +674,8 @@
         "text": "Dopuštate li praćenje za {purposes}?",
         "text.more": "Dopuštate li praćenje i za {purposes}?",
         "text.withdraw": "Privolu možete povući u bilo kojem trenutku u odjeljku „{button}” u postavkama aplikacije.",
+        "text.receives": "Tvrtke koje bi primile osobne podatke: {count}.",
+        "text.receives.abroad": "Podaci se mogu obrađivati izvan Europskog gospodarskog prostora.",
         "purpose.functional": "pamćenje vaših postavki",
         "purpose.analytics": "mjerenje korištenja aplikacije",
         "purpose.marketing": "personalizirano oglašavanje",
@@ -623,6 +690,8 @@
         "recipients": "Tvrtke koje primaju podatke ako dopustite sve ({count}): {names}.",
         "recipients.abroad": "Podaci se mogu obrađivati izvan Europskog gospodarskog prostora.",
         "recipients.abroad.us": "Podaci se mogu obrađivati izvan Europskog gospodarskog prostora, na primjer u Sjedinjenim Američkim Državama.",
+        "recipients.elsewhere": "Podaci se mogu obrađivati u drugim zemljama.",
+        "recipients.elsewhere.us": "Podaci se mogu obrađivati u drugim zemljama, na primjer u Sjedinjenim Američkim Državama.",
         "row.functional.title": "Pamćenje vaših postavki",
         "row.functional.text": "Čuva, primjerice, vaš jezik ili raspored svaki put kad otvorite aplikaciju.",
         "row.analytics.title": "Mjerenje korištenja aplikacije",
@@ -639,6 +708,7 @@
         "ok": "OK",
         "privacyChoices": "Vaši odabiri u vezi s privatnošću",
         "doNotSell": "Nemojte prodavati ni dijeliti moje osobne podatke",
+        "doNotSell.right": "Ako živite u Kaliforniji, imate pravo reći tvrtki koja stoji iza aplikacije da ne prodaje i ne dijeli vaše osobne podatke. Ovdje to možete učiniti ovim gumbom.",
         "limit.unknown": "Ako živite u Kaliforniji, možda imate pravo zatražiti od tvrtke koja stoji iza aplikacije da ograniči način na koji upotrebljava osjetljive osobne podatke, poput podataka o vašem zdravlju ili točnoj lokaciji.",
         "limit.none": "Ne upotrebljavamo osjetljive osobne podatke kako bismo donosili zaključke o vama.",
         "limit.yes": "Možete i zatražiti od nas da ograničimo način na koji upotrebljavamo vaše osjetljive osobne podatke:",
@@ -647,7 +717,7 @@
       }
     },
     "hu": {
-      "hash": "cd5518919a75ef15fcb52512d0e8f4665ab868e3e34184f0fa717d29a00cbb6e",
+      "hash": "c23753a93805d00a5ee32d73bb9a3b15ba28c1444f10c844edc292c725761da6",
       "strings": {
         "lang": "hu",
         "reviewed": false,
@@ -655,6 +725,8 @@
         "text": "Engedélyezi a követést a következő célokra: {purposes}?",
         "text.more": "Engedélyezi a követést a következő célokra is: {purposes}?",
         "text.withdraw": "Hozzájárulását bármikor visszavonhatja az alkalmazás beállításaiban, itt: „{button}”.",
+        "text.receives": "Azon cégek száma, amelyek személyes adatokat kapnának: {count}.",
+        "text.receives.abroad": "Az adatokat az Európai Gazdasági Térségen kívül is kezelhetik.",
         "purpose.functional": "a beállításai megjegyzése",
         "purpose.analytics": "az alkalmazás használatának mérése",
         "purpose.marketing": "személyre szabott hirdetések megjelenítése",
@@ -669,6 +741,8 @@
         "recipients": "Cégek, amelyek adatokat kapnak, ha mindent engedélyez ({count}): {names}.",
         "recipients.abroad": "Az adatokat az Európai Gazdasági Térségen kívül is kezelhetik.",
         "recipients.abroad.us": "Az adatokat az Európai Gazdasági Térségen kívül is kezelhetik, például az Egyesült Államokban.",
+        "recipients.elsewhere": "Az adatokat más országokban is kezelhetik.",
+        "recipients.elsewhere.us": "Az adatokat más országokban is kezelhetik, például az Egyesült Államokban.",
         "row.functional.title": "Beállításai megjegyzése",
         "row.functional.text": "Minden alkalommal, amikor megnyitja az alkalmazást, megőriz olyan dolgokat, mint a nyelve vagy az elrendezés.",
         "row.analytics.title": "Az alkalmazás használatának mérése",
@@ -685,6 +759,7 @@
         "ok": "OK",
         "privacyChoices": "Az Ön adatvédelmi választásai",
         "doNotSell": "Ne adják el és ne osszák meg a személyes adataimat",
+        "doNotSell.right": "Ha Kaliforniában él, joga van megtiltani egy alkalmazás mögött álló vállalatnak, hogy eladja vagy megossza a személyes adatait. Itt ezzel a gombbal teheti meg.",
         "limit.unknown": "Ha Kaliforniában él, joga lehet arra kérni egy alkalmazás mögött álló vállalatot, hogy korlátozza az érzékeny személyes adatok, például az egészségi állapotára vagy pontos tartózkodási helyére vonatkozó adatok felhasználását.",
         "limit.none": "Nem használunk érzékeny személyes adatokat arra, hogy következtetéseket vonjunk le Önről.",
         "limit.yes": "Arra is megkérhet minket, hogy korlátozzuk érzékeny személyes adatainak felhasználását:",
@@ -693,7 +768,7 @@
       }
     },
     "hy": {
-      "hash": "775eb594b116d84671a97144a42efab1e3762287be8137cc30c9b6baebd4d33a",
+      "hash": "bc6cfe1b60fcc94e61a17baff907b02ae6564411afdf0f5e3afd585c19f1739d",
       "strings": {
         "lang": "hy",
         "reviewed": false,
@@ -701,6 +776,8 @@
         "text": "Թույլատրե՞լ հետագծումը հետևյալի համար՝ {purposes}։",
         "text.more": "Թույլատրե՞լ հետագծումը նաև հետևյալի համար՝ {purposes}։",
         "text.withdraw": "Ձեր համաձայնությունը կարող եք ցանկացած պահի հետ կանչել հավելվածի կարգավորումների «{button}» բաժնում։",
+        "text.receives": "Ընկերություններ, որոնք կստանային անձնական տվյալներ՝ {count}։",
+        "text.receives.abroad": "Տվյալները կարող են մշակվել Եվրոպական տնտեսական տարածքից դուրս։",
         "purpose.functional": "ձեր կարգավորումները հիշելը",
         "purpose.analytics": "հավելվածի օգտագործման չափումը",
         "purpose.marketing": "անհատականացված գովազդը",
@@ -715,6 +792,8 @@
         "recipients": "Ընկերություններ, որոնք տվյալներ են ստանում, եթե թույլատրեք ամեն ինչ ({count})՝ {names}։",
         "recipients.abroad": "Տվյալները կարող են մշակվել Եվրոպական տնտեսական տարածքից դուրս։",
         "recipients.abroad.us": "Տվյալները կարող են մշակվել Եվրոպական տնտեսական տարածքից դուրս, օրինակ՝ ԱՄՆ-ում։",
+        "recipients.elsewhere": "Տվյալները կարող են մշակվել այլ երկրներում։",
+        "recipients.elsewhere.us": "Տվյալները կարող են մշակվել այլ երկրներում, օրինակ՝ ԱՄՆ-ում։",
         "row.functional.title": "Ձեր կարգավորումները հիշելը",
         "row.functional.text": "Պահում է, օրինակ, ձեր լեզուն կամ դասավորությունը ամեն անգամ, երբ բացում եք հավելվածը։",
         "row.analytics.title": "Հավելվածի օգտագործման չափում",
@@ -731,6 +810,7 @@
         "ok": "Լավ",
         "privacyChoices": "Ձեր գաղտնիության ընտրությունները",
         "doNotSell": "Չվաճառել և չկիսել իմ անձնական տվյալները",
+        "doNotSell.right": "Եթե ապրում եք Կալիֆոռնիայում, իրավունք ունեք հավելվածի հետևում կանգնած ընկերությանն ասելու, որ չվաճառի և չկիսի ձեր անձնական տվյալները։ Այստեղ դա կարող եք անել այս կոճակով։",
         "limit.unknown": "Եթե ապրում եք Կալիֆոռնիայում, հնարավոր է՝ իրավունք ունենաք հավելվածի հետևում կանգնած ընկերությանը խնդրելու սահմանափակել, թե ինչպես է այն օգտագործում զգայուն անձնական տվյալները, օրինակ՝ ձեր առողջության կամ գտնվելու ճշգրիտ վայրի մասին։",
         "limit.none": "Մենք զգայուն անձնական տվյալներ չենք օգտագործում ձեր մասին եզրակացություններ անելու համար։",
         "limit.yes": "Կարող եք նաև խնդրել մեզ սահմանափակել ձեր զգայուն անձնական տվյալների օգտագործումը՝",
@@ -739,7 +819,7 @@
       }
     },
     "id": {
-      "hash": "69d1f828f2719cbbb5cc1046ffd91d5732f61d89170b6bf75ed7f3f55c541be4",
+      "hash": "8fd383ab99861555ac8f4ed689833a92b82ebff1ac2779b6e9f71b621c983833",
       "strings": {
         "lang": "id",
         "reviewed": false,
@@ -747,6 +827,8 @@
         "text": "Izinkan pelacakan untuk {purposes}?",
         "text.more": "Izinkan juga pelacakan untuk {purposes}?",
         "text.withdraw": "Anda dapat menarik persetujuan kapan saja melalui “{button}” di pengaturan aplikasi.",
+        "text.receives": "Perusahaan yang akan menerima data pribadi jika Anda mengizinkan: {count}.",
+        "text.receives.abroad": "Data tersebut dapat diproses di luar Wilayah Ekonomi Eropa.",
         "purpose.functional": "mengingat pengaturan Anda",
         "purpose.analytics": "mengukur cara aplikasi digunakan",
         "purpose.marketing": "menampilkan iklan yang dipersonalisasi",
@@ -761,6 +843,8 @@
         "recipients": "Perusahaan yang menerima data jika Anda mengizinkan semuanya ({count}): {names}.",
         "recipients.abroad": "Data dapat diproses di luar Wilayah Ekonomi Eropa.",
         "recipients.abroad.us": "Data dapat diproses di luar Wilayah Ekonomi Eropa, misalnya di Amerika Serikat.",
+        "recipients.elsewhere": "Data dapat diproses di negara lain.",
+        "recipients.elsewhere.us": "Data dapat diproses di negara lain, misalnya di Amerika Serikat.",
         "row.functional.title": "Mengingat pengaturan Anda",
         "row.functional.text": "Menyimpan hal seperti bahasa atau tata letak Anda setiap kali Anda membuka aplikasi.",
         "row.analytics.title": "Mengukur cara aplikasi digunakan",
@@ -777,6 +861,7 @@
         "ok": "OK",
         "privacyChoices": "Pilihan privasi Anda",
         "doNotSell": "Jangan jual atau bagikan informasi pribadi saya",
+        "doNotSell.right": "Jika Anda tinggal di California, Anda berhak meminta perusahaan di balik sebuah aplikasi untuk tidak menjual atau membagikan informasi pribadi Anda. Gunakan tombol ini untuk melakukannya di sini.",
         "limit.unknown": "Jika Anda tinggal di California, Anda mungkin berhak meminta perusahaan di balik sebuah aplikasi membatasi cara perusahaan tersebut menggunakan informasi pribadi sensitif, seperti kesehatan atau lokasi persis Anda.",
         "limit.none": "Kami tidak menggunakan informasi pribadi sensitif untuk menyimpulkan hal-hal tentang Anda.",
         "limit.yes": "Anda juga dapat meminta kami membatasi cara kami menggunakan informasi pribadi sensitif Anda:",
@@ -785,7 +870,7 @@
       }
     },
     "is": {
-      "hash": "8a1b0a579e383de51ffa09e12717ed585e68106f27ec8cb232ff2217a6208205",
+      "hash": "5f201492fc97a2f6ce420e62dfdd85ea8bbaa7861699248690fdc0d13fb2a1e2",
       "strings": {
         "lang": "is",
         "reviewed": false,
@@ -793,6 +878,8 @@
         "text": "Leyfa rakningu til að {purposes}?",
         "text.more": "Leyfa rakningu líka til að {purposes}?",
         "text.withdraw": "Þú getur afturkallað samþykki þitt hvenær sem er undir „{button}“ í stillingum appsins.",
+        "text.receives": "Fyrirtæki sem fengju persónuupplýsingar: {count}.",
+        "text.receives.abroad": "Upplýsingarnar kunna að vera unnar utan Evrópska efnahagssvæðisins.",
         "purpose.functional": "muna stillingar þínar",
         "purpose.analytics": "mæla hvernig appið er notað",
         "purpose.marketing": "birta sérsniðnar auglýsingar",
@@ -807,6 +894,8 @@
         "recipients": "Fyrirtæki sem fá gögn ef þú leyfir allt ({count}): {names}.",
         "recipients.abroad": "Gögn kunna að vera unnin utan Evrópska efnahagssvæðisins.",
         "recipients.abroad.us": "Gögn kunna að vera unnin utan Evrópska efnahagssvæðisins, til dæmis í Bandaríkjunum.",
+        "recipients.elsewhere": "Gögn kunna að vera unnin í öðrum löndum.",
+        "recipients.elsewhere.us": "Gögn kunna að vera unnin í öðrum löndum, til dæmis í Bandaríkjunum.",
         "row.functional.title": "Muna stillingar þínar",
         "row.functional.text": "Geymir hluti eins og tungumál eða útlit í hvert sinn sem þú opnar appið.",
         "row.analytics.title": "Mæla hvernig appið er notað",
@@ -823,6 +912,7 @@
         "ok": "Í lagi",
         "privacyChoices": "Persónuverndarval þitt",
         "doNotSell": "Ekki selja persónuupplýsingarnar mínar eða deila þeim",
+        "doNotSell.right": "Ef þú býrð í Kaliforníu átt þú rétt á að segja fyrirtækinu á bak við app að selja ekki persónuupplýsingarnar þínar eða deila þeim. Notaðu þennan hnapp til að gera það hér.",
         "limit.unknown": "Ef þú býrð í Kaliforníu gætir þú átt rétt á að biðja fyrirtækið á bak við app um að takmarka hvernig það notar viðkvæmar persónuupplýsingar, svo sem um heilsu þína eða nákvæma staðsetningu.",
         "limit.none": "Við notum ekki viðkvæmar persónuupplýsingar til að draga ályktanir um þig.",
         "limit.yes": "Þú getur einnig beðið okkur um að takmarka hvernig við notum viðkvæmar persónuupplýsingar þínar:",
@@ -831,7 +921,7 @@
       }
     },
     "it": {
-      "hash": "7ca08cf4a1ca2a98b49ca93c086e87c2df8b3f850916fcd82ca59b7ebd6eea06",
+      "hash": "536b238ee92e1e60be1afda37377b05b03c6ccb5616ed640ff0b14b5774cf891",
       "strings": {
         "lang": "it",
         "reviewed": false,
@@ -839,6 +929,8 @@
         "text": "Consentire il tracciamento per {purposes}?",
         "text.more": "Consentire il tracciamento anche per {purposes}?",
         "text.withdraw": "Può revocare il suo consenso in qualsiasi momento da «{button}», nelle impostazioni dell’app.",
+        "text.receives": "Aziende che riceverebbero dati personali: {count}.",
+        "text.receives.abroad": "I dati possono essere trattati al di fuori dello Spazio economico europeo.",
         "purpose.functional": "ricordare le sue impostazioni",
         "purpose.analytics": "misurare come viene usata l’app",
         "purpose.marketing": "mostrare pubblicità personalizzata",
@@ -853,6 +945,8 @@
         "recipients": "Aziende che ricevono dati se consente tutto ({count}): {names}.",
         "recipients.abroad": "I dati possono essere trattati al di fuori dello Spazio economico europeo.",
         "recipients.abroad.us": "I dati possono essere trattati al di fuori dello Spazio economico europeo, ad esempio negli Stati Uniti.",
+        "recipients.elsewhere": "I dati possono essere trattati in altri Paesi.",
+        "recipients.elsewhere.us": "I dati possono essere trattati in altri Paesi, ad esempio negli Stati Uniti.",
         "row.functional.title": "Ricordare le sue impostazioni",
         "row.functional.text": "Conserva elementi come la lingua o il layout ogni volta che apre l’app.",
         "row.analytics.title": "Misurare come viene usata l’app",
@@ -869,6 +963,7 @@
         "ok": "OK",
         "privacyChoices": "Le sue scelte sulla privacy",
         "doNotSell": "Non vendere né condividere le mie informazioni personali",
+        "doNotSell.right": "Se vive in California, ha il diritto di dire all’azienda che gestisce un’app di non vendere né condividere le sue informazioni personali. Usi questo pulsante per farlo qui.",
         "limit.unknown": "Se vive in California, potrebbe avere il diritto di chiedere all’azienda che gestisce un’app di limitare l’uso delle informazioni personali sensibili, come quelle sulla sua salute o sulla sua posizione esatta.",
         "limit.none": "Non usiamo informazioni personali sensibili per dedurre qualcosa su di lei.",
         "limit.yes": "Può anche chiederci di limitare l’uso delle sue informazioni personali sensibili:",
@@ -877,7 +972,7 @@
       }
     },
     "ja": {
-      "hash": "69c11ac09831ae6b5f840cbefa5c05c3ff93dd7667ab4a63602c1c35b88e4c1a",
+      "hash": "bd437f24dfeb891a7070d58f67b9847fe80eef8187502c6dda3b2a51ead5c512",
       "strings": {
         "lang": "ja",
         "reviewed": false,
@@ -885,6 +980,8 @@
         "text": "{purposes}のためにトラッキングを許可しますか？",
         "text.more": "{purposes}のためにもトラッキングを許可しますか？",
         "text.withdraw": "同意は、アプリの設定の「{button}」からいつでも撤回できます。",
+        "text.receives": "許可した場合に個人データを受け取る企業の数：{count}。",
+        "text.receives.abroad": "データは欧州経済領域の外で処理される場合があります。",
         "purpose.functional": "設定の保存",
         "purpose.analytics": "アプリの利用状況の測定",
         "purpose.marketing": "パーソナライズ広告",
@@ -899,6 +996,8 @@
         "recipients": "すべて許可した場合にデータを受け取る企業（{count}）：{names}。",
         "recipients.abroad": "データは欧州経済領域の外で処理される場合があります。",
         "recipients.abroad.us": "データは欧州経済領域の外（米国など）で処理される場合があります。",
+        "recipients.elsewhere": "データは他の国で処理される場合があります。",
+        "recipients.elsewhere.us": "データは他の国（米国など）で処理される場合があります。",
         "row.functional.title": "設定の保存",
         "row.functional.text": "言語やレイアウトなどを、アプリを開くたびに保持します。",
         "row.analytics.title": "アプリの利用状況の測定",
@@ -915,6 +1014,7 @@
         "ok": "OK",
         "privacyChoices": "プライバシーの選択",
         "doNotSell": "私の個人情報を販売または共有しない",
+        "doNotSell.right": "カリフォルニア州にお住まいの場合、個人情報を販売または共有しないようアプリの提供企業に求める権利があります。ここでは、このボタンで手続きできます。",
         "limit.unknown": "カリフォルニア州にお住まいの場合、健康状態や正確な位置情報など、センシティブな個人情報の利用を制限するようアプリの提供企業に求める権利がある場合があります。",
         "limit.none": "当サイトは、お客様について推測するためにセンシティブな個人情報を利用することはありません。",
         "limit.yes": "お客様のセンシティブな個人情報の利用を制限するよう、当サイトに求めることもできます：",
@@ -923,7 +1023,7 @@
       }
     },
     "ko": {
-      "hash": "91de1d06febd002a2d9020e56b30e662caff99d256aee0f374c38a0fe2954dff",
+      "hash": "18600c074ace1c3ca38774f1d50f73f09bf45b3cb22737e9f9b9f307f1aedaf8",
       "strings": {
         "lang": "ko",
         "reviewed": false,
@@ -931,6 +1031,8 @@
         "text": "{purposes} 용도의 추적을 허용하시겠습니까?",
         "text.more": "{purposes} 용도의 추적도 허용하시겠습니까?",
         "text.withdraw": "동의는 언제든지 앱 설정의 ‘{button}’에서 철회하실 수 있습니다.",
+        "text.receives": "허용하시면 개인정보를 받게 되는 회사 수: {count}.",
+        "text.receives.abroad": "이 정보는 유럽경제지역 밖에서 처리될 수 있습니다.",
         "purpose.functional": "설정 기억",
         "purpose.analytics": "앱 사용 측정",
         "purpose.marketing": "맞춤형 광고",
@@ -945,6 +1047,8 @@
         "recipients": "모두 허용하면 데이터를 받는 회사({count}): {names}.",
         "recipients.abroad": "데이터는 유럽경제지역 밖에서 처리될 수 있습니다.",
         "recipients.abroad.us": "데이터는 유럽경제지역 밖(예: 미국)에서 처리될 수 있습니다.",
+        "recipients.elsewhere": "데이터는 다른 국가에서 처리될 수 있습니다.",
+        "recipients.elsewhere.us": "데이터는 다른 국가(예: 미국)에서 처리될 수 있습니다.",
         "row.functional.title": "설정 기억",
         "row.functional.text": "언어나 레이아웃 같은 항목을 앱을 열 때마다 유지합니다.",
         "row.analytics.title": "앱 사용 측정",
@@ -961,6 +1065,7 @@
         "ok": "확인",
         "privacyChoices": "개인정보 보호 선택",
         "doNotSell": "내 개인정보를 판매하거나 공유하지 않기",
+        "doNotSell.right": "캘리포니아주에 거주하시는 경우, 개인정보를 판매하거나 공유하지 말라고 앱을 운영하는 회사에 요구할 권리가 있습니다. 여기서는 이 버튼으로 요구하실 수 있습니다.",
         "limit.unknown": "캘리포니아주에 거주하시는 경우, 건강 상태나 정확한 위치와 같은 민감한 개인정보의 이용을 제한하도록 앱을 운영하는 회사에 요청할 권리가 있을 수 있습니다.",
         "limit.none": "저희는 귀하에 관한 사항을 추론하기 위해 민감한 개인정보를 이용하지 않습니다.",
         "limit.yes": "귀하의 민감한 개인정보 이용을 제한하도록 저희에게 요청하실 수도 있습니다:",
@@ -969,7 +1074,7 @@
       }
     },
     "lt": {
-      "hash": "ed2ad6c93f2be2dfea7a928ec6dff14bc56b0af54e0bbe8153db85ba43fa96b6",
+      "hash": "9749debf55dc842af745785c0e78293cfd663b8cf53c65ed8a899de2a8a4dc9b",
       "strings": {
         "lang": "lt",
         "reviewed": false,
@@ -977,6 +1082,8 @@
         "text": "Ar leisti sekimą šiais tikslais: {purposes}?",
         "text.more": "Ar leisti sekimą ir šiais tikslais: {purposes}?",
         "text.withdraw": "Savo sutikimą galite bet kada atšaukti programėlės nustatymų skiltyje „{button}“.",
+        "text.receives": "Įmonės, kurios gautų asmens duomenis: {count}.",
+        "text.receives.abroad": "Duomenys gali būti tvarkomi už Europos ekonominės erdvės ribų.",
         "purpose.functional": "jūsų nustatymų įsiminimas",
         "purpose.analytics": "programėlės naudojimo matavimas",
         "purpose.marketing": "suasmeninta reklama",
@@ -991,6 +1098,8 @@
         "recipients": "Įmonės, gaunančios duomenis, jei leidžiate viską ({count}): {names}.",
         "recipients.abroad": "Duomenys gali būti tvarkomi už Europos ekonominės erdvės ribų.",
         "recipients.abroad.us": "Duomenys gali būti tvarkomi už Europos ekonominės erdvės ribų, pavyzdžiui, Jungtinėse Valstijose.",
+        "recipients.elsewhere": "Duomenys gali būti tvarkomi kitose šalyse.",
+        "recipients.elsewhere.us": "Duomenys gali būti tvarkomi kitose šalyse, pavyzdžiui, Jungtinėse Valstijose.",
         "row.functional.title": "Jūsų nustatymų įsiminimas",
         "row.functional.text": "Kiekvieną kartą, kai atidarote programėlę, išsaugo, pavyzdžiui, jūsų kalbą ar išdėstymą.",
         "row.analytics.title": "Programėlės naudojimo matavimas",
@@ -1007,6 +1116,7 @@
         "ok": "OK",
         "privacyChoices": "Jūsų privatumo pasirinkimai",
         "doNotSell": "Neparduoti mano asmeninės informacijos ir ja nesidalyti",
+        "doNotSell.right": "Jei gyvenate Kalifornijoje, turite teisę nurodyti programėlę valdančiai bendrovei neparduoti jūsų asmeninės informacijos ir ja nesidalyti. Čia tai galite padaryti šiuo mygtuku.",
         "limit.unknown": "Jei gyvenate Kalifornijoje, galite turėti teisę prašyti programėlę valdančios bendrovės apriboti tai, kaip ji naudoja jautrią asmeninę informaciją, pavyzdžiui, apie jūsų sveikatą ar tikslią buvimo vietą.",
         "limit.none": "Nenaudojame jautrios asmeninės informacijos išvadoms apie jus daryti.",
         "limit.yes": "Taip pat galite prašyti mūsų apriboti tai, kaip naudojame jūsų jautrią asmeninę informaciją:",
@@ -1015,7 +1125,7 @@
       }
     },
     "lv": {
-      "hash": "498654c4312362cfc3ea2f643b12a1b5312697e804c6018cf3fc23e972ae3d21",
+      "hash": "baf241bdcfa0d6097a8a64ca227ff59be6045206cef008b19b2927857bc15839",
       "strings": {
         "lang": "lv",
         "reviewed": false,
@@ -1023,6 +1133,8 @@
         "text": "Vai atļaut izsekošanu šādiem mērķiem: {purposes}?",
         "text.more": "Vai atļaut izsekošanu arī šādiem mērķiem: {purposes}?",
         "text.withdraw": "Savu piekrišanu varat jebkurā laikā atsaukt lietotnes iestatījumu sadaļā “{button}”.",
+        "text.receives": "Uzņēmumi, kas saņemtu personas datus: {count}.",
+        "text.receives.abroad": "Dati var tikt apstrādāti ārpus Eiropas Ekonomikas zonas.",
         "purpose.functional": "jūsu iestatījumu atcerēšanās",
         "purpose.analytics": "lietotnes izmantošanas mērīšana",
         "purpose.marketing": "personalizēta reklāma",
@@ -1037,6 +1149,8 @@
         "recipients": "Uzņēmumi, kas saņem datus, ja atļaujat visu ({count}): {names}.",
         "recipients.abroad": "Dati var tikt apstrādāti ārpus Eiropas Ekonomikas zonas.",
         "recipients.abroad.us": "Dati var tikt apstrādāti ārpus Eiropas Ekonomikas zonas, piemēram, Amerikas Savienotajās Valstīs.",
+        "recipients.elsewhere": "Dati var tikt apstrādāti citās valstīs.",
+        "recipients.elsewhere.us": "Dati var tikt apstrādāti citās valstīs, piemēram, Amerikas Savienotajās Valstīs.",
         "row.functional.title": "Jūsu iestatījumu atcerēšanās",
         "row.functional.text": "Saglabā, piemēram, jūsu valodu vai izkārtojumu katru reizi, kad atverat lietotni.",
         "row.analytics.title": "Lietotnes izmantošanas mērīšana",
@@ -1053,6 +1167,7 @@
         "ok": "OK",
         "privacyChoices": "Jūsu privātuma izvēles",
         "doNotSell": "Nepārdot un nekopīgot manu personisko informāciju",
+        "doNotSell.right": "Ja dzīvojat Kalifornijā, jums ir tiesības pateikt uzņēmumam, kam pieder lietotne, lai tas nepārdod un nekopīgo jūsu personisko informāciju. Šeit to varat izdarīt ar šo pogu.",
         "limit.unknown": "Ja dzīvojat Kalifornijā, jums var būt tiesības lūgt uzņēmumam, kam pieder lietotne, ierobežot to, kā tas izmanto sensitīvu personisko informāciju, piemēram, par jūsu veselību vai precīzu atrašanās vietu.",
         "limit.none": "Mēs neizmantojam sensitīvu personisko informāciju, lai izdarītu secinājumus par jums.",
         "limit.yes": "Varat arī lūgt mums ierobežot to, kā mēs izmantojam jūsu sensitīvo personisko informāciju:",
@@ -1061,7 +1176,7 @@
       }
     },
     "mt": {
-      "hash": "2a7320cd29bf107b315c46dc1ce9521d22b11b5d969f323fb276b30651ccabd7",
+      "hash": "a0c51fcd049543e58486734073a4aa1a9904c8a6ca50bf7d452eaba5fe9adf5a",
       "strings": {
         "lang": "mt",
         "reviewed": false,
@@ -1069,6 +1184,8 @@
         "text": "Tippermetti t-traċċar għal dan li ġej: {purposes}?",
         "text.more": "Tippermetti t-traċċar ukoll għal dan li ġej: {purposes}?",
         "text.withdraw": "Tista’ tirtira l-kunsens tiegħek fi kwalunkwe ħin minn “{button}”, fis-settings tal-app.",
+        "text.receives": "Kumpaniji li jirċievu data personali jekk tippermetti: {count}.",
+        "text.receives.abroad": "Id-data tista’ tiġi pproċessata barra miż-Żona Ekonomika Ewropea.",
         "purpose.functional": "iż-żamma tas-settings tiegħek",
         "purpose.analytics": "il-kejl ta’ kif tintuża l-app",
         "purpose.marketing": "ir-reklamar personalizzat",
@@ -1083,6 +1200,8 @@
         "recipients": "Kumpaniji li jirċievu d-data jekk tippermetti kollox ({count}): {names}.",
         "recipients.abroad": "Id-data tista’ tiġi pproċessata barra miż-Żona Ekonomika Ewropea.",
         "recipients.abroad.us": "Id-data tista’ tiġi pproċessata barra miż-Żona Ekonomika Ewropea, pereżempju fl-Istati Uniti.",
+        "recipients.elsewhere": "Id-data tista’ tiġi pproċessata f’pajjiżi oħra.",
+        "recipients.elsewhere.us": "Id-data tista’ tiġi pproċessata f’pajjiżi oħra, pereżempju fl-Istati Uniti.",
         "row.functional.title": "Iż-żamma tas-settings tiegħek",
         "row.functional.text": "Iżomm affarijiet bħal-lingwa jew it-tqassim tiegħek kull darba li tiftaħ l-app.",
         "row.analytics.title": "Il-kejl ta’ kif tintuża l-app",
@@ -1099,6 +1218,7 @@
         "ok": "OK",
         "privacyChoices": "L-għażliet tal-privatezza tiegħek",
         "doNotSell": "Tbigħux u taqsmux l-informazzjoni personali tiegħi",
+        "doNotSell.right": "Jekk tgħix f’California, għandek id-dritt tgħid lill-kumpanija wara app biex ma tbigħx u ma taqsamx l-informazzjoni personali tiegħek. Uża din il-buttuna biex tagħmel dan hawn.",
         "limit.unknown": "Jekk tgħix f’California, jista’ jkollok id-dritt titlob lill-kumpanija wara app tillimita kif tuża informazzjoni personali sensittiva, bħal saħħtek jew il-post eżatt fejn tinsab.",
         "limit.none": "Ma nużawx informazzjoni personali sensittiva biex naslu għal konklużjonijiet dwarek.",
         "limit.yes": "Tista’ wkoll titlobna nillimitaw kif nużaw l-informazzjoni personali sensittiva tiegħek:",
@@ -1107,7 +1227,7 @@
       }
     },
     "nb": {
-      "hash": "2a04378c0801b84021a8b94a851c6060108c186b7949a33837ff25e800df41ce",
+      "hash": "8cc83dfdf1d4658889fa5cb07355b4d986af34739401beed190242d40359e846",
       "strings": {
         "lang": "nb",
         "reviewed": false,
@@ -1115,6 +1235,8 @@
         "text": "Tillate sporing til {purposes}?",
         "text.more": "Tillate sporing også til {purposes}?",
         "text.withdraw": "Du kan når som helst trekke tilbake samtykket ditt under «{button}» i appens innstillinger.",
+        "text.receives": "Selskaper som ville motta personopplysninger: {count}.",
+        "text.receives.abroad": "Opplysningene kan bli behandlet utenfor Det europeiske økonomiske samarbeidsområdet.",
         "purpose.functional": "lagring av innstillingene dine",
         "purpose.analytics": "måling av hvordan appen brukes",
         "purpose.marketing": "personlig tilpasset reklame",
@@ -1129,6 +1251,8 @@
         "recipients": "Selskaper som mottar data hvis du tillater alt ({count}): {names}.",
         "recipients.abroad": "Data kan bli behandlet utenfor Det europeiske økonomiske samarbeidsområdet.",
         "recipients.abroad.us": "Data kan bli behandlet utenfor Det europeiske økonomiske samarbeidsområdet, for eksempel i USA.",
+        "recipients.elsewhere": "Data kan bli behandlet i andre land.",
+        "recipients.elsewhere.us": "Data kan bli behandlet i andre land, for eksempel i USA.",
         "row.functional.title": "Lagring av innstillingene dine",
         "row.functional.text": "Beholder ting som språket eller oppsettet ditt hver gang du åpner appen.",
         "row.analytics.title": "Måling av hvordan appen brukes",
@@ -1145,6 +1269,7 @@
         "ok": "OK",
         "privacyChoices": "Dine personvernvalg",
         "doNotSell": "Ikke selg eller del personopplysningene mine",
+        "doNotSell.right": "Hvis du bor i California, har du rett til å si til selskapet bak en app at det ikke skal selge eller dele personopplysningene dine. Med denne knappen gjør du det her.",
         "limit.unknown": "Hvis du bor i California, kan du ha rett til å be selskapet bak en app begrense hvordan det bruker sensitive personopplysninger, for eksempel om helsen din eller den nøyaktige posisjonen din.",
         "limit.none": "Vi bruker ikke sensitive personopplysninger til å trekke slutninger om deg.",
         "limit.yes": "Du kan også be oss begrense hvordan vi bruker de sensitive personopplysningene dine:",
@@ -1153,7 +1278,7 @@
       }
     },
     "nl": {
-      "hash": "0a42b108c06aebc8fe7d9e9436029049e660f0a0d001fa191c3b3fb8d4eaa259",
+      "hash": "ffcd6e96530cf50d1b1611f690fa637dc0051a9b9527b37d9f0156f46bb1370d",
       "strings": {
         "lang": "nl",
         "reviewed": false,
@@ -1161,6 +1286,8 @@
         "text": "Tracking toestaan voor {purposes}?",
         "text.more": "Tracking ook toestaan voor {purposes}?",
         "text.withdraw": "U kunt uw toestemming op elk moment intrekken via ‘{button}’ in de instellingen van de app.",
+        "text.receives": "Bedrijven die persoonsgegevens zouden ontvangen: {count}.",
+        "text.receives.abroad": "De gegevens kunnen buiten de Europese Economische Ruimte worden verwerkt.",
         "purpose.functional": "het onthouden van uw instellingen",
         "purpose.analytics": "het meten van hoe de app wordt gebruikt",
         "purpose.marketing": "het tonen van gepersonaliseerde advertenties",
@@ -1175,6 +1302,8 @@
         "recipients": "Bedrijven die gegevens ontvangen als u alles toestaat ({count}): {names}.",
         "recipients.abroad": "Gegevens kunnen buiten de Europese Economische Ruimte worden verwerkt.",
         "recipients.abroad.us": "Gegevens kunnen buiten de Europese Economische Ruimte worden verwerkt, bijvoorbeeld in de Verenigde Staten.",
+        "recipients.elsewhere": "Gegevens kunnen in andere landen worden verwerkt.",
+        "recipients.elsewhere.us": "Gegevens kunnen in andere landen worden verwerkt, bijvoorbeeld in de Verenigde Staten.",
         "row.functional.title": "Uw instellingen onthouden",
         "row.functional.text": "Bewaart zaken zoals uw taal of indeling elke keer dat u de app opent.",
         "row.analytics.title": "Meten hoe de app wordt gebruikt",
@@ -1191,6 +1320,7 @@
         "ok": "OK",
         "privacyChoices": "Uw privacykeuzes",
         "doNotSell": "Mijn persoonsgegevens niet verkopen of delen",
+        "doNotSell.right": "Als u in Californië woont, hebt u het recht om het bedrijf achter een app te zeggen dat het uw persoonsgegevens niet mag verkopen of delen. Met deze knop doet u dat hier.",
         "limit.unknown": "Als u in Californië woont, hebt u mogelijk het recht om het bedrijf achter een app te vragen het gebruik van gevoelige persoonsgegevens te beperken, zoals gegevens over uw gezondheid of exacte locatie.",
         "limit.none": "Wij gebruiken geen gevoelige persoonsgegevens om dingen over u af te leiden.",
         "limit.yes": "U kunt ons ook vragen het gebruik van uw gevoelige persoonsgegevens te beperken:",
@@ -1199,7 +1329,7 @@
       }
     },
     "pl": {
-      "hash": "3015cf93044a86fa205b5e03d7ba7a4b6e35b2f6c81f7ff07a10781c7da7868d",
+      "hash": "b8247f1326234395d2b0488d27dacefef1f05f62d69e518918abdae64a92dbb0",
       "strings": {
         "lang": "pl",
         "reviewed": false,
@@ -1207,6 +1337,8 @@
         "text": "Zezwolić na śledzenie w celu {purposes}?",
         "text.more": "Zezwolić na śledzenie także w celu {purposes}?",
         "text.withdraw": "Zgodę można wycofać w każdej chwili w sekcji „{button}” w ustawieniach aplikacji.",
+        "text.receives": "Firmy, które otrzymałyby dane osobowe: {count}.",
+        "text.receives.abroad": "Dane mogą być przetwarzane poza Europejskim Obszarem Gospodarczym.",
         "purpose.functional": "zapamiętywania ustawień",
         "purpose.analytics": "pomiaru korzystania z aplikacji",
         "purpose.marketing": "wyświetlania spersonalizowanych reklam",
@@ -1221,6 +1353,8 @@
         "recipients": "Firmy, które otrzymują dane w razie zezwolenia na wszystko ({count}): {names}.",
         "recipients.abroad": "Dane mogą być przetwarzane poza Europejskim Obszarem Gospodarczym.",
         "recipients.abroad.us": "Dane mogą być przetwarzane poza Europejskim Obszarem Gospodarczym, na przykład w Stanach Zjednoczonych.",
+        "recipients.elsewhere": "Dane mogą być przetwarzane w innych krajach.",
+        "recipients.elsewhere.us": "Dane mogą być przetwarzane w innych krajach, na przykład w Stanach Zjednoczonych.",
         "row.functional.title": "Zapamiętywanie ustawień",
         "row.functional.text": "Przy każdym otwarciu aplikacji przechowuje takie rzeczy jak język czy układ.",
         "row.analytics.title": "Pomiar korzystania z aplikacji",
@@ -1237,6 +1371,7 @@
         "ok": "OK",
         "privacyChoices": "Państwa wybory dotyczące prywatności",
         "doNotSell": "Nie sprzedawaj ani nie udostępniaj moich danych osobowych",
+        "doNotSell.right": "Jeśli mieszkają Państwo w Kalifornii, mają Państwo prawo zażądać, aby firma odpowiedzialna za aplikację nie sprzedawała ani nie udostępniała Państwa danych osobowych. Tutaj można to zrobić tym przyciskiem.",
         "limit.unknown": "Jeśli mieszkają Państwo w Kalifornii, mogą Państwo mieć prawo poprosić firmę odpowiedzialną za aplikację o ograniczenie wykorzystywania wrażliwych danych osobowych, na przykład o Państwa zdrowiu lub dokładnej lokalizacji.",
         "limit.none": "Nie wykorzystujemy wrażliwych danych osobowych do wyciągania wniosków na Państwa temat.",
         "limit.yes": "Mogą Państwo również poprosić nas o ograniczenie wykorzystywania Państwa wrażliwych danych osobowych:",
@@ -1245,7 +1380,7 @@
       }
     },
     "pt-BR": {
-      "hash": "e0b653619a6b19f6e701bbd898b00c47db821960778ba6dbde6211de36c5f4a0",
+      "hash": "299a72e8d2c6b9c835c94e1d12820e25cb72329b788d173b176d02a332ae4e16",
       "strings": {
         "lang": "pt-BR",
         "reviewed": false,
@@ -1253,6 +1388,8 @@
         "text": "Permitir rastreamento para {purposes}?",
         "text.more": "Permitir rastreamento também para {purposes}?",
         "text.withdraw": "Você pode revogar seu consentimento a qualquer momento em “{button}”, nas configurações do app.",
+        "text.receives": "Empresas que receberiam dados pessoais: {count}.",
+        "text.receives.abroad": "Os dados podem ser tratados fora do Espaço Econômico Europeu.",
         "purpose.functional": "lembrar suas configurações",
         "purpose.analytics": "medir como o app é usado",
         "purpose.marketing": "mostrar publicidade personalizada",
@@ -1267,6 +1404,8 @@
         "recipients": "Empresas que recebem dados se você permitir tudo ({count}): {names}.",
         "recipients.abroad": "Os dados podem ser tratados fora do Espaço Econômico Europeu.",
         "recipients.abroad.us": "Os dados podem ser tratados fora do Espaço Econômico Europeu, por exemplo nos Estados Unidos.",
+        "recipients.elsewhere": "Os dados podem ser tratados em outros países.",
+        "recipients.elsewhere.us": "Os dados podem ser tratados em outros países, por exemplo nos Estados Unidos.",
         "row.functional.title": "Lembrar suas configurações",
         "row.functional.text": "Guarda itens como seu idioma ou layout sempre que você abre o app.",
         "row.analytics.title": "Medir como o app é usado",
@@ -1283,6 +1422,7 @@
         "ok": "OK",
         "privacyChoices": "Suas escolhas de privacidade",
         "doNotSell": "Não vender nem compartilhar minhas informações pessoais",
+        "doNotSell.right": "Se você mora na Califórnia, tem o direito de dizer à empresa responsável por um app para não vender nem compartilhar suas informações pessoais. Use este botão para fazer isso aqui.",
         "limit.unknown": "Se você mora na Califórnia, pode ter o direito de pedir à empresa responsável por um app que limite como ela usa informações pessoais sensíveis, como sua saúde ou localização exata.",
         "limit.none": "Não usamos informações pessoais sensíveis para tirar conclusões sobre você.",
         "limit.yes": "Você também pode nos pedir que limitemos como usamos suas informações pessoais sensíveis:",
@@ -1291,7 +1431,7 @@
       }
     },
     "pt-PT": {
-      "hash": "886ce35b53173ea892bca13f933d6755bf974165e23ce6272003ca9ab570b0b4",
+      "hash": "2d1d8f09da660782758fadddb343392ac37e9a0985882efc5d370e00a2dc2a1f",
       "strings": {
         "lang": "pt-PT",
         "reviewed": false,
@@ -1299,6 +1439,8 @@
         "text": "Permitir o rastreio para {purposes}?",
         "text.more": "Permitir também o rastreio para {purposes}?",
         "text.withdraw": "Pode retirar o seu consentimento a qualquer momento em «{button}», nas definições da app.",
+        "text.receives": "Empresas que receberiam dados pessoais: {count}.",
+        "text.receives.abroad": "Os dados podem ser tratados fora do Espaço Económico Europeu.",
         "purpose.functional": "memorizar as suas definições",
         "purpose.analytics": "medir a forma como a app é utilizada",
         "purpose.marketing": "mostrar publicidade personalizada",
@@ -1313,6 +1455,8 @@
         "recipients": "Empresas que recebem dados se permitir tudo ({count}): {names}.",
         "recipients.abroad": "Os dados podem ser tratados fora do Espaço Económico Europeu.",
         "recipients.abroad.us": "Os dados podem ser tratados fora do Espaço Económico Europeu, por exemplo nos Estados Unidos.",
+        "recipients.elsewhere": "Os dados podem ser tratados noutros países.",
+        "recipients.elsewhere.us": "Os dados podem ser tratados noutros países, por exemplo nos Estados Unidos.",
         "row.functional.title": "Memorizar as suas definições",
         "row.functional.text": "Guarda itens como o seu idioma ou a disposição sempre que abre a app.",
         "row.analytics.title": "Medir a forma como a app é utilizada",
@@ -1329,6 +1473,7 @@
         "ok": "OK",
         "privacyChoices": "As suas escolhas de privacidade",
         "doNotSell": "Não vender nem partilhar as minhas informações pessoais",
+        "doNotSell.right": "Se vive na Califórnia, tem o direito de dizer à empresa responsável por uma app para não vender nem partilhar as suas informações pessoais. Utilize este botão para o fazer aqui.",
         "limit.unknown": "Se vive na Califórnia, pode ter o direito de pedir à empresa responsável por uma app que limite a forma como utiliza informações pessoais sensíveis, como a sua saúde ou localização exata.",
         "limit.none": "Não utilizamos informações pessoais sensíveis para tirar conclusões sobre si.",
         "limit.yes": "Também nos pode pedir que limitemos a forma como utilizamos as suas informações pessoais sensíveis:",
@@ -1337,7 +1482,7 @@
       }
     },
     "ro": {
-      "hash": "9b476fb6f21ebcb92788f689b733acc6a1313c41ef5857bab97f6c44645898e3",
+      "hash": "c7a80cd6ef7e94fb8f61acaecaee3c611361e5944de382a592be3d9eac999e89",
       "strings": {
         "lang": "ro",
         "reviewed": false,
@@ -1345,6 +1490,8 @@
         "text": "Permiteți urmărirea pentru {purposes}?",
         "text.more": "Permiteți urmărirea și pentru {purposes}?",
         "text.withdraw": "Vă puteți retrage consimțământul oricând din „{button}”, în setările aplicației.",
+        "text.receives": "Companii care ar primi date cu caracter personal: {count}.",
+        "text.receives.abroad": "Datele pot fi prelucrate în afara Spațiului Economic European.",
         "purpose.functional": "memorarea setărilor dumneavoastră",
         "purpose.analytics": "măsurarea modului în care este folosită aplicația",
         "purpose.marketing": "reclame personalizate",
@@ -1359,6 +1506,8 @@
         "recipients": "Companii care primesc date dacă permiteți toate ({count}): {names}.",
         "recipients.abroad": "Datele pot fi prelucrate în afara Spațiului Economic European.",
         "recipients.abroad.us": "Datele pot fi prelucrate în afara Spațiului Economic European, de exemplu în Statele Unite.",
+        "recipients.elsewhere": "Datele pot fi prelucrate în alte țări.",
+        "recipients.elsewhere.us": "Datele pot fi prelucrate în alte țări, de exemplu în Statele Unite.",
         "row.functional.title": "Memorarea setărilor dumneavoastră",
         "row.functional.text": "Păstrează, de exemplu, limba sau aspectul de fiecare dată când deschideți aplicația.",
         "row.analytics.title": "Măsurarea modului în care este folosită aplicația",
@@ -1375,6 +1524,7 @@
         "ok": "OK",
         "privacyChoices": "Opțiunile dumneavoastră de confidențialitate",
         "doNotSell": "Nu vindeți și nu partajați informațiile mele personale",
+        "doNotSell.right": "Dacă locuiți în California, aveți dreptul de a-i spune companiei din spatele unei aplicații să nu vândă și să nu partajeze informațiile dumneavoastră personale. Folosiți acest buton pentru a face acest lucru aici.",
         "limit.unknown": "Dacă locuiți în California, este posibil să aveți dreptul de a cere companiei din spatele unei aplicații să limiteze modul în care folosește informațiile personale sensibile, cum ar fi cele despre sănătatea sau locația dumneavoastră exactă.",
         "limit.none": "Nu folosim informații personale sensibile pentru a deduce lucruri despre dumneavoastră.",
         "limit.yes": "De asemenea, ne puteți cere să limităm modul în care folosim informațiile dumneavoastră personale sensibile:",
@@ -1383,7 +1533,7 @@
       }
     },
     "ru": {
-      "hash": "7c62497ff1ff858667cb91c73d4315621ffb614eb49ecaad9c6cd4a6a4a23d04",
+      "hash": "6325788c8a0e7892cbf0fae6e2ccfaa48de5982c2548bc0a762a74f5ed63fc65",
       "strings": {
         "lang": "ru",
         "reviewed": false,
@@ -1391,6 +1541,8 @@
         "text": "Разрешить отслеживание для {purposes}?",
         "text.more": "Разрешить отслеживание также для {purposes}?",
         "text.withdraw": "Вы можете отозвать своё согласие в любой момент в разделе «{button}» в настройках приложения.",
+        "text.receives": "Компании, которые получили бы персональные данные: {count}.",
+        "text.receives.abroad": "Данные могут обрабатываться за пределами Европейской экономической зоны.",
         "purpose.functional": "запоминания ваших настроек",
         "purpose.analytics": "измерения использования приложения",
         "purpose.marketing": "персонализированной рекламы",
@@ -1405,6 +1557,8 @@
         "recipients": "Компании, которые получают данные, если вы разрешите всё ({count}): {names}.",
         "recipients.abroad": "Данные могут обрабатываться за пределами Европейской экономической зоны.",
         "recipients.abroad.us": "Данные могут обрабатываться за пределами Европейской экономической зоны, например в США.",
+        "recipients.elsewhere": "Данные могут обрабатываться в других странах.",
+        "recipients.elsewhere.us": "Данные могут обрабатываться в других странах, например в США.",
         "row.functional.title": "Запоминание ваших настроек",
         "row.functional.text": "Сохраняет такие данные, как язык или внешний вид, каждый раз, когда вы открываете приложение.",
         "row.analytics.title": "Измерение использования приложения",
@@ -1421,6 +1575,7 @@
         "ok": "OK",
         "privacyChoices": "Ваши настройки конфиденциальности",
         "doNotSell": "Не продавать и не передавать мои персональные данные",
+        "doNotSell.right": "Если вы живёте в Калифорнии, вы вправе потребовать, чтобы компания, стоящая за приложением, не продавала и не передавала ваши персональные данные. Здесь это можно сделать с помощью этой кнопки.",
         "limit.unknown": "Если вы живёте в Калифорнии, у вас может быть право попросить компанию, стоящую за приложением, ограничить использование чувствительных персональных данных, например о вашем здоровье или точном местоположении.",
         "limit.none": "Мы не используем чувствительные персональные данные, чтобы делать выводы о вас.",
         "limit.yes": "Вы также можете попросить нас ограничить использование ваших чувствительных персональных данных:",
@@ -1429,7 +1584,7 @@
       }
     },
     "sk": {
-      "hash": "57d761f185d879b712d3e32f9f75651ecf13e0c36e8cc84bf69091aecdafd791",
+      "hash": "fd94dc9bdec68881e7e1df1fb7cf33f5c2de7ff929e23168e1bb77bc17eb0155",
       "strings": {
         "lang": "sk",
         "reviewed": false,
@@ -1437,6 +1592,8 @@
         "text": "Povoliť sledovanie na {purposes}?",
         "text.more": "Povoliť sledovanie aj na {purposes}?",
         "text.withdraw": "Svoj súhlas môžete kedykoľvek odvolať v časti „{button}“ v nastaveniach aplikácie.",
+        "text.receives": "Spoločnosti, ktoré by dostali osobné údaje: {count}.",
+        "text.receives.abroad": "Údaje sa môžu spracúvať mimo Európskeho hospodárskeho priestoru.",
         "purpose.functional": "zapamätanie vašich nastavení",
         "purpose.analytics": "meranie používania aplikácie",
         "purpose.marketing": "personalizovanú reklamu",
@@ -1451,6 +1608,8 @@
         "recipients": "Spoločnosti, ktoré dostanú údaje, ak povolíte všetko ({count}): {names}.",
         "recipients.abroad": "Údaje sa môžu spracúvať mimo Európskeho hospodárskeho priestoru.",
         "recipients.abroad.us": "Údaje sa môžu spracúvať mimo Európskeho hospodárskeho priestoru, napríklad v Spojených štátoch.",
+        "recipients.elsewhere": "Údaje sa môžu spracúvať v iných krajinách.",
+        "recipients.elsewhere.us": "Údaje sa môžu spracúvať v iných krajinách, napríklad v Spojených štátoch.",
         "row.functional.title": "Zapamätanie vašich nastavení",
         "row.functional.text": "Pri každom otvorení aplikácie uchováva napríklad váš jazyk alebo rozloženie.",
         "row.analytics.title": "Meranie používania aplikácie",
@@ -1467,6 +1626,7 @@
         "ok": "OK",
         "privacyChoices": "Vaše možnosti ochrany súkromia",
         "doNotSell": "Nepredávať ani nezdieľať moje osobné údaje",
+        "doNotSell.right": "Ak žijete v Kalifornii, máte právo povedať spoločnosti, ktorá stojí za aplikáciou, aby vaše osobné údaje nepredávala ani nezdieľala. Tu to môžete urobiť týmto tlačidlom.",
         "limit.unknown": "Ak žijete v Kalifornii, môžete mať právo požiadať spoločnosť, ktorá stojí za aplikáciou, aby obmedzila používanie citlivých osobných údajov, napríklad o vašom zdraví alebo presnej polohe.",
         "limit.none": "Citlivé osobné údaje nepoužívame na to, aby sme o vás vyvodzovali závery.",
         "limit.yes": "Môžete nás tiež požiadať, aby sme obmedzili používanie vašich citlivých osobných údajov:",
@@ -1475,7 +1635,7 @@
       }
     },
     "sl": {
-      "hash": "8deb43595ea6d99fbfc4c85c111db39bd8d0c59f83823d7f58d57aa68ddf8e17",
+      "hash": "c9ff7f82651dbb94c5fadc8dff2c93a4fc4964fd43f180a52b68f245134e7efe",
       "strings": {
         "lang": "sl",
         "reviewed": false,
@@ -1483,6 +1643,8 @@
         "text": "Ali dovolite sledenje za {purposes}?",
         "text.more": "Ali dovolite sledenje tudi za {purposes}?",
         "text.withdraw": "Svojo privolitev lahko kadar koli prekličete v razdelku »{button}« v nastavitvah aplikacije.",
+        "text.receives": "Podjetja, ki bi prejela osebne podatke: {count}.",
+        "text.receives.abroad": "Podatki se lahko obdelujejo zunaj Evropskega gospodarskega prostora.",
         "purpose.functional": "pomnjenje vaših nastavitev",
         "purpose.analytics": "merjenje uporabe aplikacije",
         "purpose.marketing": "prilagojeno oglaševanje",
@@ -1497,6 +1659,8 @@
         "recipients": "Podjetja, ki prejmejo podatke, če dovolite vse ({count}): {names}.",
         "recipients.abroad": "Podatki se lahko obdelujejo zunaj Evropskega gospodarskega prostora.",
         "recipients.abroad.us": "Podatki se lahko obdelujejo zunaj Evropskega gospodarskega prostora, na primer v Združenih državah.",
+        "recipients.elsewhere": "Podatki se lahko obdelujejo v drugih državah.",
+        "recipients.elsewhere.us": "Podatki se lahko obdelujejo v drugih državah, na primer v ZDA.",
         "row.functional.title": "Pomnjenje vaših nastavitev",
         "row.functional.text": "Ohrani stvari, kot sta vaš jezik ali postavitev, vsakič ko odprete aplikacijo.",
         "row.analytics.title": "Merjenje uporabe aplikacije",
@@ -1513,6 +1677,7 @@
         "ok": "V redu",
         "privacyChoices": "Vaše izbire glede zasebnosti",
         "doNotSell": "Ne prodajajte in ne delite mojih osebnih podatkov",
+        "doNotSell.right": "Če živite v Kaliforniji, imate pravico podjetju, ki stoji za aplikacijo, povedati, naj vaših osebnih podatkov ne prodaja in ne deli. Tukaj lahko to storite s tem gumbom.",
         "limit.unknown": "Če živite v Kaliforniji, imate morda pravico podjetje, ki stoji za aplikacijo, prositi, naj omeji uporabo občutljivih osebnih podatkov, na primer o vašem zdravju ali natančni lokaciji.",
         "limit.none": "Občutljivih osebnih podatkov ne uporabljamo za sklepanje o vas.",
         "limit.yes": "Prosite nas lahko tudi, da omejimo uporabo vaših občutljivih osebnih podatkov:",
@@ -1521,7 +1686,7 @@
       }
     },
     "sr": {
-      "hash": "93504bd0fea797e9281926bef24d0e76d08b154e9f205278af92eb87b79109d3",
+      "hash": "d87a40c018c6465f84743cca10a9c0e4082848e0fec5013cd4727fb80af41d64",
       "strings": {
         "lang": "sr",
         "reviewed": false,
@@ -1529,6 +1694,8 @@
         "text": "Дозволити праћење за {purposes}?",
         "text.more": "Дозволити праћење и за {purposes}?",
         "text.withdraw": "Свој пристанак можете опозвати у било ком тренутку у одељку „{button}“ у подешавањима апликације.",
+        "text.receives": "Компаније које би добиле личне податке: {count}.",
+        "text.receives.abroad": "Подаци се могу обрађивати ван Европског економског простора.",
         "purpose.functional": "памћење ваших подешавања",
         "purpose.analytics": "мерење коришћења апликације",
         "purpose.marketing": "персонализовано оглашавање",
@@ -1543,6 +1710,8 @@
         "recipients": "Компаније које добијају податке ако дозволите све ({count}): {names}.",
         "recipients.abroad": "Подаци се могу обрађивати ван Европског економског простора.",
         "recipients.abroad.us": "Подаци се могу обрађивати ван Европског економског простора, на пример у САД.",
+        "recipients.elsewhere": "Подаци се могу обрађивати у другим земљама.",
+        "recipients.elsewhere.us": "Подаци се могу обрађивати у другим земљама, на пример у САД.",
         "row.functional.title": "Памћење ваших подешавања",
         "row.functional.text": "Чува ствари као што су ваш језик или распоред сваки пут када отворите апликацију.",
         "row.analytics.title": "Мерење коришћења апликације",
@@ -1559,6 +1728,7 @@
         "ok": "У реду",
         "privacyChoices": "Ваши избори у вези са приватношћу",
         "doNotSell": "Не продај и не дели моје личне податке",
+        "doNotSell.right": "Ако живите у Калифорнији, имате право да кажете компанији која стоји иза апликације да не продаје и не дели ваше личне податке. Овде то можете да урадите овим дугметом.",
         "limit.unknown": "Ако живите у Калифорнији, можда имате право да затражите од компаније која стоји иза апликације да ограничи начин на који користи осетљиве личне податке, као што су подаци о вашем здрављу или тачној локацији.",
         "limit.none": "Не користимо осетљиве личне податке да бисмо доносили закључке о вама.",
         "limit.yes": "Можете и да затражите од нас да ограничимо начин на који користимо ваше осетљиве личне податке:",
@@ -1567,7 +1737,7 @@
       }
     },
     "sv": {
-      "hash": "e374191addd0d4e1409056ab08b1cea5ffe18743e3d8ab62f5abec731a013aa4",
+      "hash": "b4ad1ba80ed4d08b3d0418b87ae4bd93759e735faa913f63748e119b34cbcec0",
       "strings": {
         "lang": "sv",
         "reviewed": false,
@@ -1575,6 +1745,8 @@
         "text": "Tillåta spårning för {purposes}?",
         "text.more": "Tillåta spårning även för {purposes}?",
         "text.withdraw": "Du kan när som helst återkalla ditt samtycke under ”{button}” i appens inställningar.",
+        "text.receives": "Företag som skulle ta emot personuppgifter: {count}.",
+        "text.receives.abroad": "Uppgifterna kan behandlas utanför Europeiska ekonomiska samarbetsområdet.",
         "purpose.functional": "lagring av dina inställningar",
         "purpose.analytics": "mätning av hur appen används",
         "purpose.marketing": "personanpassad reklam",
@@ -1589,6 +1761,8 @@
         "recipients": "Företag som tar emot uppgifter om du tillåter allt ({count}): {names}.",
         "recipients.abroad": "Uppgifter kan behandlas utanför Europeiska ekonomiska samarbetsområdet.",
         "recipients.abroad.us": "Uppgifter kan behandlas utanför Europeiska ekonomiska samarbetsområdet, till exempel i USA.",
+        "recipients.elsewhere": "Uppgifter kan behandlas i andra länder.",
+        "recipients.elsewhere.us": "Uppgifter kan behandlas i andra länder, till exempel i USA.",
         "row.functional.title": "Komma ihåg dina inställningar",
         "row.functional.text": "Sparar saker som ditt språk eller din layout varje gång du öppnar appen.",
         "row.analytics.title": "Mätning av hur appen används",
@@ -1605,6 +1779,7 @@
         "ok": "OK",
         "privacyChoices": "Dina integritetsval",
         "doNotSell": "Sälj eller dela inte mina personuppgifter",
+        "doNotSell.right": "Om du bor i Kalifornien har du rätt att säga till företaget bakom en app att det inte får sälja eller dela dina personuppgifter. Med den här knappen gör du det här.",
         "limit.unknown": "Om du bor i Kalifornien kan du ha rätt att be företaget bakom en app begränsa hur det använder känsliga personuppgifter, till exempel om din hälsa eller exakta plats.",
         "limit.none": "Vi använder inte känsliga personuppgifter för att dra slutsatser om dig.",
         "limit.yes": "Du kan också be oss begränsa hur vi använder dina känsliga personuppgifter:",
@@ -1613,7 +1788,7 @@
       }
     },
     "tk": {
-      "hash": "546503b06a8568ba27b80af1154e85bf70396e93d9100616e978cd859c516a03",
+      "hash": "d416825c47ec321961eb683881b76b6406dad391774d5ade95ed4461cfea1e8b",
       "strings": {
         "lang": "tk",
         "reviewed": false,
@@ -1621,6 +1796,8 @@
         "text": "Yzarlamaga {purposes} üçin rugsat berilsinmi?",
         "text.more": "Yzarlamaga {purposes} üçin hem rugsat berilsinmi?",
         "text.withdraw": "Razylygyňyzy islendik wagt programmanyň sazlamalaryndaky “{button}” bölüminde yzyna alyp bilersiňiz.",
+        "text.receives": "Rugsat berseňiz, şahsy maglumat aljak kompaniýalaryň sany: {count}.",
+        "text.receives.abroad": "Maglumatlar Ýewropa ykdysady zolagynyň daşynda işlenip bilner.",
         "purpose.functional": "sazlamalaryňyzy ýatda saklamak",
         "purpose.analytics": "programmanyň nähili ulanylýandygyny ölçemek",
         "purpose.marketing": "şahsylaşdyrylan mahabat",
@@ -1635,6 +1812,8 @@
         "recipients": "Hemmesine rugsat berseňiz, maglumat alýan kompaniýalar ({count}): {names}.",
         "recipients.abroad": "Maglumatlar Ýewropa ykdysady zolagynyň daşynda işlenip bilner.",
         "recipients.abroad.us": "Maglumatlar Ýewropa ykdysady zolagynyň daşynda, mysal üçin ABŞ-da işlenip bilner.",
+        "recipients.elsewhere": "Maglumatlar başga ýurtlarda işlenip bilner.",
+        "recipients.elsewhere.us": "Maglumatlar başga ýurtlarda, mysal üçin ABŞ-da işlenip bilner.",
         "row.functional.title": "Sazlamalaryňyzy ýatda saklamak",
         "row.functional.text": "Dil ýa-da görnüş ýaly zatlary programmany her gezek açanyňyzda saklaýar.",
         "row.analytics.title": "Programmanyň nähili ulanylýandygyny ölçemek",
@@ -1651,6 +1830,7 @@
         "ok": "OK",
         "privacyChoices": "Gizlinlik saýlawlaryňyz",
         "doNotSell": "Şahsy maglumatlarymy satmaň we paýlaşmaň",
+        "doNotSell.right": "Kaliforniýada ýaşaýan bolsaňyz, programmanyň aňyrsyndaky kompaniýa şahsy maglumatlaryňyzy satmazlygy we paýlaşmazlygy aýtmaga hakyňyz bar. Bu ýerde muny şu düwme bilen edip bilersiňiz.",
         "limit.unknown": "Kaliforniýada ýaşaýan bolsaňyz, programmanyň aňyrsyndaky kompaniýadan saglygyňyz ýa-da takyk ýerleşýän ýeriňiz ýaly duýgur şahsy maglumatlary ulanyşyny çäklendirmegi haýyş etmäge hakyňyz bolup biler.",
         "limit.none": "Biz siz barada netije çykarmak üçin duýgur şahsy maglumatlary ulanmaýarys.",
         "limit.yes": "Şeýle hem duýgur şahsy maglumatlaryňyzy ulanyşymyzy çäklendirmegimizi bizden haýyş edip bilersiňiz:",
@@ -1659,7 +1839,7 @@
       }
     },
     "tr": {
-      "hash": "95e0c40bee67b150423459027b1fedcebeeb291f9c5a3e5f72e70ce6487dcb54",
+      "hash": "42c9d2403884eb3555fe943304cefbc2b566a85994710d3f3292edd68508f9d3",
       "strings": {
         "lang": "tr",
         "reviewed": false,
@@ -1667,6 +1847,8 @@
         "text": "İzlemeye izin verilsin mi? Amaç: {purposes}.",
         "text.more": "İzlemeye şu amaçla da izin verilsin mi: {purposes}?",
         "text.withdraw": "Rızanızı istediğiniz zaman uygulama ayarlarındaki “{button}” üzerinden geri alabilirsiniz.",
+        "text.receives": "İzin verirseniz kişisel veri alacak şirket sayısı: {count}.",
+        "text.receives.abroad": "Veriler Avrupa Ekonomik Alanı dışında işlenebilir.",
         "purpose.functional": "ayarlarınızı hatırlamak",
         "purpose.analytics": "uygulamanın nasıl kullanıldığını ölçmek",
         "purpose.marketing": "kişiselleştirilmiş reklam göstermek",
@@ -1681,6 +1863,8 @@
         "recipients": "Her şeye izin verirseniz veri alan şirketler ({count}): {names}.",
         "recipients.abroad": "Veriler Avrupa Ekonomik Alanı dışında işlenebilir.",
         "recipients.abroad.us": "Veriler Avrupa Ekonomik Alanı dışında, örneğin Amerika Birleşik Devletleri’nde işlenebilir.",
+        "recipients.elsewhere": "Veriler başka ülkelerde işlenebilir.",
+        "recipients.elsewhere.us": "Veriler başka ülkelerde, örneğin Amerika Birleşik Devletleri’nde işlenebilir.",
         "row.functional.title": "Ayarlarınızı hatırlama",
         "row.functional.text": "Dilinizi veya düzeninizi uygulamayı her açtığınızda saklar.",
         "row.analytics.title": "Uygulamanın nasıl kullanıldığını ölçme",
@@ -1697,6 +1881,7 @@
         "ok": "Tamam",
         "privacyChoices": "Gizlilik tercihleriniz",
         "doNotSell": "Kişisel bilgilerimi satmayın veya paylaşmayın",
+        "doNotSell.right": "Kaliforniya’da yaşıyorsanız bir uygulamanın arkasındaki şirkete kişisel bilgilerinizi satmamasını ve paylaşmamasını söyleme hakkınız vardır. Bunu burada bu düğmeyle yapabilirsiniz.",
         "limit.unknown": "Kaliforniya’da yaşıyorsanız bir uygulamanın arkasındaki şirketten, sağlığınız veya tam konumunuz gibi hassas kişisel bilgilerin kullanımını sınırlamasını isteme hakkınız olabilir.",
         "limit.none": "Hakkınızda çıkarım yapmak için hassas kişisel bilgileri kullanmıyoruz.",
         "limit.yes": "Hassas kişisel bilgilerinizin kullanımını sınırlamamızı da isteyebilirsiniz:",
@@ -1705,7 +1890,7 @@
       }
     },
     "uk": {
-      "hash": "07f9bc44afe2d70ca85fb0eb3de1fa4a7041260187bd597afbb5ec8e64b4b736",
+      "hash": "021d509ddb07bfe03b17dfb8fbf35e00ada96ba86a91b092a156c019d2064250",
       "strings": {
         "lang": "uk",
         "reviewed": false,
@@ -1713,6 +1898,8 @@
         "text": "Дозволити відстеження для {purposes}?",
         "text.more": "Дозволити відстеження також для {purposes}?",
         "text.withdraw": "Ви можете відкликати свою згоду будь-коли в розділі «{button}» у налаштуваннях застосунку.",
+        "text.receives": "Компанії, які отримали б персональні дані: {count}.",
+        "text.receives.abroad": "Дані можуть оброблятися за межами Європейської економічної зони.",
         "purpose.functional": "запам’ятовування ваших налаштувань",
         "purpose.analytics": "вимірювання використання застосунку",
         "purpose.marketing": "показу персоналізованої реклами",
@@ -1727,6 +1914,8 @@
         "recipients": "Компанії, які отримують дані, якщо ви дозволите все ({count}): {names}.",
         "recipients.abroad": "Дані можуть оброблятися за межами Європейської економічної зони.",
         "recipients.abroad.us": "Дані можуть оброблятися за межами Європейської економічної зони, наприклад у США.",
+        "recipients.elsewhere": "Дані можуть оброблятися в інших країнах.",
+        "recipients.elsewhere.us": "Дані можуть оброблятися в інших країнах, наприклад у США.",
         "row.functional.title": "Запам’ятовування ваших налаштувань",
         "row.functional.text": "Зберігає такі речі, як мова чи вигляд, щоразу, коли ви відкриваєте застосунок.",
         "row.analytics.title": "Вимірювання використання застосунку",
@@ -1743,6 +1932,7 @@
         "ok": "OK",
         "privacyChoices": "Ваш вибір щодо конфіденційності",
         "doNotSell": "Не продавати й не передавати мої персональні дані",
+        "doNotSell.right": "Якщо ви живете в Каліфорнії, ви маєте право вимагати, щоб компанія, що стоїть за застосунком, не продавала і не передавала ваші персональні дані. Тут це можна зробити за допомогою цієї кнопки.",
         "limit.unknown": "Якщо ви живете в Каліфорнії, ви можете мати право попросити компанію, що стоїть за застосунком, обмежити використання чутливих персональних даних, наприклад про ваше здоров’я або точне місцезнаходження.",
         "limit.none": "Ми не використовуємо чутливі персональні дані, щоб робити висновки про вас.",
         "limit.yes": "Ви також можете попросити нас обмежити використання ваших чутливих персональних даних:",
@@ -1751,7 +1941,7 @@
       }
     },
     "vi": {
-      "hash": "93181f3f774a5dbd00ebb347017098007d7e6e542a557d4f125380a17f263dc2",
+      "hash": "85e510724450cec0f7c49e8671de9b989fb5fee018f0c81c4dcdf493e0010111",
       "strings": {
         "lang": "vi",
         "reviewed": false,
@@ -1759,6 +1949,8 @@
         "text": "Cho phép theo dõi để {purposes}?",
         "text.more": "Cũng cho phép theo dõi để {purposes}?",
         "text.withdraw": "Bạn có thể rút lại sự đồng ý bất cứ lúc nào trong mục “{button}” ở phần cài đặt của ứng dụng.",
+        "text.receives": "Số công ty sẽ nhận dữ liệu cá nhân nếu bạn cho phép: {count}.",
+        "text.receives.abroad": "Dữ liệu có thể được xử lý bên ngoài Khu vực Kinh tế Châu Âu.",
         "purpose.functional": "ghi nhớ cài đặt của bạn",
         "purpose.analytics": "đo lường cách ứng dụng được sử dụng",
         "purpose.marketing": "hiển thị quảng cáo được cá nhân hóa",
@@ -1773,6 +1965,8 @@
         "recipients": "Các công ty nhận dữ liệu nếu bạn cho phép tất cả ({count}): {names}.",
         "recipients.abroad": "Dữ liệu có thể được xử lý bên ngoài Khu vực Kinh tế Châu Âu.",
         "recipients.abroad.us": "Dữ liệu có thể được xử lý bên ngoài Khu vực Kinh tế Châu Âu, ví dụ tại Hoa Kỳ.",
+        "recipients.elsewhere": "Dữ liệu có thể được xử lý ở các quốc gia khác.",
+        "recipients.elsewhere.us": "Dữ liệu có thể được xử lý ở các quốc gia khác, ví dụ tại Hoa Kỳ.",
         "row.functional.title": "Ghi nhớ cài đặt của bạn",
         "row.functional.text": "Lưu những thứ như ngôn ngữ hoặc bố cục của bạn mỗi khi bạn mở ứng dụng.",
         "row.analytics.title": "Đo lường cách ứng dụng được sử dụng",
@@ -1789,6 +1983,7 @@
         "ok": "OK",
         "privacyChoices": "Lựa chọn quyền riêng tư của bạn",
         "doNotSell": "Không bán hoặc chia sẻ thông tin cá nhân của tôi",
+        "doNotSell.right": "Nếu bạn sống ở California, bạn có quyền yêu cầu công ty đứng sau một ứng dụng không bán hoặc chia sẻ thông tin cá nhân của bạn. Dùng nút này để làm việc đó tại đây.",
         "limit.unknown": "Nếu bạn sống ở California, bạn có thể có quyền yêu cầu công ty đứng sau một ứng dụng giới hạn cách họ sử dụng thông tin cá nhân nhạy cảm, chẳng hạn như sức khỏe hoặc vị trí chính xác của bạn.",
         "limit.none": "Chúng tôi không sử dụng thông tin cá nhân nhạy cảm để suy ra những điều về bạn.",
         "limit.yes": "Bạn cũng có thể yêu cầu chúng tôi giới hạn cách chúng tôi sử dụng thông tin cá nhân nhạy cảm của bạn:",
@@ -1797,7 +1992,7 @@
       }
     },
     "zh-Hans": {
-      "hash": "a708de42cc43c6e1bf2c152781ca9f74575a78503052176cc77d0e1a5aaef0d4",
+      "hash": "57e6bc52484145072d32e2532ea2a69d404f4d2441b5fbe864320a1323fad2e6",
       "strings": {
         "lang": "zh-Hans",
         "reviewed": false,
@@ -1805,6 +2000,8 @@
         "text": "允许为{purposes}进行跟踪吗？",
         "text.more": "也允许为{purposes}进行跟踪吗？",
         "text.withdraw": "您可以随时在应用设置的“{button}”中撤回您的同意。",
+        "text.receives": "如果您允许，会收到个人数据的公司数量：{count}。",
+        "text.receives.abroad": "这些数据可能会在欧洲经济区以外处理。",
         "purpose.functional": "记住您的设置",
         "purpose.analytics": "衡量应用的使用情况",
         "purpose.marketing": "个性化广告",
@@ -1819,6 +2016,8 @@
         "recipients": "如果您全部允许，会收到数据的公司（{count}）：{names}。",
         "recipients.abroad": "数据可能会在欧洲经济区以外处理。",
         "recipients.abroad.us": "数据可能会在欧洲经济区以外处理，例如在美国。",
+        "recipients.elsewhere": "数据可能会在其他国家处理。",
+        "recipients.elsewhere.us": "数据可能会在其他国家处理，例如在美国。",
         "row.functional.title": "记住您的设置",
         "row.functional.text": "每次打开应用时保留语言或布局等内容。",
         "row.analytics.title": "衡量应用的使用情况",
@@ -1835,6 +2034,7 @@
         "ok": "确定",
         "privacyChoices": "您的隐私选择",
         "doNotSell": "不要出售或共享我的个人信息",
+        "doNotSell.right": "如果您居住在加利福尼亚州，您有权要求应用背后的公司不要出售或共享您的个人信息。您可以使用此按钮在这里提出要求。",
         "limit.unknown": "如果您居住在加利福尼亚州，您可能有权要求应用背后的公司限制其对敏感个人信息（例如您的健康状况或精确位置）的使用。",
         "limit.none": "我们不会使用敏感个人信息来推断与您有关的信息。",
         "limit.yes": "您也可以要求我们限制对您的敏感个人信息的使用：",
@@ -1843,7 +2043,7 @@
       }
     },
     "zh-Hant": {
-      "hash": "77f30432eb59f73e3b7ee0e0b049ce3206fa0884bd95d09f6003d293d78c6430",
+      "hash": "cc463bec062167b92f61b8bd4ed91b3eb5a9b884d0de4b4a1616b6ff36994e15",
       "strings": {
         "lang": "zh-Hant",
         "reviewed": false,
@@ -1851,6 +2051,8 @@
         "text": "允許為{purposes}進行追蹤嗎？",
         "text.more": "也允許為{purposes}進行追蹤嗎？",
         "text.withdraw": "您可以隨時在應用程式設定的「{button}」中撤回您的同意。",
+        "text.receives": "如果您允許，會收到個人資料的公司數量：{count}。",
+        "text.receives.abroad": "這些資料可能會在歐洲經濟區以外處理。",
         "purpose.functional": "記住您的設定",
         "purpose.analytics": "衡量應用程式的使用情況",
         "purpose.marketing": "個人化廣告",
@@ -1865,6 +2067,8 @@
         "recipients": "如果您全部允許，會收到資料的公司（{count}）：{names}。",
         "recipients.abroad": "資料可能會在歐洲經濟區以外處理。",
         "recipients.abroad.us": "資料可能會在歐洲經濟區以外處理，例如在美國。",
+        "recipients.elsewhere": "資料可能會在其他國家處理。",
+        "recipients.elsewhere.us": "資料可能會在其他國家處理，例如在美國。",
         "row.functional.title": "記住您的設定",
         "row.functional.text": "每次開啟應用程式時保留語言或版面配置等內容。",
         "row.analytics.title": "衡量應用程式的使用情況",
@@ -1881,6 +2085,7 @@
         "ok": "確定",
         "privacyChoices": "您的隱私選擇",
         "doNotSell": "不要出售或共用我的個人資訊",
+        "doNotSell.right": "如果您居住在加州，您有權要求應用程式背後的公司不要出售或共用您的個人資訊。您可以使用此按鈕在這裡提出要求。",
         "limit.unknown": "如果您居住在加州，您可能有權要求應用程式背後的公司限制其對敏感個人資訊（例如您的健康狀況或精確位置）的使用。",
         "limit.none": "我們不會使用敏感個人資訊來推斷與您有關的資訊。",
         "limit.yes": "您也可以要求我們限制對您的敏感個人資訊的使用：",

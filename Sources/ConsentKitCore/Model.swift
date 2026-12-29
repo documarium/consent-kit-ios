@@ -6,6 +6,10 @@ public struct Drawn: Sendable {
     public let config: Config
     public let lang: String
     public let wordsHash: String
+    /// The answer says that data processed elsewhere is to be said.
+    public var elsewhere = false
+    /// How many days a choice made under an opt-in rule is kept here.
+    public var optInDays = Decide.consentOptInDays
 }
 
 public struct Action: Sendable {
@@ -65,6 +69,8 @@ public struct ChoicesWindow: Sendable {
     public var limitText: String?
     public var limit: Link?
     public var purposes: [PurposeRow] = []
+    /// The right Do Not Sell or Share is for, said above it.
+    public var doNotSellRight: String?
     public var recipientsBefore = ""
     public var recipients: [Link] = []
     public var recipientsSeparator = ""

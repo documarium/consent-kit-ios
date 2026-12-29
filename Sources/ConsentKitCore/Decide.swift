@@ -22,9 +22,9 @@ public enum Decide {
         public let ask: Ask
     }
 
-    static func withinConsentAge(_ s: Stored, _ now: Int64) -> Bool {
+    static func withinConsentAge(_ s: Stored, _ now: Int64, _ optInDays: Int) -> Bool {
         let age = now - s.at
-        let days = Int64(s.optInModel ? consentOptInDays : consentNoticeDays)
+        let days = Int64(s.optInModel ? optInDays : consentNoticeDays)
         return age >= -dayMs && age <= days * dayMs
     }
 
@@ -39,9 +39,10 @@ public enum Decide {
     }
 
     private static func isValid(_ s: Stored, _ rule: Rule, _ purposesVersion: Int,
-                                _ reaskAcceptedVersion: Int, _ now: Int64) -> Bool {
+                                _ reaskAcceptedVersion: Int, _ now: Int64,
+                                _ optInDays: Int) -> Bool {
         if s.pv != purposesVersion { return false }
-        if !withinConsentAge(s, now) { return false }
+        if !withinConsentAge(s, now, optInDays) { return false }
         if s.cv < reaskAcceptedVersion && acceptedAny(rule, s.c) { return false }
         // A notice or a dismissal made under a notice rule never grants in an opt-in region.
         if rule.optIn && !s.optInModel && !explicit.contains(s.a) { return false }
@@ -53,11 +54,12 @@ public enum Decide {
     /// would have; a no to advertising or to sold measuring stays, as it does under one key.
     /// A choice saved under an opt-in rule holds "off" for a use its screen never listed too: that
     /// is carried as a no, the safer reading.
-    static func carry(_ d: inout Decision, _ rule: Rule, _ earlier: Stored, _ now: Int64) {
+    static func carry(_ d: inout Decision, _ rule: Rule, _ earlier: Stored, _ now: Int64,
+                      _ optInDays: Int) {
         d.noAds = d.noAds || storedNo(earlier, earlier.n, .marketing)
         d.noSold = d.noSold || storedNo(earlier, earlier.s, .analytics)
         var c = d.granted
-        if withinConsentAge(earlier, now) {
+        if withinConsentAge(earlier, now, optInDays) {
             for p in Purpose.allCases where refused(earlier, p) { c[p] = false }
         }
         d.granted = lessRefused(c, rule, gpc: false, noAds: d.noAds,
@@ -91,11 +93,12 @@ public enum Decide {
 
     public static func decide(rule: Rule, declared: [Purpose], purposesVersion: Int,
                               reaskAcceptedVersion: Int, measuringSold: Bool, stored: Stored?,
-                              now: Int64, gpc: Bool) -> Decision {
+                              now: Int64, gpc: Bool,
+                              optInDays: Int = Decide.consentOptInDays) -> Decision {
         let asking = rule.optIn ? declared.filter { rule.asks($0) } : []
         let sold = rule.gpc && measuringSold
         let valid = stored.flatMap {
-            isValid($0, rule, purposesVersion, reaskAcceptedVersion, now) ? $0 : nil
+            isValid($0, rule, purposesVersion, reaskAcceptedVersion, now, optInDays) ? $0 : nil
         }
         let noAds = storedNo(stored, stored?.n, .marketing)
         let noSold = storedNo(stored, stored?.s, .analytics)

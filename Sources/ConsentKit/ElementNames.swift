@@ -9,7 +9,7 @@ enum ElementNames {
         "title, for a screen reader only", "what runs without a question", "the question",
         "the withdrawal sentence, the settings link inside it", "the notice",
         "that information may be sold", "Do Not Sell or Share, a sentence",
-        "the policy link, a sentence",
+        "the policy link, a sentence", "how many companies would receive data",
     ]
 
     /// Never in an app, which has no privacy signal.
@@ -20,6 +20,7 @@ enum ElementNames {
         "Do Not Sell or Share, across the window", "the California line",
         "a purpose: its name, its switch, its sentence, its scripts, the signal\u{2019}s lock",
         "the companies that receive data", "where they may be", "button", "the consent ID",
-        "the policy link",
+        "the policy link", "the right Do Not Sell or Share is for",
+        "that data may be processed in other countries",
     ]
 }
