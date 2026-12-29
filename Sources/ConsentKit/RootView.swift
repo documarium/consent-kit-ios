@@ -61,19 +61,6 @@ private struct PlaceKey: PreferenceKey {
     }
 }
 
-/// The scroll bar shows itself once the card has more than fits, as a sign that there is more.
-private struct FlashesScrollBar: ViewModifier {
-    let scrolls: Bool
-
-    func body(content: Content) -> some View {
-        if #available(iOS 17.0, *) {
-            content.scrollIndicatorsFlash(trigger: scrolls)
-        } else {
-            content
-        }
-    }
-}
-
 private struct CardHeightKey: EnvironmentKey {
     static let defaultValue: CGFloat = 0
 }
@@ -204,7 +191,6 @@ struct CardView<Content: View>: View {
                     Color.clear.preference(key: HeightKey.self, value: g.size.height)
                 })
         }
-        .modifier(FlashesScrollBar(scrolls: height > limit))
         .onPreferenceChange(HeightKey.self) { height = $0 }
         .environment(\.cardHeight, min(height, limit))
         .coordinateSpace(name: cardSpace)
