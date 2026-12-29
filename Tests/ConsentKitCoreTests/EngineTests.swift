@@ -31,6 +31,8 @@ private final class Phone: EngineHost {
     var postStatus = 204
     /// A record holding this is answered as malformed.
     var refuses: String?
+    /// Records sent under this key are answered as not found.
+    var gone: String?
     var ids = 0
     var gets: [String] = []
     var posts: [String] = []
@@ -52,7 +54,8 @@ private final class Phone: EngineHost {
     func post(_ path: String, _ json: String, _ response: @escaping (Int) -> Void) {
         paths.append(path)
         posts.append(json)
-        let status = refuses.map { json.contains($0) } == true ? 400 : postStatus
+        let notFound = gone.map { path.hasSuffix($0) } == true
+        let status = notFound ? 404 : refuses.map { json.contains($0) } == true ? 400 : postStatus
         reply { response(self.online ? status : 0) }
     }
 
@@ -548,6 +551,39 @@ final class EngineTests: XCTestCase {
         phone.online = false
         other.start()
         XCTAssertEqual([], allowed(other))
+    }
+
+    func testAnOldKeyOurAddressDoesNotKnowHoldsUpNothingAndItsRecordIsKept() {
+        let phone = Phone()
+        let e = started(phone)
+        let s = Screen()
+        e.showIfNeeded(s)
+        phone.online = false
+        press(e, s, "reject_all")
+
+        // The app now has a new key, and the old one is turned off.
+        phone.online = true
+        phone.gone = key
+        let other = engine(phone, "zzzz0000zzzz0000")
+        other.start()
+        let second = Screen()
+        other.showIfNeeded(second)
+        phone.paths.removeAll()
+        press(other, second, "accept_all")
+        XCTAssertEqual("/a/zzzz0000zzzz0000", phone.paths.last)
+        XCTAssertEqual(1, other.waitingRecords)
+
+        // Not asked again today; asked the next day; sent once the old key works again.
+        phone.paths.removeAll()
+        other.foreground()
+        XCTAssertFalse(phone.paths.contains("/a/\(key)"))
+        phone.now += 24 * 60 * 60_000
+        other.foreground()
+        XCTAssertEqual(1, phone.paths.filter { $0 == "/a/\(key)" }.count)
+        phone.gone = nil
+        phone.now += 24 * 60 * 60_000
+        other.foreground()
+        XCTAssertEqual(0, other.waitingRecords)
     }
 
     func testTheConsentIdStaysAndIsShownOnlyOnceThereIsOne() {
