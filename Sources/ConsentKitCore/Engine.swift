@@ -233,7 +233,8 @@ public final class Engine {
                                      previous: d.valid?.c)
         let id = choice?.id ?? host.newId()
         let now = host.now
-        earlier = nil
+        // OK on a notice chooses nothing: what was refused before it still speaks.
+        if action != "notice_ok" { earlier = nil }
         choice = Stored(id: id, c: o.choices, a: o.action, optInModel: drawn.rule.optIn, at: now,
                         cv: drawn.config.configVersion, pv: drawn.config.purposesVersion,
                         rv: drawn.config.reaskAcceptedVersion, n: o.noAds, s: o.noSold)
@@ -547,7 +548,9 @@ public final class Engine {
         // Another app key is another banner: its settings and choices are not this one's,
         // but a no given before is still a no.
         guard o["appKey"]?.string == appKey else {
-            earlier = Stored(json: o["choice"]) ?? Stored(json: o["earlier"])
+            let last = Stored(json: o["choice"])
+            let before = Stored(json: o["earlier"])
+            earlier = before != nil && last?.a == "notice_ok" ? before : last ?? before
             return
         }
         choice = Stored(json: o["choice"])
