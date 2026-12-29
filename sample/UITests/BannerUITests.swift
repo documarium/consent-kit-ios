@@ -211,6 +211,8 @@ final class BannerUITests: XCTestCase {
         app.swipeUp()
         app.swipeUp()
         picture("choices-sideways-end")
+        XCTAssertTrue(app.descendants(matching: .any).matching(identifier: "policy")
+            .firstMatch.isHittable, "policy at the end")
         button("reject_all").tap()
         gone("reject_all")
         XCTAssertEqual(allowed, "nothing")
@@ -227,6 +229,27 @@ final class BannerUITests: XCTestCase {
         XCTAssertTrue(button("reject_all").isHittable)
         XCTAssertTrue(button("accept_all").isHittable)
         sameSize()
+        // At the end of the words the choices still work.
+        for _ in 0..<4 { app.swipeUp() }
+        picture("largest-first-end")
+        button("accept_all").tap()
+        gone("accept_all")
+        XCTAssertEqual(allowed, "analytics, marketing")
+    }
+
+    /// A switch behind the held choices is scrolled clear of them, and its tap presses no choice.
+    func testSidewaysASwitchBehindTheChoicesCanBeReached() throws {
+        try launch(answer: "answer-eu")
+        _ = appears("accept_all")
+        XCUIDevice.shared.orientation = .landscapeLeft
+        app.textViews["words"].links.firstMatch.tap()
+        _ = appears("save")
+        let marketing = app.switches["switch-marketing"]
+        XCTAssertTrue(marketing.waitForExistence(timeout: 10))
+        marketing.tap()
+        XCTAssertEqual(marketing.value as? String, "1")
+        XCTAssertTrue(button("save").exists, "a choice was pressed")
+        picture("choices-sideways-switch")
     }
 
     /// The choices window's policy link, at the phone's usual text size and at the largest.
