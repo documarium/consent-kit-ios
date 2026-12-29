@@ -211,8 +211,11 @@ final class BannerUITests: XCTestCase {
         app.swipeUp()
         app.swipeUp()
         picture("choices-sideways-end")
-        XCTAssertTrue(app.descendants(matching: .any).matching(identifier: "policy")
-            .firstMatch.isHittable, "policy at the end")
+        // By its frame: sideways, the link inside it gives no point to press.
+        let policy = app.textViews["policy"]
+        XCTAssertTrue(policy.exists, "no policy link")
+        XCTAssertTrue(app.windows.firstMatch.frame.contains(policy.frame),
+                      "policy at the end: \(policy.frame)")
         button("reject_all").tap()
         gone("reject_all")
         XCTAssertEqual(allowed, "nothing")
@@ -251,7 +254,14 @@ final class BannerUITests: XCTestCase {
         picture("choices-sideways-switch-before")
         print("ConsentKitTest covered: switch \(marketing.frame), "
             + "reject \(button("reject_all").frame), hittable \(marketing.isHittable)")
-        marketing.tap()
+        for _ in 0..<3 where marketing.frame.maxY > button("reject_all").frame.minY {
+            app.swipeUp(velocity: .slow)
+        }
+        picture("choices-sideways-switch-clear")
+        XCTAssertLessThanOrEqual(marketing.frame.maxY, button("reject_all").frame.minY,
+                                 "the switch stays behind the choices")
+        // The element is the whole row; only the switch, at its right end, takes a tap.
+        marketing.coordinate(withNormalizedOffset: CGVector(dx: 0.96, dy: 0.5)).tap()
         picture("choices-sideways-switch")
         XCTAssertTrue(button("save").exists, "a choice was pressed")
         XCTAssertEqual(marketing.value as? String, "1")
