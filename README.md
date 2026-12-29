@@ -21,7 +21,7 @@ app. Without it, such a launch shows nothing and allows nothing.
 ```swift
 import ConsentKit
 
-// At launch, before anything optional.
+// In application(_:didFinishLaunchingWithOptions:), before anything optional.
 ConsentKit.start(appKey: "your app key")
 
 // When your first screen is up.
@@ -60,6 +60,12 @@ The [sample app](sample/Services) has the lines for AppsFlyer 7, Firebase, Meta 
 the service's own page it was read from and the date, and the `Info.plist` entries are in
 [sample/project.yml](sample/project.yml). **Nobody has run them in a customer's app.**
 
+Take out the lines that start these services in your app today, or they run before the answer. Take
+out your own call to Apple's tracking question too: it belongs after our screen. If your app calls
+`FirebaseApp.configure()` itself, keep it above `ReadyLines.install()` or take it out, because a
+second call crashes. Facebook Login needs Meta's SDK started, and these lines start it only after a
+yes to marketing and a yes to Apple's question.
+
 ## A banner you are trying
 
 A banner that is being tried shows only in a debug build, under the strictest rule, and its records
@@ -76,8 +82,9 @@ are marked as trial records.
 
 The kit carries its own privacy manifest. For Apple's privacy labels, our reading is: *Identifiers,
 Device ID* (the random consent ID) and *Location, Coarse Location*, both for *App Functionality*, not
-used for tracking, and linked to the person only if your app links them. **We drafted this; no lawyer
-has reviewed it. Check it against your own app.**
+used for tracking. Say linked if your app connects them to a person, or if the law that applies to
+you counts them as personal data. **We drafted this; no lawyer has reviewed it. Check it against your
+own app.**
 
 ## What it is not for
 

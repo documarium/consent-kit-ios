@@ -15,7 +15,7 @@ packages:
   # The services' newest releases: CI builds against them, so a renamed call fails the build.
   Firebase:
     url: https://github.com/firebase/firebase-ios-sdk
-    from: "12.0.0"
+    from: "13.0.0"
   Facebook:
     url: https://github.com/facebook/facebook-ios-sdk
     from: "18.0.0"

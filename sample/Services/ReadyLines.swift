@@ -15,6 +15,7 @@ enum ReadyLines {
         // Called now with what is allowed, and again after every change.
         ConsentKit.onChange { allowed in
             let analytics = allowed.contains(.analytics)
+            // A new advertising service goes in here too, or it skips Apple's question.
             let advertising: (Bool) -> Void = { marketing in
                 firebase.apply(analytics: ConsentKit.isAllowed(.analytics), marketing: marketing)
                 meta.apply(marketing: marketing)

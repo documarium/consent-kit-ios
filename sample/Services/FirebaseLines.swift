@@ -10,6 +10,8 @@ import Foundation
  https://developers.google.com/tag-platform/security/guides/app-consent
  https://firebase.google.com/docs/crashlytics/ios/customize-crash-reports
  The Info.plist entries are in project.yml.
+ If your app calls FirebaseApp.configure() itself, keep that call above ReadyLines.install() or take
+ it out: a second call crashes.
  */
 final class FirebaseLines {
     private var configured: Bool {
