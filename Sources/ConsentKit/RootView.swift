@@ -61,6 +61,25 @@ private struct PlaceKey: PreferenceKey {
     }
 }
 
+/// Whether a row of choices is being held, with words behind it.
+private struct HoldingKey: PreferenceKey {
+    static var defaultValue = false
+    static func reduce(value: inout Bool, nextValue: () -> Bool) {
+        value = value || nextValue()
+    }
+}
+
+/// The scroll bar shows itself once, as a sign that there is more to read.
+private struct FlashesScrollBar: ViewModifier {
+    func body(content: Content) -> some View {
+        if #available(iOS 17.0, *) {
+            content.scrollIndicatorsFlash(onAppear: true)
+        } else {
+            content
+        }
+    }
+}
+
 private struct CardHeightKey: EnvironmentKey {
     static let defaultValue: CGFloat = 0
 }
@@ -130,6 +149,7 @@ struct Held<Content: View>: View {
             .padding(.top, top - air)
             .padding(.bottom, bottom - air)
             .zIndex(1)
+            .preference(key: HoldingKey.self, value: held)
     }
 }
 
@@ -146,6 +166,7 @@ struct CardView<Content: View>: View {
 
     @State private var height: CGFloat = 0
     @State private var shown = false
+    @State private var holding = false
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     init(model: ScreenModel, theme: Theme, space: CGSize, middle: Bool, choices: Bool,
@@ -191,11 +212,13 @@ struct CardView<Content: View>: View {
                     Color.clear.preference(key: HeightKey.self, value: g.size.height)
                 })
         }
+        .modifier(FlashesScrollBar())
         .onPreferenceChange(HeightKey.self) { height = $0 }
+        .onPreferenceChange(HoldingKey.self) { holding = $0 }
         .environment(\.cardHeight, min(height, limit))
         .coordinateSpace(name: cardSpace)
         .frame(width: width, height: min(height, limit))
-        .background(Glass(theme: theme, choices: choices))
+        .background(Glass(theme: theme, choices: choices, held: holding))
         .clipShape(radius)
         // A shadow's radius is half the blur the website names.
         .shadow(color: .black.opacity(Double(Look.cardShadowOuter0[2])),
@@ -237,15 +260,18 @@ private struct Blur: UIViewRepresentable {
 }
 
 /// The system's thinnest material behind the tint, the light across its top, its rims and its edge.
-/// With Reduce Transparency the ground is solid.
+/// With Reduce Transparency the ground is solid. So it is while a row of choices is held, whose own
+/// ground is solid: the two are then one colour.
 private struct Glass: View {
     let theme: Theme
     let choices: Bool
+    let held: Bool
     @Environment(\.accessibilityReduceTransparency) private var solid
 
-    init(theme: Theme, choices: Bool) {
+    init(theme: Theme, choices: Bool, held: Bool) {
         self.theme = theme
         self.choices = choices
+        self.held = held
     }
 
     private var tint: Double {
@@ -256,7 +282,7 @@ private struct Glass: View {
     var body: some View {
         let radius = Look.cardRadius
         ZStack {
-            if solid {
+            if solid || held {
                 theme.ground.opacity(Double(Look.opaqueGroundAlpha))
             } else {
                 Blur(dark: theme.dark)
