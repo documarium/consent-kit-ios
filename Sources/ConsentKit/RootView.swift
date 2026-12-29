@@ -61,6 +61,14 @@ private struct PlaceKey: PreferenceKey {
     }
 }
 
+/// The height of a row of choices that may be held, or nothing.
+private struct FootKey: PreferenceKey {
+    static var defaultValue: CGFloat = 0
+    static func reduce(value: inout CGFloat, nextValue: () -> CGFloat) {
+        value = max(value, nextValue())
+    }
+}
+
 private struct CardHeightKey: EnvironmentKey {
     static let defaultValue: CGFloat = 0
 }
@@ -130,6 +138,8 @@ struct Held<Content: View>: View {
             .padding(.top, top - air)
             .padding(.bottom, bottom - air)
             .zIndex(1)
+            .preference(key: FootKey.self,
+                        value: card > 0 && place.height <= card * 0.6 ? place.height : 0)
     }
 }
 
@@ -145,6 +155,7 @@ struct CardView<Content: View>: View {
     let content: (CGFloat) -> Content
 
     @State private var height: CGFloat = 0
+    @State private var foot: CGFloat = 0
     @State private var shown = false
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
@@ -183,6 +194,10 @@ struct CardView<Content: View>: View {
         let limit = max(0, space.height - (narrow ? Look.phoneMaxHeight : Look.cardMaxHeight))
         let inset = padding
         let radius = RoundedRectangle(cornerRadius: Look.cardRadius, style: .circular)
+        // Where the choices may cover words, the scroll view is told how much of its foot they
+        // take, so that what a screen reader or a keyboard moves to is scrolled clear of them.
+        // The words give up the same height, so the scroll is no longer for it.
+        let covered = height > limit ? foot : 0
         ScrollView(.vertical) {
             content(max(0, width - inset.leading - inset.trailing))
                 .padding(inset)
@@ -190,8 +205,15 @@ struct CardView<Content: View>: View {
                 .background(GeometryReader { g in
                     Color.clear.preference(key: HeightKey.self, value: g.size.height)
                 })
+                .padding(.bottom, -covered)
+        }
+        .safeAreaInset(edge: .bottom, spacing: 0) {
+            Color.clear.frame(height: covered)
+                .allowsHitTesting(false)
+                .accessibilityHidden(true)
         }
         .onPreferenceChange(HeightKey.self) { height = $0 }
+        .onPreferenceChange(FootKey.self) { foot = $0 }
         .environment(\.cardHeight, min(height, limit))
         .coordinateSpace(name: cardSpace)
         .frame(width: width, height: min(height, limit))

@@ -56,6 +56,11 @@ public enum ConsentKit {
         // Apple shows its question only to an app in front. Asked while the app is still opening,
         // nothing is shown, so it waits for that.
         whenActive {
+            // Looked at again: the yes may have gone while the app was coming to the front.
+            guard running?.mayAskTracking == true else {
+                done(false)
+                return
+            }
             ATTrackingManager.requestTrackingAuthorization { status in
                 DispatchQueue.main.async { done(status == .authorized) }
             }

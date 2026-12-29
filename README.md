@@ -83,8 +83,8 @@ are marked as trial records.
 The kit carries its own privacy manifest. For Apple's privacy labels, our reading is: *Identifiers,
 Device ID* (the random consent ID) and *Location, Coarse Location*, both for *App Functionality*, not
 used for tracking. Say linked if your app connects them to a person, or if the law that applies to
-you counts them as personal data. **We drafted this; no lawyer has reviewed it. Check it against your
-own app.**
+you counts them as personal data. The kit's own privacy manifest says not linked. **We drafted this;
+no lawyer has reviewed it. Check it against your own app.**
 
 ## What it is not for
 
