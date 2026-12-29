@@ -244,12 +244,19 @@ final class BannerUITests: XCTestCase {
         XCUIDevice.shared.orientation = .landscapeLeft
         app.textViews["words"].links.firstMatch.tap()
         _ = appears("save")
-        let marketing = app.switches["switch-marketing"]
+        let marketing = app.switches.matching(NSPredicate(
+            format: "identifier == %@ OR label == %@",
+            "switch-marketing", "Personalised advertising")).firstMatch
         XCTAssertTrue(marketing.waitForExistence(timeout: 10))
+        picture("choices-sideways-switch-before")
+        print("ConsentKitTest covered: switch \(marketing.frame), "
+            + "reject \(button("reject_all").frame), hittable \(marketing.isHittable)")
         marketing.tap()
-        XCTAssertEqual(marketing.value as? String, "1")
-        XCTAssertTrue(button("save").exists, "a choice was pressed")
         picture("choices-sideways-switch")
+        XCTAssertTrue(button("save").exists, "a choice was pressed")
+        XCTAssertEqual(marketing.value as? String, "1")
+        print("ConsentKitTest cleared: switch \(marketing.frame), "
+            + "reject \(button("reject_all").frame)")
     }
 
     /// The choices window's policy link, at the phone's usual text size and at the largest.
