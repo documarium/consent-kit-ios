@@ -128,7 +128,9 @@ public struct Words: Sendable {
     /// Economic Area where one of them may process it there. `nil` where no company is listed.
     public func receivesWords(_ recipients: Config.Recipients?) -> String? {
         guard let r = recipients, !r.names.isEmpty else { return nil }
-        let text = t("text.receives", ["count": String(r.count)])
+        // Up to ten the number is a word, each count with a sentence of its own.
+        var text = r.count <= 10 ? t("text.receives.\(r.count)") : ""
+        if text.isEmpty { text = t("text.receives", ["count": String(r.count)]) }
         return r.abroad == nil ? text : text + " " + t("text.receives.abroad")
     }
 

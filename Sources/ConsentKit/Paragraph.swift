@@ -2,8 +2,8 @@
 import SwiftUI
 import UIKit
 
-/// Words with links inside them. Where the policy link starts a line under another, it stands at
-/// least 28 points below it.
+/// Words with links inside them. The policy link stays on one line where it fits on one, and where
+/// it starts a line under another link it stands at least 28 points below it.
 struct Paragraph: UIViewRepresentable {
     /// One piece of a paragraph: words, or words that are a link.
     struct Piece {
@@ -121,16 +121,26 @@ struct Paragraph: UIViewRepresentable {
         let out = NSMutableAttributedString()
         var policyAt: Int?
         var settingsSeen = false
-        for piece in pieces {
+        for (index, piece) in pieces.enumerated() {
             var attributes = base
             if let address = piece.address, let url = URL(string: address) {
                 attributes[.link] = url
                 if piece.policy && settingsSeen { policyAt = out.length }
                 if address == "consent:choices" { settingsSeen = true }
             }
-            out.append(NSAttributedString(string: piece.words, attributes: attributes))
+            // The full stop after the link can't leave its last word, so it counts.
+            let after = index + 1 < pieces.count ? pieces[index + 1].words : ""
+            let words = piece.policy ? whole(piece.words, before: after, font) : piece.words
+            out.append(NSAttributedString(string: words, attributes: attributes))
         }
         return (out, policyAt)
+    }
+
+    /// A link's words bound together, so that they move down whole. Words wider than a line are
+    /// left to wrap.
+    private func whole(_ words: String, before after: String, _ font: UIFont) -> String {
+        let taken = ((words + after) as NSString).size(withAttributes: [.font: font]).width
+        return taken <= width ? words.replacingOccurrences(of: " ", with: "\u{a0}") : words
     }
 
     /// The height the words take at this width.
