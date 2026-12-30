@@ -95,6 +95,12 @@ public struct Words: Sendable {
         raw("notice.text").last.map(String.init) ?? ""
     }
 
+    /// Whether the window says these tools can identify a person or build a profile.
+    static func saysProfiles(_ ruleId: String, _ purposes: [Purpose]) -> Bool {
+        ruleId == "ca-qc-opt-in"
+            && (purposes.contains(.analytics) || purposes.contains(.marketing))
+    }
+
     /// Whether a choice's six months are said in the window.
     static func saysKept(_ ruleId: String) -> Bool { ruleId == "ca-qc-opt-in" }
 

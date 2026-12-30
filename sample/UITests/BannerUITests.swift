@@ -323,6 +323,9 @@ final class BannerUITests: XCTestCase {
         let intro = app.staticTexts["intro"]
         XCTAssertTrue(intro.waitForExistence(timeout: 10))
         XCTAssertTrue(intro.label.contains("kept for about six months"), intro.label)
+        let profiles = app.staticTexts["profiles"]
+        XCTAssertTrue(profiles.exists)
+        XCTAssertTrue(profiles.label.contains("build a profile of you"), profiles.label)
         picture("sentences-quebec")
     }
 

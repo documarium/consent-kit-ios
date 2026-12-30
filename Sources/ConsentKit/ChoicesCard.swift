@@ -60,8 +60,13 @@ struct ChoicesCard: View {
         case "title":
             title
         case "the window\u{2019}s first sentence":
-            words(window.intro, 1).padding(.bottom, Look.introGap)
+            // A sentence that follows it is a paragraph's gap below, and then comes the gap.
+            words(window.intro, 1)
+                .padding(.bottom, window.profiles == nil ? Look.introGap : Look.paragraphGap)
                 .accessibilityIdentifier("intro")
+        case "after the intro: that these tools can identify the visitor or build a profile":
+            words(window.profiles ?? "", Look.smallSize).padding(.bottom, Look.introGap)
+                .accessibilityIdentifier("profiles")
         case "the right Do Not Sell or Share is for":
             words(window.doNotSellRight ?? "", Look.smallSize)
                 .padding(.top, Look.paragraphGap)

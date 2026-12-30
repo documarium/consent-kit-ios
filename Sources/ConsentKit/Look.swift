@@ -9,7 +9,7 @@ import Foundation
 /// Every look the banner draws with, in points, fractions or ARGB.
 enum Look {
     /// The sha256 of the parity file, sent with each record.
-    static let parityHash = "9df1ea09f0c848dbacc4b268d6404f2a93072fbb6b4271e597717a32ad211a07"
+    static let parityHash = "017bd8da43f23325f016ecca1b8293a623de9928136bf53f3f369b65de9f9642"
     static let awaitingOwner = true
     static let minTap: CGFloat = 44
 

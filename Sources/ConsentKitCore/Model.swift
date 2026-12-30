@@ -67,6 +67,8 @@ public struct ChoicesWindow: Sendable {
     public var title = ""
     public var close = ""
     public var intro = ""
+    /// That tools can build a profile; `nil` where the law doesn't ask for it.
+    public var profiles: String?
     public var doNotSell: String?
     public var limitText: String?
     public var limit: Link?

@@ -45,6 +45,8 @@ public enum Elements {
         case "rule.texts === eu && config.recipients":
             return i.rule.texts == "eu" && i.recipients > 0
         case "data.elsewhere && config.recipients": return i.elsewhere && i.recipients > 0
+        case "saysProfiles(rule.id, config.purposes)":
+            return Words.saysProfiles(i.rule.id, i.purposes)
         case "saysKept(rule.id)": return Words.saysKept(i.rule.id)
         case "saysUses(rule.id, purpose)":
             // Listed once when any declared purpose says it; drawn under each such switch.

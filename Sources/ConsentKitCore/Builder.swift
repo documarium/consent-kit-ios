@@ -59,6 +59,7 @@ enum Builder {
         m.intro = w.t("choices.intro", ["name": c.name]) + " "
             + w.t("choices.change", ["button": m.title])
             + (Words.saysKept(d.rule.id) ? " " + w.t("choices.kept") : "")
+        if Words.saysProfiles(d.rule.id, c.purposes) { m.profiles = w.t("choices.profiles") }
         if d.rule.usLinks {
             m.doNotSell = w.t("doNotSell")
             m.doNotSellRight = w.t("doNotSell.right")

@@ -3,7 +3,7 @@
   "version": "2",
   "languages": {
     "bg": {
-      "hash": "fadafd4caa90bc7cc014cf4d11662a1e77110caff2087ddfee3e1689997b8c8b",
+      "hash": "2cf7f671481fa705aa7ae0209c1ca0a0649a8a2f1a04a71de6a58fe8260b1f05",
       "strings": {
         "lang": "bg",
         "reviewed": false,
@@ -25,6 +25,7 @@
         "choices.intro": "Изберете кои инструменти за проследяване може да използва {name}. Необходимите за приложението винаги работят.",
         "choices.change": "Можете да промените избора си по всяко време от „{button}“.",
         "choices.kept": "Изборът ви се пази около шест месеца.",
+        "choices.profiles": "Инструментите за реклама и измерване могат да ви идентифицират или да създадат профил за вас. Те остават изключени, освен ако не ги разрешите.",
         "recipients": "Компании, които получават данни, ако разрешите всичко ({count}): {names}.",
         "recipients.abroad": "Данните може да се обработват извън Европейското икономическо пространство.",
         "recipients.abroad.us": "Данните може да се обработват извън Европейското икономическо пространство, например в САЩ.",
@@ -56,7 +57,7 @@
       }
     },
     "cs": {
-      "hash": "2204249c4d61b895673f0b30cdaf6dc12b43f7b988f7933c0f6abc5ef0704307",
+      "hash": "3aee5c611a0b629a985053afc6b5a3e73567bb359e9b9536e6ed3ca72985d517",
       "strings": {
         "lang": "cs",
         "reviewed": false,
@@ -78,6 +79,7 @@
         "choices.intro": "Vyberte, které nástroje pro sledování smí {name} používat. Ty, které aplikace potřebuje, běží vždy.",
         "choices.change": "Svou volbu můžete kdykoli změnit v části „{button}“.",
         "choices.kept": "Vaše volba se uchovává přibližně šest měsíců.",
+        "choices.profiles": "Nástroje pro reklamu a měření vás mohou identifikovat nebo si o vás vytvořit profil. Zůstanou vypnuté, dokud je nepovolíte.",
         "recipients": "Společnosti, které získají data, pokud povolíte vše ({count}): {names}.",
         "recipients.abroad": "Data mohou být zpracovávána mimo Evropský hospodářský prostor.",
         "recipients.abroad.us": "Data mohou být zpracovávána mimo Evropský hospodářský prostor, například ve Spojených státech.",
@@ -109,7 +111,7 @@
       }
     },
     "da": {
-      "hash": "c460d7ca2413b825078af79aa84657851679577e36bcc703fb2b7b2e7118d41a",
+      "hash": "c17ca3b974264043632bf50bcbb96cac7909c9fa04b7d553c111eab5dca10215",
       "strings": {
         "lang": "da",
         "reviewed": false,
@@ -131,6 +133,7 @@
         "choices.intro": "Vælg, hvilke sporingsværktøjer {name} må bruge. De, som appen har brug for, er altid slået til.",
         "choices.change": "Du kan til enhver tid ændre dit valg under “{button}”.",
         "choices.kept": "Dit valg gemmes i cirka seks måneder.",
+        "choices.profiles": "Værktøjer til reklame og måling kan identificere dig eller danne en profil af dig. De forbliver slået fra, medmindre du tillader dem.",
         "recipients": "Virksomheder, der modtager data, hvis du tillader alt ({count}): {names}.",
         "recipients.abroad": "Data kan blive behandlet uden for Det Europæiske Økonomiske Samarbejdsområde.",
         "recipients.abroad.us": "Data kan blive behandlet uden for Det Europæiske Økonomiske Samarbejdsområde, for eksempel i USA.",
@@ -162,7 +165,7 @@
       }
     },
     "de": {
-      "hash": "2573494d60768b39195ce4d2dc682172cfecf04c4ca03bc04bf11667669376d9",
+      "hash": "51983219f9442a836415d392508cf7324ada1b8151064fb6223f994b0bba2c8a",
       "strings": {
         "lang": "de",
         "reviewed": false,
@@ -184,6 +187,7 @@
         "choices.intro": "Legen Sie fest, welche Tracking-Werkzeuge {name} verwenden darf. Die für die App erforderlichen sind immer aktiv.",
         "choices.change": "Sie können Ihre Auswahl jederzeit unter „{button}“ ändern.",
         "choices.kept": "Ihre Auswahl wird etwa sechs Monate lang gespeichert.",
+        "choices.profiles": "Werkzeuge für Werbung und Messung können Ihre Identität feststellen oder ein Profil von Ihnen erstellen. Diese Werkzeuge bleiben ausgeschaltet, solange Sie sie nicht erlauben.",
         "recipients": "Unternehmen, die Daten erhalten, wenn Sie alles erlauben ({count}): {names}.",
         "recipients.abroad": "Daten können außerhalb des Europäischen Wirtschaftsraums verarbeitet werden.",
         "recipients.abroad.us": "Daten können außerhalb des Europäischen Wirtschaftsraums verarbeitet werden, zum Beispiel in den USA.",
@@ -215,7 +219,7 @@
       }
     },
     "el": {
-      "hash": "dcf9c136bafed9de52bf9bd46839a647bfc2c10794f0e188a91b0658b4a7ac86",
+      "hash": "6f7eabe8ebdb3142a8f48680ab59ccf48d323fb8d092678ee7fd628b9bc16788",
       "strings": {
         "lang": "el",
         "reviewed": false,
@@ -237,6 +241,7 @@
         "choices.intro": "Επιλέξτε ποια εργαλεία παρακολούθησης μπορεί να χρησιμοποιεί το {name}. Όσα χρειάζεται η εφαρμογή λειτουργούν πάντα.",
         "choices.change": "Μπορείτε να αλλάξετε την επιλογή σας ανά πάσα στιγμή στην ενότητα «{button}».",
         "choices.kept": "Η επιλογή σας διατηρείται για περίπου έξι μήνες.",
+        "choices.profiles": "Τα εργαλεία διαφήμισης και μέτρησης μπορούν να σας ταυτοποιήσουν ή να δημιουργήσουν ένα προφίλ σας. Παραμένουν απενεργοποιημένα, εκτός αν τα επιτρέψετε.",
         "recipients": "Εταιρείες που λαμβάνουν δεδομένα αν τα επιτρέψετε όλα ({count}): {names}.",
         "recipients.abroad": "Τα δεδομένα ενδέχεται να υποβάλλονται σε επεξεργασία εκτός του Ευρωπαϊκού Οικονομικού Χώρου.",
         "recipients.abroad.us": "Τα δεδομένα ενδέχεται να υποβάλλονται σε επεξεργασία εκτός του Ευρωπαϊκού Οικονομικού Χώρου, για παράδειγμα στις Ηνωμένες Πολιτείες.",
@@ -268,7 +273,7 @@
       }
     },
     "en": {
-      "hash": "4e1ae7a5bf6bf832892f1317bd8dfd726f561bafe2da25c98d199b222f338477",
+      "hash": "cb3f0a9b2066d1ccd83b1c82835f2683e7b28566253cf8a3dc360bcb8c7ea363",
       "strings": {
         "lang": "en",
         "reviewed": false,
@@ -290,6 +295,7 @@
         "choices.intro": "Choose which tracking tools {name} may use. Those the app needs always run.",
         "choices.change": "You can change your choice at any time from \"{button}\".",
         "choices.kept": "Your choice is kept for about six months.",
+        "choices.profiles": "Advertising and measuring tools can identify you or build a profile of you. They stay off unless you allow them.",
         "recipients": "Companies that receive data if you allow everything ({count}): {names}.",
         "recipients.abroad": "Data may be processed outside the European Economic Area.",
         "recipients.abroad.us": "Data may be processed outside the European Economic Area, for example in the United States.",
@@ -321,7 +327,7 @@
       }
     },
     "es": {
-      "hash": "a76a1318d8d07d8af473d74da24ba2290f0de4db8a9c9ef86c0c6a66c74e34c2",
+      "hash": "2a7a42cd545ef1229484327441d6735ad28569475f94f3cd5c9ad6c9d164098f",
       "strings": {
         "lang": "es",
         "reviewed": false,
@@ -343,6 +349,7 @@
         "choices.intro": "Elija qué herramientas de seguimiento puede usar {name}. Las que la aplicación necesita siempre funcionan.",
         "choices.change": "Puede cambiar su elección en cualquier momento desde «{button}».",
         "choices.kept": "Su elección se conserva durante unos seis meses.",
+        "choices.profiles": "Las herramientas de publicidad y medición pueden identificarle o elaborar un perfil sobre usted. Permanecen desactivadas a menos que usted las permita.",
         "recipients": "Empresas que reciben datos si lo permite todo ({count}): {names}.",
         "recipients.abroad": "Los datos pueden tratarse fuera del Espacio Económico Europeo.",
         "recipients.abroad.us": "Los datos pueden tratarse fuera del Espacio Económico Europeo, por ejemplo en Estados Unidos.",
@@ -374,7 +381,7 @@
       }
     },
     "et": {
-      "hash": "57d2ae5f8c04936a4e9312cd914e18ff397f3182d76e9da33445eb8d3a3b9bf2",
+      "hash": "9973fbb9a773e4bc344c58a85da9754323165eb975332289624b17e294978c50",
       "strings": {
         "lang": "et",
         "reviewed": false,
@@ -396,6 +403,7 @@
         "choices.intro": "Valige, milliseid jälgimisvahendeid {name} tohib kasutada. Rakendusele vajalikud töötavad alati.",
         "choices.change": "Oma valikut saate igal ajal muuta jaotises „{button}“.",
         "choices.kept": "Teie valikut säilitatakse umbes kuus kuud.",
+        "choices.profiles": "Reklaami- ja mõõtmisvahendid võivad teid tuvastada või koostada teie kohta profiili. Need jäävad välja lülitatuks, kuni te need lubate.",
         "recipients": "Ettevõtted, kes saavad andmeid, kui lubate kõik ({count}): {names}.",
         "recipients.abroad": "Andmeid võidakse töödelda väljaspool Euroopa Majanduspiirkonda.",
         "recipients.abroad.us": "Andmeid võidakse töödelda väljaspool Euroopa Majanduspiirkonda, näiteks Ameerika Ühendriikides.",
@@ -427,7 +435,7 @@
       }
     },
     "fi": {
-      "hash": "00267a1ae948e641d6aa211ce5b1297bb6206efadf4065092bd7c96ca2121ca8",
+      "hash": "c60abc1d92fd414e4faa2840442b974816c6841993638b2b82b730cb92bbb814",
       "strings": {
         "lang": "fi",
         "reviewed": false,
@@ -449,6 +457,7 @@
         "choices.intro": "Valitse, mitä seurantatyökaluja {name} saa käyttää. Sovelluksen tarvitsemat toimivat aina.",
         "choices.change": "Voit muuttaa valintaasi milloin tahansa kohdassa ”{button}”.",
         "choices.kept": "Valintasi säilytetään noin kuusi kuukautta.",
+        "choices.profiles": "Mainonnan ja mittaamisen tekniikat voivat tunnistaa sinut tai luoda sinusta profiilin. Ne pysyvät poissa päältä, ellet salli niitä.",
         "recipients": "Yritykset, jotka saavat tietoja, jos sallit kaikki ({count}): {names}.",
         "recipients.abroad": "Tietoja voidaan käsitellä Euroopan talousalueen ulkopuolella.",
         "recipients.abroad.us": "Tietoja voidaan käsitellä Euroopan talousalueen ulkopuolella, esimerkiksi Yhdysvalloissa.",
@@ -480,7 +489,7 @@
       }
     },
     "fil": {
-      "hash": "3f821b821b14e649da761b5ed4f0fae892ca01516485d6d5a8d1ff4c1ccba229",
+      "hash": "f3c5f5e5f274817636f8a6322fe1d0c0df52cb6b8b7ae2bd665c4a83706f3665",
       "strings": {
         "lang": "fil",
         "reviewed": false,
@@ -502,6 +511,7 @@
         "choices.intro": "Piliin kung aling mga tool sa pagsubaybay ang maaaring gamitin ng {name}. Palaging tumatakbo ang mga kailangan ng app.",
         "choices.change": "Maaari ninyong baguhin ang inyong pinili anumang oras sa “{button}”.",
         "choices.kept": "Iniingatan ang inyong pinili nang humigit-kumulang anim na buwan.",
+        "choices.profiles": "Ang mga tool sa advertising at pagsukat ay maaaring tumukoy kung sino kayo o bumuo ng profile tungkol sa inyo. Mananatiling naka-off ang mga ito maliban kung papayagan ninyo.",
         "recipients": "Mga kumpanyang tumatanggap ng data kung papayagan ninyo ang lahat ({count}): {names}.",
         "recipients.abroad": "Maaaring iproseso ang data sa labas ng European Economic Area.",
         "recipients.abroad.us": "Maaaring iproseso ang data sa labas ng European Economic Area, halimbawa sa United States.",
@@ -533,7 +543,7 @@
       }
     },
     "fr": {
-      "hash": "5a8c1c5c123eefb974d73dc29adb0254189bbea9a1aa4900055d175d451d8cdb",
+      "hash": "af7b744f8be76fedccf2a49d1f1d7a1ff299397b0d0aa6cd76e36e72f54066a2",
       "strings": {
         "lang": "fr",
         "reviewed": false,
@@ -555,6 +565,7 @@
         "choices.intro": "Choisissez les outils de suivi que {name} peut utiliser. Ceux dont l’app a besoin fonctionnent toujours.",
         "choices.change": "Vous pouvez modifier votre choix à tout moment depuis « {button} ».",
         "choices.kept": "Votre choix est conservé pendant environ six mois.",
+        "choices.profiles": "Les outils de publicité et de mesure peuvent vous identifier ou établir votre profil. Ils restent désactivés, sauf si vous les autorisez.",
         "recipients": "Entreprises qui reçoivent des données si vous autorisez tout ({count}) : {names}.",
         "recipients.abroad": "Les données peuvent être traitées en dehors de l’Espace économique européen.",
         "recipients.abroad.us": "Les données peuvent être traitées en dehors de l’Espace économique européen, par exemple aux États-Unis.",
@@ -586,7 +597,7 @@
       }
     },
     "ga": {
-      "hash": "9c0176e88a5a0ad1c0e5eb30d3d68b6256c0f06b904d687228eec00701131b03",
+      "hash": "0ff64556722dfd9d369b19334bf6fbc0cf3376fcd5fbfaa34f7e7cc327b69f8c",
       "strings": {
         "lang": "ga",
         "reviewed": false,
@@ -608,6 +619,7 @@
         "choices.intro": "Roghnaigh na huirlisí rianaithe a bhfuil cead ag {name} iad a úsáid. Bíonn na cinn a theastaíonn ón aip ag obair i gcónaí.",
         "choices.change": "Is féidir leat do rogha a athrú am ar bith in “{button}”.",
         "choices.kept": "Coinnítear do rogha ar feadh thart ar shé mhí.",
+        "choices.profiles": "Is féidir le huirlisí fógraíochta agus tomhais tú a aithint nó próifíl díot a chruthú. Fanann siad múchta mura gceadaíonn tú iad.",
         "recipients": "Cuideachtaí a fhaigheann sonraí má cheadaíonn tú gach ceann ({count}): {names}.",
         "recipients.abroad": "Féadfar sonraí a phróiseáil lasmuigh den Limistéar Eorpach Eacnamaíoch.",
         "recipients.abroad.us": "Féadfar sonraí a phróiseáil lasmuigh den Limistéar Eorpach Eacnamaíoch, sna Stáit Aontaithe mar shampla.",
@@ -639,7 +651,7 @@
       }
     },
     "hi": {
-      "hash": "a4db0397bca07fd7d88f85abf6305d7e417538d1aba7072563d9d1a32835b3f5",
+      "hash": "2988324f7c282ef044f83be6548ece6557828237ee4faa775e560eeecba7e920",
       "strings": {
         "lang": "hi",
         "reviewed": false,
@@ -661,6 +673,7 @@
         "choices.intro": "चुनें कि {name} किन ट्रैकिंग टूल का उपयोग कर सकता है। ऐप के लिए ज़रूरी टूल हमेशा चलते हैं।",
         "choices.change": "आप अपनी पसंद कभी भी “{button}” से बदल सकते हैं।",
         "choices.kept": "आपकी पसंद लगभग छह महीने तक रखी जाती है।",
+        "choices.profiles": "विज्ञापन और मापन के टूल आपकी पहचान कर सकते हैं या आपके बारे में प्रोफ़ाइल बना सकते हैं। जब तक आप इन्हें अनुमति नहीं देते, ये बंद रहते हैं।",
         "recipients": "सभी की अनुमति देने पर डेटा पाने वाली कंपनियाँ ({count}): {names}।",
         "recipients.abroad": "डेटा को यूरोपीय आर्थिक क्षेत्र के बाहर प्रोसेस किया जा सकता है।",
         "recipients.abroad.us": "डेटा को यूरोपीय आर्थिक क्षेत्र के बाहर, उदाहरण के लिए संयुक्त राज्य अमेरिका में, प्रोसेस किया जा सकता है।",
@@ -692,7 +705,7 @@
       }
     },
     "hr": {
-      "hash": "ff9b8f475e20b045c1dc3dc12bd7ddc3a7834c00f1a9694cd81cec3d5e8654e8",
+      "hash": "09be9fab995cb7507b8408233f010409e8b379802741f9b5091128ab99c41d14",
       "strings": {
         "lang": "hr",
         "reviewed": false,
@@ -714,6 +727,7 @@
         "choices.intro": "Odaberite koje alate za praćenje {name} smije koristiti. Oni koji su aplikaciji potrebni uvijek rade.",
         "choices.change": "Svoj odabir možete promijeniti u bilo kojem trenutku u odjeljku „{button}”.",
         "choices.kept": "Vaš se odabir čuva otprilike šest mjeseci.",
+        "choices.profiles": "Alati za oglašavanje i mjerenje mogu vas identificirati ili izraditi profil o vama. Ostaju isključeni osim ako ih dopustite.",
         "recipients": "Tvrtke koje primaju podatke ako dopustite sve ({count}): {names}.",
         "recipients.abroad": "Podaci se mogu obrađivati izvan Europskog gospodarskog prostora.",
         "recipients.abroad.us": "Podaci se mogu obrađivati izvan Europskog gospodarskog prostora, na primjer u Sjedinjenim Američkim Državama.",
@@ -745,7 +759,7 @@
       }
     },
     "hu": {
-      "hash": "9ffe91fac65159a5ee21ff3a08ae0a4bc141dd4054d277b8d76440a8065b0e1a",
+      "hash": "66b4118e4130370521b951ae9983b5594722f9b9ffbc1dd6ff210f8ce304bcbf",
       "strings": {
         "lang": "hu",
         "reviewed": false,
@@ -767,6 +781,7 @@
         "choices.intro": "Válassza ki, mely követőeszközöket használhatja a(z) {name}. Az alkalmazáshoz szükségesek mindig aktívak.",
         "choices.change": "Döntését bármikor módosíthatja itt: „{button}”.",
         "choices.kept": "Döntésének tárolási ideje körülbelül hat hónap.",
+        "choices.profiles": "A hirdetési és mérési eszközök azonosíthatják Önt, vagy profilt készíthetnek Önről. Kikapcsolva maradnak, hacsak nem engedélyezi őket.",
         "recipients": "Cégek, amelyek adatokat kapnak, ha mindent engedélyez ({count}): {names}.",
         "recipients.abroad": "Az adatokat az Európai Gazdasági Térségen kívül is kezelhetik.",
         "recipients.abroad.us": "Az adatokat az Európai Gazdasági Térségen kívül is kezelhetik, például az Egyesült Államokban.",
@@ -798,7 +813,7 @@
       }
     },
     "hy": {
-      "hash": "e2b561d18444b6eca844d8aa2c98cfff246eab1cbd0682f19729a01272a746ed",
+      "hash": "83aa8e5ff7331e0d787e1c3a444f1b5db6603e94d06544a5c4876b8919710be5",
       "strings": {
         "lang": "hy",
         "reviewed": false,
@@ -820,6 +835,7 @@
         "choices.intro": "Ընտրեք, թե հետագծման որ գործիքները կարող է օգտագործել {name}-ը։ Հավելվածին անհրաժեշտները միշտ աշխատում են։",
         "choices.change": "Ձեր ընտրությունը կարող եք ցանկացած պահի փոխել «{button}» բաժնում։",
         "choices.kept": "Ձեր ընտրությունը պահպանվում է մոտ վեց ամիս։",
+        "choices.profiles": "Գովազդի և չափման գործիքները կարող են նույնականացնել ձեզ կամ ստեղծել ձեր մասին պրոֆիլ։ Դրանք մնում են անջատված, քանի դեռ չեք թույլատրել։",
         "recipients": "Ընկերություններ, որոնք տվյալներ են ստանում, եթե թույլատրեք ամեն ինչ ({count})՝ {names}։",
         "recipients.abroad": "Տվյալները կարող են մշակվել Եվրոպական տնտեսական տարածքից դուրս։",
         "recipients.abroad.us": "Տվյալները կարող են մշակվել Եվրոպական տնտեսական տարածքից դուրս, օրինակ՝ ԱՄՆ-ում։",
@@ -851,7 +867,7 @@
       }
     },
     "id": {
-      "hash": "e4cf07329a6bd7d59b1d50291a96845d88b13df7b10e1b5aeccfcf33497f1fbe",
+      "hash": "70045526c3a26fc2554119597a2d26dddbc489b99eeaedee71f1ac16282647cd",
       "strings": {
         "lang": "id",
         "reviewed": false,
@@ -873,6 +889,7 @@
         "choices.intro": "Pilih alat pelacakan yang boleh digunakan {name}. Yang diperlukan aplikasi selalu berjalan.",
         "choices.change": "Anda dapat mengubah pilihan kapan saja melalui “{button}”.",
         "choices.kept": "Pilihan Anda disimpan selama sekitar enam bulan.",
+        "choices.profiles": "Alat periklanan dan pengukuran dapat mengidentifikasi Anda atau membuat profil tentang Anda. Alat tersebut tetap nonaktif kecuali Anda mengizinkannya.",
         "recipients": "Perusahaan yang menerima data jika Anda mengizinkan semuanya ({count}): {names}.",
         "recipients.abroad": "Data dapat diproses di luar Wilayah Ekonomi Eropa.",
         "recipients.abroad.us": "Data dapat diproses di luar Wilayah Ekonomi Eropa, misalnya di Amerika Serikat.",
@@ -904,7 +921,7 @@
       }
     },
     "is": {
-      "hash": "58b0b054309b288cb041577667b8acd6adcd44a7fa76414079e636cc4c12f1fd",
+      "hash": "f40e10de4e222378aeab53aa9d3bbd4ec1603a8469add778f4db6a45eb5dd3f9",
       "strings": {
         "lang": "is",
         "reviewed": false,
@@ -926,6 +943,7 @@
         "choices.intro": "Veldu hvaða rakningartól {name} má nota. Þau sem appið þarf eru alltaf virk.",
         "choices.change": "Þú getur breytt vali þínu hvenær sem er undir „{button}“.",
         "choices.kept": "Val þitt er geymt í um það bil sex mánuði.",
+        "choices.profiles": "Auglýsinga- og mælingaverkfæri geta borið kennsl á þig eða búið til persónusnið af þér. Þau haldast óvirk nema þú leyfir þau.",
         "recipients": "Fyrirtæki sem fá gögn ef þú leyfir allt ({count}): {names}.",
         "recipients.abroad": "Gögn kunna að vera unnin utan Evrópska efnahagssvæðisins.",
         "recipients.abroad.us": "Gögn kunna að vera unnin utan Evrópska efnahagssvæðisins, til dæmis í Bandaríkjunum.",
@@ -957,7 +975,7 @@
       }
     },
     "it": {
-      "hash": "3cc2350ac5d8be97195375e34d8c6aba3eb224266367824066532ab74b6ddcc9",
+      "hash": "5dd6fcd8b5f61d20548f0ad97f6eef56ba63fe4eccf9cc128f304469f616abf7",
       "strings": {
         "lang": "it",
         "reviewed": false,
@@ -979,6 +997,7 @@
         "choices.intro": "Scelga quali strumenti di tracciamento può usare {name}. Quelli necessari all’app sono sempre attivi.",
         "choices.change": "Può modificare la sua scelta in qualsiasi momento da «{button}».",
         "choices.kept": "La sua scelta viene conservata per circa sei mesi.",
+        "choices.profiles": "Gli strumenti di pubblicità e misurazione possono identificarla o creare un profilo su di lei. Restano disattivati, a meno che lei non li consenta.",
         "recipients": "Aziende che ricevono dati se consente tutto ({count}): {names}.",
         "recipients.abroad": "I dati possono essere trattati al di fuori dello Spazio economico europeo.",
         "recipients.abroad.us": "I dati possono essere trattati al di fuori dello Spazio economico europeo, ad esempio negli Stati Uniti.",
@@ -1010,7 +1029,7 @@
       }
     },
     "ja": {
-      "hash": "834e54f9f9870bfaa3f783f317f784ee43d54b96bc6b335cf4bd585696a78d8f",
+      "hash": "67b6e539c4ebb12c565c880dce4ad6faceb9620d200a2f0b45748ea186ac82b2",
       "strings": {
         "lang": "ja",
         "reviewed": false,
@@ -1032,6 +1051,7 @@
         "choices.intro": "{name} が使用できるトラッキングツールを選択してください。アプリに必要なものは常に動作します。",
         "choices.change": "選択内容は「{button}」からいつでも変更できます。",
         "choices.kept": "選択内容は約6か月間保存されます。",
+        "choices.profiles": "広告と計測の技術は、お客様を特定したり、お客様のプロファイルを作成したりすることがあります。お客様が許可しない限り、これらはオフのままです。",
         "recipients": "すべて許可した場合にデータを受け取る企業（{count}）：{names}。",
         "recipients.abroad": "データは欧州経済領域の外で処理される場合があります。",
         "recipients.abroad.us": "データは欧州経済領域の外（米国など）で処理される場合があります。",
@@ -1063,7 +1083,7 @@
       }
     },
     "ko": {
-      "hash": "0bd86f6df4d7c211d09b9eb50187eee34c9216d6e84fe4eac92283a95b2cad69",
+      "hash": "0c9c04814dc7b34615e97deaefd8c78fa330366fcdf68f4c9f7da8b8dff4fa5b",
       "strings": {
         "lang": "ko",
         "reviewed": false,
@@ -1085,6 +1105,7 @@
         "choices.intro": "{name}에서 사용할 수 있는 추적 도구를 선택하세요. 앱에 필요한 도구는 항상 작동합니다.",
         "choices.change": "선택은 언제든지 ‘{button}’에서 변경하실 수 있습니다.",
         "choices.kept": "선택하신 내용은 약 6개월 동안 보관됩니다.",
+        "choices.profiles": "광고 및 측정 도구는 귀하를 식별하거나 귀하에 대한 프로필을 만들 수 있습니다. 귀하가 허용하지 않는 한 꺼진 상태로 유지됩니다.",
         "recipients": "모두 허용하면 데이터를 받는 회사({count}): {names}.",
         "recipients.abroad": "데이터는 유럽경제지역 밖에서 처리될 수 있습니다.",
         "recipients.abroad.us": "데이터는 유럽경제지역 밖(예: 미국)에서 처리될 수 있습니다.",
@@ -1116,7 +1137,7 @@
       }
     },
     "lt": {
-      "hash": "f4eb92f87832a4abfeca845de53d0785657fbd3e6542979b33b3bd2121d7a8b7",
+      "hash": "762884638d17a13e957d98fc472af55d4abe01990c63624d3c9ffeab4154839f",
       "strings": {
         "lang": "lt",
         "reviewed": false,
@@ -1138,6 +1159,7 @@
         "choices.intro": "Pasirinkite, kurias sekimo priemones {name} gali naudoti. Programėlei būtinos veikia visada.",
         "choices.change": "Savo pasirinkimą galite bet kada pakeisti skiltyje „{button}“.",
         "choices.kept": "Jūsų pasirinkimas saugomas apie šešis mėnesius.",
+        "choices.profiles": "Reklamos ir matavimo priemonės gali nustatyti jūsų tapatybę arba sudaryti profilį apie jus. Jos lieka išjungtos, nebent jas leisite.",
         "recipients": "Įmonės, gaunančios duomenis, jei leidžiate viską ({count}): {names}.",
         "recipients.abroad": "Duomenys gali būti tvarkomi už Europos ekonominės erdvės ribų.",
         "recipients.abroad.us": "Duomenys gali būti tvarkomi už Europos ekonominės erdvės ribų, pavyzdžiui, Jungtinėse Valstijose.",
@@ -1169,7 +1191,7 @@
       }
     },
     "lv": {
-      "hash": "41da57ca4909a9252df50dbd517e11447369d7a5860d823b8578f63d669b96c9",
+      "hash": "74e7ea015c9095112ca068a37161936c9607cc5f1992f989aea6e648cffb7026",
       "strings": {
         "lang": "lv",
         "reviewed": false,
@@ -1191,6 +1213,7 @@
         "choices.intro": "Izvēlieties, kurus izsekošanas rīkus {name} drīkst izmantot. Lietotnei nepieciešamie darbojas vienmēr.",
         "choices.change": "Savu izvēli varat jebkurā laikā mainīt sadaļā “{button}”.",
         "choices.kept": "Jūsu izvēle tiek glabāta aptuveni sešus mēnešus.",
+        "choices.profiles": "Reklāmas un mērīšanas rīki var jūs identificēt vai izveidot profilu par jums. Tie paliek izslēgti, ja vien jūs tos neatļaujat.",
         "recipients": "Uzņēmumi, kas saņem datus, ja atļaujat visu ({count}): {names}.",
         "recipients.abroad": "Dati var tikt apstrādāti ārpus Eiropas Ekonomikas zonas.",
         "recipients.abroad.us": "Dati var tikt apstrādāti ārpus Eiropas Ekonomikas zonas, piemēram, Amerikas Savienotajās Valstīs.",
@@ -1222,7 +1245,7 @@
       }
     },
     "mt": {
-      "hash": "68235b02949769a3d9e4e596973ea1ffb39b9cca8f292d6038416a8865a48359",
+      "hash": "6caab302774faf19929ed6a0a09b220847d4f4f3ca4f01f15af462f3afb03f6f",
       "strings": {
         "lang": "mt",
         "reviewed": false,
@@ -1244,6 +1267,7 @@
         "choices.intro": "Agħżel liema għodod tat-traċċar jista’ juża {name}. Dawk li l-app għandha bżonnhom jaħdmu dejjem.",
         "choices.change": "Tista’ tbiddel l-għażla tiegħek fi kwalunkwe ħin minn “{button}”.",
         "choices.kept": "L-għażla tiegħek tinżamm għal madwar sitt xhur.",
+        "choices.profiles": "L-għodod tar-reklamar u tal-kejl jistgħu jidentifikawk jew joħolqu profil dwarek. Jibqgħu mitfijin sakemm ma tippermettihomx.",
         "recipients": "Kumpaniji li jirċievu d-data jekk tippermetti kollox ({count}): {names}.",
         "recipients.abroad": "Id-data tista’ tiġi pproċessata barra miż-Żona Ekonomika Ewropea.",
         "recipients.abroad.us": "Id-data tista’ tiġi pproċessata barra miż-Żona Ekonomika Ewropea, pereżempju fl-Istati Uniti.",
@@ -1275,7 +1299,7 @@
       }
     },
     "nb": {
-      "hash": "6f89649f77bfb0c44454a442c570780b2efca03fc7e4bd4e400c12a6c083f40c",
+      "hash": "017556d054d49cd5adc167608e2238fde34b19bbd3e54a0f299f8ccf24c17f57",
       "strings": {
         "lang": "nb",
         "reviewed": false,
@@ -1297,6 +1321,7 @@
         "choices.intro": "Velg hvilke sporingsverktøy {name} kan bruke. De som appen trenger, er alltid på.",
         "choices.change": "Du kan når som helst endre valget ditt under «{button}».",
         "choices.kept": "Valget ditt lagres i omtrent seks måneder.",
+        "choices.profiles": "Verktøy for reklame og måling kan identifisere deg eller lage en profil av deg. De forblir slått av med mindre du tillater dem.",
         "recipients": "Selskaper som mottar data hvis du tillater alt ({count}): {names}.",
         "recipients.abroad": "Data kan bli behandlet utenfor Det europeiske økonomiske samarbeidsområdet.",
         "recipients.abroad.us": "Data kan bli behandlet utenfor Det europeiske økonomiske samarbeidsområdet, for eksempel i USA.",
@@ -1328,7 +1353,7 @@
       }
     },
     "nl": {
-      "hash": "562aba059ff720e68fb543b6015c8819f3728cc5c9479dfeed7caffc9bc24598",
+      "hash": "5b1a68b84d3edee01b137002abf2d81832168c91f0e2ba344087c50658643617",
       "strings": {
         "lang": "nl",
         "reviewed": false,
@@ -1350,6 +1375,7 @@
         "choices.intro": "Kies welke trackingtools {name} mag gebruiken. Wat de app nodig heeft, staat altijd aan.",
         "choices.change": "U kunt uw keuze op elk moment wijzigen via ‘{button}’.",
         "choices.kept": "Uw keuze wordt ongeveer zes maanden bewaard.",
+        "choices.profiles": "Hulpmiddelen voor advertenties en metingen kunnen u identificeren of een profiel van u opbouwen. Ze blijven uit, tenzij u ze toestaat.",
         "recipients": "Bedrijven die gegevens ontvangen als u alles toestaat ({count}): {names}.",
         "recipients.abroad": "Gegevens kunnen buiten de Europese Economische Ruimte worden verwerkt.",
         "recipients.abroad.us": "Gegevens kunnen buiten de Europese Economische Ruimte worden verwerkt, bijvoorbeeld in de Verenigde Staten.",
@@ -1381,7 +1407,7 @@
       }
     },
     "pl": {
-      "hash": "e707c35853fdf8f6997546b9cba4a0aadb7e65c80e1cc9b6f43e4d07a649589e",
+      "hash": "5645d6c9215b5efcda2ed494d81f10c156464a582988f0133ba5fc7c05a2edb3",
       "strings": {
         "lang": "pl",
         "reviewed": false,
@@ -1403,6 +1429,7 @@
         "choices.intro": "Proszę wybrać, z jakich narzędzi śledzących może korzystać {name}. Te niezbędne do działania aplikacji są zawsze włączone.",
         "choices.change": "Wybór można zmienić w każdej chwili w sekcji „{button}”.",
         "choices.kept": "Wybór jest przechowywany przez około sześć miesięcy.",
+        "choices.profiles": "Narzędzia do reklamy i pomiarów mogą Państwa zidentyfikować lub stworzyć profil na Państwa temat. Pozostają wyłączone, chyba że Państwo na nie zezwolą.",
         "recipients": "Firmy, które otrzymują dane w razie zezwolenia na wszystko ({count}): {names}.",
         "recipients.abroad": "Dane mogą być przetwarzane poza Europejskim Obszarem Gospodarczym.",
         "recipients.abroad.us": "Dane mogą być przetwarzane poza Europejskim Obszarem Gospodarczym, na przykład w Stanach Zjednoczonych.",
@@ -1434,7 +1461,7 @@
       }
     },
     "pt-BR": {
-      "hash": "ba4f380c33412eccd2aca1aba31eeb74885c794b322ef4a9d3dec217331fe7cc",
+      "hash": "c3dc923035373839f68317ca2326d976a97015f3481aa61109b4ceb986c277f3",
       "strings": {
         "lang": "pt-BR",
         "reviewed": false,
@@ -1456,6 +1483,7 @@
         "choices.intro": "Escolha quais ferramentas de rastreamento {name} pode usar. As que são necessárias ao app sempre funcionam.",
         "choices.change": "Você pode mudar sua escolha a qualquer momento em “{button}”.",
         "choices.kept": "Sua escolha é mantida por cerca de seis meses.",
+        "choices.profiles": "As ferramentas de publicidade e de medição podem identificar você ou criar um perfil sobre você. Elas ficam desativadas, a menos que você as permita.",
         "recipients": "Empresas que recebem dados se você permitir tudo ({count}): {names}.",
         "recipients.abroad": "Os dados podem ser tratados fora do Espaço Econômico Europeu.",
         "recipients.abroad.us": "Os dados podem ser tratados fora do Espaço Econômico Europeu, por exemplo nos Estados Unidos.",
@@ -1487,7 +1515,7 @@
       }
     },
     "pt-PT": {
-      "hash": "bf6f7c0b96c1cf5741b7b7591fcb7287cfdcc1c3780566cafbc172a8eb834ec2",
+      "hash": "83a146884486ec63f035f2eebf5ba6dba5564373759790abc5e79a7e2291277d",
       "strings": {
         "lang": "pt-PT",
         "reviewed": false,
@@ -1509,6 +1537,7 @@
         "choices.intro": "Escolha que ferramentas de rastreio {name} pode utilizar. As necessárias à app funcionam sempre.",
         "choices.change": "Pode alterar a sua escolha a qualquer momento em «{button}».",
         "choices.kept": "A sua escolha é guardada durante cerca de seis meses.",
+        "choices.profiles": "As ferramentas de publicidade e de medição podem determinar a sua identidade ou criar um perfil sobre si. Ficam desativadas, a menos que as permita.",
         "recipients": "Empresas que recebem dados se permitir tudo ({count}): {names}.",
         "recipients.abroad": "Os dados podem ser tratados fora do Espaço Económico Europeu.",
         "recipients.abroad.us": "Os dados podem ser tratados fora do Espaço Económico Europeu, por exemplo nos Estados Unidos.",
@@ -1540,7 +1569,7 @@
       }
     },
     "ro": {
-      "hash": "7eba5d7bb99dd44757a285554fcb9741ddd07f5fb9d29166880b862b1c590aed",
+      "hash": "51a4afbd1140e16a7b617cd705458fded0221ee7894cb6a8df09ba4d273d3772",
       "strings": {
         "lang": "ro",
         "reviewed": false,
@@ -1562,6 +1591,7 @@
         "choices.intro": "Alegeți ce instrumente de urmărire poate folosi {name}. Cele de care aplicația are nevoie funcționează întotdeauna.",
         "choices.change": "Vă puteți schimba alegerea oricând din „{button}”.",
         "choices.kept": "Alegerea dumneavoastră este păstrată timp de aproximativ șase luni.",
+        "choices.profiles": "Instrumentele de publicitate și de măsurare vă pot identifica sau pot crea un profil despre dumneavoastră. Ele rămân dezactivate dacă nu le permiteți.",
         "recipients": "Companii care primesc date dacă permiteți toate ({count}): {names}.",
         "recipients.abroad": "Datele pot fi prelucrate în afara Spațiului Economic European.",
         "recipients.abroad.us": "Datele pot fi prelucrate în afara Spațiului Economic European, de exemplu în Statele Unite.",
@@ -1593,7 +1623,7 @@
       }
     },
     "ru": {
-      "hash": "7f5f951034561b3cc7fc33cc16127f64165c438051e717a466379dfcd52a7240",
+      "hash": "88477fca3f776fd7d885463dafa7d909113b3f857302f83bef2443b4f4c90118",
       "strings": {
         "lang": "ru",
         "reviewed": false,
@@ -1615,6 +1645,7 @@
         "choices.intro": "Выберите, какие инструменты отслеживания может использовать {name}. Необходимые приложению работают всегда.",
         "choices.change": "Вы можете изменить свой выбор в любой момент в разделе «{button}».",
         "choices.kept": "Ваш выбор хранится около шести месяцев.",
+        "choices.profiles": "Инструменты для рекламы и измерений могут определить, кто вы, или составить ваш профиль. Они остаются выключенными, пока вы их не разрешите.",
         "recipients": "Компании, которые получают данные, если вы разрешите всё ({count}): {names}.",
         "recipients.abroad": "Данные могут обрабатываться за пределами Европейской экономической зоны.",
         "recipients.abroad.us": "Данные могут обрабатываться за пределами Европейской экономической зоны, например в США.",
@@ -1646,7 +1677,7 @@
       }
     },
     "sk": {
-      "hash": "fc838d29ec00019a65053e2d576151110e2b3e1f0c5771810235886c60f8311c",
+      "hash": "8e36361adbe1abd203a98de62743a9769f88d9be8a21aa5789ec110f54639915",
       "strings": {
         "lang": "sk",
         "reviewed": false,
@@ -1668,6 +1699,7 @@
         "choices.intro": "Vyberte, ktoré sledovacie nástroje smie {name} používať. Tie, ktoré aplikácia potrebuje, fungujú vždy.",
         "choices.change": "Svoj výber môžete kedykoľvek zmeniť v časti „{button}“.",
         "choices.kept": "Váš výber sa uchováva približne šesť mesiacov.",
+        "choices.profiles": "Nástroje na reklamu a meranie vás môžu identifikovať alebo si o vás vytvoriť profil. Zostanú vypnuté, pokiaľ ich nepovolíte.",
         "recipients": "Spoločnosti, ktoré dostanú údaje, ak povolíte všetko ({count}): {names}.",
         "recipients.abroad": "Údaje sa môžu spracúvať mimo Európskeho hospodárskeho priestoru.",
         "recipients.abroad.us": "Údaje sa môžu spracúvať mimo Európskeho hospodárskeho priestoru, napríklad v Spojených štátoch.",
@@ -1699,7 +1731,7 @@
       }
     },
     "sl": {
-      "hash": "6fb242d9c34f57f10187ec8f4b093241570217fa58dc24f10e18bbf6e335c3f0",
+      "hash": "cb2cbcc2ca5c0bd230171e9deebfcbbf326086b52087138860a3aa1a91cc10b9",
       "strings": {
         "lang": "sl",
         "reviewed": false,
@@ -1721,6 +1753,7 @@
         "choices.intro": "Izberite, katera orodja za sledenje sme uporabljati {name}. Tista, ki jih aplikacija potrebuje, vedno delujejo.",
         "choices.change": "Svojo izbiro lahko kadar koli spremenite v razdelku »{button}«.",
         "choices.kept": "Vaša izbira se hrani približno šest mesecev.",
+        "choices.profiles": "Orodja za oglaševanje in merjenje vas lahko identificirajo ali ustvarijo profil o vas. Ostanejo izklopljena, razen če jih dovolite.",
         "recipients": "Podjetja, ki prejmejo podatke, če dovolite vse ({count}): {names}.",
         "recipients.abroad": "Podatki se lahko obdelujejo zunaj Evropskega gospodarskega prostora.",
         "recipients.abroad.us": "Podatki se lahko obdelujejo zunaj Evropskega gospodarskega prostora, na primer v Združenih državah.",
@@ -1752,7 +1785,7 @@
       }
     },
     "sr": {
-      "hash": "54aea0d7c3864476e37538a01169aaeb73c15785e7cb264c4fc444a8c03414ce",
+      "hash": "e6865f0d514f475b64c5eaf4c930e821173dbbdaea27d820ecb7ba88d70c64a1",
       "strings": {
         "lang": "sr",
         "reviewed": false,
@@ -1774,6 +1807,7 @@
         "choices.intro": "Изаберите које алатке за праћење {name} сме да користи. Оне које су апликацији потребне увек раде.",
         "choices.change": "Свој избор можете променити у било ком тренутку у одељку „{button}“.",
         "choices.kept": "Ваш избор се чува око шест месеци.",
+        "choices.profiles": "Алатке за оглашавање и мерење могу да вас идентификују или да направе профил о вама. Остају искључене осим ако их не дозволите.",
         "recipients": "Компаније које добијају податке ако дозволите све ({count}): {names}.",
         "recipients.abroad": "Подаци се могу обрађивати ван Европског економског простора.",
         "recipients.abroad.us": "Подаци се могу обрађивати ван Европског економског простора, на пример у САД.",
@@ -1805,7 +1839,7 @@
       }
     },
     "sv": {
-      "hash": "4f45dc705e92ebd4cc0bfab232bcac51306c666cf118a53ea397517ac79fccc0",
+      "hash": "15d90d1595490b567944606a5ba4eab9a3f1406ca77e5da6031d1416f3d10065",
       "strings": {
         "lang": "sv",
         "reviewed": false,
@@ -1827,6 +1861,7 @@
         "choices.intro": "Välj vilka spårningsverktyg {name} får använda. De som appen behöver är alltid aktiva.",
         "choices.change": "Du kan ändra ditt val när som helst under ”{button}”.",
         "choices.kept": "Ditt val sparas i ungefär sex månader.",
+        "choices.profiles": "Verktyg för reklam och mätning kan identifiera dig eller skapa en profil av dig. De förblir avstängda om du inte tillåter dem.",
         "recipients": "Företag som tar emot uppgifter om du tillåter allt ({count}): {names}.",
         "recipients.abroad": "Uppgifter kan behandlas utanför Europeiska ekonomiska samarbetsområdet.",
         "recipients.abroad.us": "Uppgifter kan behandlas utanför Europeiska ekonomiska samarbetsområdet, till exempel i USA.",
@@ -1858,7 +1893,7 @@
       }
     },
     "tk": {
-      "hash": "fbd10b81d542c95e0f084d95dc6e26c5a264611d876291170f227e05d0722173",
+      "hash": "f90a9cc1b7ef67459a32c3b7210b55d5e69fe4723db9231af6a903610a779959",
       "strings": {
         "lang": "tk",
         "reviewed": false,
@@ -1880,6 +1915,7 @@
         "choices.intro": "{name} haýsy yzarlama gurallaryny ulanyp biler, saýlaň. Programma zerur bolanlar hemişe işleýär.",
         "choices.change": "Saýlawyňyzy islendik wagt “{button}” bölüminde üýtgedip bilersiňiz.",
         "choices.kept": "Saýlawyňyz takmynan alty aý saklanýar.",
+        "choices.profiles": "Mahabat we ölçeg gurallary siziň kimdigiňizi anyklap ýa-da siz barada profil döredip biler. Siz rugsat bermeseňiz, olar öçük galýar.",
         "recipients": "Hemmesine rugsat berseňiz, maglumat alýan kompaniýalar ({count}): {names}.",
         "recipients.abroad": "Maglumatlar Ýewropa ykdysady zolagynyň daşynda işlenip bilner.",
         "recipients.abroad.us": "Maglumatlar Ýewropa ykdysady zolagynyň daşynda, mysal üçin ABŞ-da işlenip bilner.",
@@ -1911,7 +1947,7 @@
       }
     },
     "tr": {
-      "hash": "fbfd87c0589744212485a535ca55b42d9781d0959b04f70f0d6fb5cd650d3380",
+      "hash": "f1f86114c9afa673083f00bb5cc4f93a8afb60e4494f258e27300691b9d0fc7c",
       "strings": {
         "lang": "tr",
         "reviewed": false,
@@ -1933,6 +1969,7 @@
         "choices.intro": "{name} tarafından hangi izleme araçlarının kullanılabileceğini seçin. Uygulamanın ihtiyaç duydukları her zaman çalışır.",
         "choices.change": "Seçiminizi istediğiniz zaman “{button}” üzerinden değiştirebilirsiniz.",
         "choices.kept": "Seçiminiz yaklaşık altı ay saklanır.",
+        "choices.profiles": "Reklam ve ölçüm araçları kimliğinizi belirleyebilir veya hakkınızda bir profil oluşturabilir. İzin vermediğiniz sürece kapalı kalır.",
         "recipients": "Her şeye izin verirseniz veri alan şirketler ({count}): {names}.",
         "recipients.abroad": "Veriler Avrupa Ekonomik Alanı dışında işlenebilir.",
         "recipients.abroad.us": "Veriler Avrupa Ekonomik Alanı dışında, örneğin Amerika Birleşik Devletleri’nde işlenebilir.",
@@ -1964,7 +2001,7 @@
       }
     },
     "uk": {
-      "hash": "0c180026c0189b77c87adb2ac6c8e4b2adb317ecf48fdff2197de8cfd9c053ec",
+      "hash": "688bc14cc329e1ef3c045da3a800f14b53772ffee0f9880a776c579788e324ef",
       "strings": {
         "lang": "uk",
         "reviewed": false,
@@ -1986,6 +2023,7 @@
         "choices.intro": "Оберіть, які інструменти відстеження може використовувати {name}. Потрібні застосунку працюють завжди.",
         "choices.change": "Ви можете змінити свій вибір будь-коли в розділі «{button}».",
         "choices.kept": "Ваш вибір зберігається близько шести місяців.",
+        "choices.profiles": "Інструменти для реклами та вимірювань можуть ідентифікувати вас або скласти ваш профіль. Вони залишаються вимкненими, доки ви їх не дозволите.",
         "recipients": "Компанії, які отримують дані, якщо ви дозволите все ({count}): {names}.",
         "recipients.abroad": "Дані можуть оброблятися за межами Європейської економічної зони.",
         "recipients.abroad.us": "Дані можуть оброблятися за межами Європейської економічної зони, наприклад у США.",
@@ -2017,7 +2055,7 @@
       }
     },
     "vi": {
-      "hash": "8f31b2fc13f640c22a53b1b555f09b51e5ae417b65ce9ed2b2defa587a96abc1",
+      "hash": "42ca913ea990335053ee33c4f6b2a54f2b83f9d3c1acf4718522a235d7980644",
       "strings": {
         "lang": "vi",
         "reviewed": false,
@@ -2039,6 +2077,7 @@
         "choices.intro": "Chọn những công cụ theo dõi mà {name} được phép sử dụng. Những công cụ cần thiết cho ứng dụng luôn hoạt động.",
         "choices.change": "Bạn có thể thay đổi lựa chọn bất cứ lúc nào trong mục “{button}”.",
         "choices.kept": "Lựa chọn của bạn được lưu trong khoảng sáu tháng.",
+        "choices.profiles": "Các công cụ quảng cáo và đo lường có thể nhận dạng bạn hoặc lập hồ sơ về bạn. Chúng vẫn tắt trừ khi bạn cho phép.",
         "recipients": "Các công ty nhận dữ liệu nếu bạn cho phép tất cả ({count}): {names}.",
         "recipients.abroad": "Dữ liệu có thể được xử lý bên ngoài Khu vực Kinh tế Châu Âu.",
         "recipients.abroad.us": "Dữ liệu có thể được xử lý bên ngoài Khu vực Kinh tế Châu Âu, ví dụ tại Hoa Kỳ.",
@@ -2070,7 +2109,7 @@
       }
     },
     "zh-Hans": {
-      "hash": "6380346d832da09f008148dccadcf837cbd2ee8952d21b745316135d15c8141a",
+      "hash": "74819330abd512e37f0e7c6dcc77d9c70e65bc88b11f289d09cdd4fce9b504d3",
       "strings": {
         "lang": "zh-Hans",
         "reviewed": false,
@@ -2092,6 +2131,7 @@
         "choices.intro": "请选择 {name} 可以使用哪些跟踪工具。应用所需的工具始终会运行。",
         "choices.change": "您可以随时在“{button}”中更改您的选择。",
         "choices.kept": "您的选择会保存约六个月。",
+        "choices.profiles": "广告和衡量工具可能会识别您的身份或建立您的个人画像。除非您允许，否则它们会保持关闭。",
         "recipients": "如果您全部允许，会收到数据的公司（{count}）：{names}。",
         "recipients.abroad": "数据可能会在欧洲经济区以外处理。",
         "recipients.abroad.us": "数据可能会在欧洲经济区以外处理，例如在美国。",
@@ -2123,7 +2163,7 @@
       }
     },
     "zh-Hant": {
-      "hash": "ed4b1c037a65456cb19f3088de0d891e9bf479a779cc092d6cc4d2e7034ee919",
+      "hash": "a4b2e0cff446237976000960ac8929a5567b02f63ad4805333ec25017643cae9",
       "strings": {
         "lang": "zh-Hant",
         "reviewed": false,
@@ -2145,6 +2185,7 @@
         "choices.intro": "請選擇 {name} 可以使用哪些追蹤工具。應用程式所需的工具一律會執行。",
         "choices.change": "您可以隨時在「{button}」中變更您的選擇。",
         "choices.kept": "您的選擇會保存約六個月。",
+        "choices.profiles": "廣告和衡量工具可能會識別您的身分或建立有關您的個人檔案。除非您允許，否則它們會保持關閉。",
         "recipients": "如果您全部允許，會收到資料的公司（{count}）：{names}。",
         "recipients.abroad": "資料可能會在歐洲經濟區以外處理。",
         "recipients.abroad.us": "資料可能會在歐洲經濟區以外處理，例如在美國。",

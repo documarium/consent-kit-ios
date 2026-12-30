@@ -2845,7 +2845,7 @@
       "elsewhere": true
     },
     {
-      "name": "Québec window: how long a choice is kept is said, not what data the tools use",
+      "name": "Québec window: how long a choice is kept and that tools can profile are said, not what data they use",
       "screen": "choices",
       "rule": {
         "id": "ca-qc-opt-in",
@@ -2873,6 +2873,7 @@
         "close#choices.close",
         "the window’s first sentence#choices.intro",
         "at the end of the intro: how long a choice is kept#choices.kept",
+        "after the intro: that these tools can identify the visitor or build a profile#choices.profiles",
         "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
         "button#save",
         "button#rejectAll",
@@ -2907,6 +2908,41 @@
         "title#privacyChoices | reopen",
         "close#choices.close",
         "the window’s first sentence#choices.intro",
+        "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
+        "button#save",
+        "button#rejectAll",
+        "button#acceptAll",
+        "the consent ID#consentId"
+      ]
+    },
+    {
+      "name": "Québec window, neither measuring nor advertising declared: no sentence on profiles",
+      "screen": "choices",
+      "rule": {
+        "id": "ca-qc-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "ca-qc"
+      },
+      "config": {
+        "purposes": [
+          "functional"
+        ],
+        "policyUrl": null,
+        "ownReopenLink": false
+      },
+      "gpc": false,
+      "expect": [
+        "title#privacyChoices | reopen",
+        "close#choices.close",
+        "the window’s first sentence#choices.intro",
+        "at the end of the intro: how long a choice is kept#choices.kept",
         "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
         "button#save",
         "button#rejectAll",

@@ -2,9 +2,9 @@
   "about": "What our iPhone and Android kits draw. Generated, not edited by hand. String keys only, never a reader’s words. A release build refuses while any value is marked awaiting-owner.",
   "parityVersion": 1,
   "sources": {
-    "cases.json": "608a99cf566ba7a02a8f04ce998ad26645271f8c452121123bda136a21dc9152",
-    "app-words.json": "07bc671dd6b7225a22b09c68851f3b19fa40fa34cee70fc3629c499783ebee3a",
-    "layout.ts": "8c20b04dcf08a9b0eee3b0f58a609743287afe3e04045964330f63c23fabee98"
+    "cases.json": "3591b9e6a37cb0f5db6bb9980ebb9c587df9508fd73a396faa8c472009f0b20c",
+    "app-words.json": "632699bd662424b9ba9b28cddbee23806716f8f13bcf3d26116574759b27b5b8",
+    "layout.ts": "c8c4f3e592798c338e0ca8af5bf07ba294f5ec83d9e6f4a2579c3a8140a3d21f"
   },
   "words": {
     "status": "awaiting-owner",
@@ -2543,6 +2543,13 @@
             "choices.kept"
           ],
           "when": "saysKept(rule.id)"
+        },
+        {
+          "element": "after the intro: that these tools can identify the visitor or build a profile",
+          "keys": [
+            "choices.profiles"
+          ],
+          "when": "saysProfiles(rule.id, config.purposes)"
         },
         {
           "element": "the right Do Not Sell or Share is for",

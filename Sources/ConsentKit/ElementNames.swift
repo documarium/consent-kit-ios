@@ -23,6 +23,7 @@ enum ElementNames {
         "the policy link", "the right Do Not Sell or Share is for",
         "that data may be processed in other countries",
         "at the end of the intro: how long a choice is kept",
+        "after the intro: that these tools can identify the visitor or build a profile",
         "under the measuring and the advertising switch: what data these tools use",
     ]
 }
