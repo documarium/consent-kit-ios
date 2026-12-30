@@ -45,6 +45,10 @@ public enum Elements {
         case "rule.texts === eu && config.recipients":
             return i.rule.texts == "eu" && i.recipients > 0
         case "data.elsewhere && config.recipients": return i.elsewhere && i.recipients > 0
+        case "saysKept(rule.id)": return Words.saysKept(i.rule.id)
+        case "saysUses(rule.id, purpose)":
+            // Listed once when any declared purpose says it; drawn under each such switch.
+            return i.purposes.contains { Words.saysUses(i.rule.id, $0) }
         case "rule.texts === us && (config.purposes has marketing || config.measuringSold)":
             return Words.saysSale(i.rule.texts, i.purposes, i.measuringSold)
         default: return nil

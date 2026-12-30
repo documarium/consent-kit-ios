@@ -2406,6 +2406,7 @@
         "close#choices.close",
         "the window’s first sentence#choices.intro",
         "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
+        "under the measuring and the advertising switch: what data these tools use#row.uses",
         "the companies that receive data#recipients",
         "where they may be#recipients.abroad.us | recipients.abroad",
         "button#save",
@@ -2449,6 +2450,7 @@
         "close#choices.close",
         "the window’s first sentence#choices.intro",
         "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
+        "under the measuring and the advertising switch: what data these tools use#row.uses",
         "the companies that receive data#recipients",
         "button#save",
         "button#rejectAll",
@@ -2484,6 +2486,7 @@
         "close#choices.close",
         "the window’s first sentence#choices.intro",
         "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
+        "under the measuring and the advertising switch: what data these tools use#row.uses",
         "button#save",
         "button#rejectAll",
         "button#acceptAll",
@@ -2784,6 +2787,7 @@
         "close#choices.close",
         "the window’s first sentence#choices.intro",
         "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
+        "under the measuring and the advertising switch: what data these tools use#row.uses",
         "the companies that receive data#recipients",
         "that data may be processed in other countries#recipients.elsewhere.us | recipients.elsewhere",
         "button#save",
@@ -2829,6 +2833,7 @@
         "close#choices.close",
         "the window’s first sentence#choices.intro",
         "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
+        "under the measuring and the advertising switch: what data these tools use#row.uses",
         "the companies that receive data#recipients",
         "where they may be#recipients.abroad.us | recipients.abroad",
         "button#save",
@@ -2838,6 +2843,76 @@
         "the policy link#policy"
       ],
       "elsewhere": true
+    },
+    {
+      "name": "Québec window: how long a choice is kept is said, not what data the tools use",
+      "screen": "choices",
+      "rule": {
+        "id": "ca-qc-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "ca-qc"
+      },
+      "config": {
+        "purposes": [
+          "analytics",
+          "marketing"
+        ],
+        "policyUrl": null,
+        "ownReopenLink": false
+      },
+      "gpc": false,
+      "expect": [
+        "title#privacyChoices | reopen",
+        "close#choices.close",
+        "the window’s first sentence#choices.intro",
+        "at the end of the intro: how long a choice is kept#choices.kept",
+        "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
+        "button#save",
+        "button#rejectAll",
+        "button#acceptAll",
+        "the consent ID#consentId"
+      ]
+    },
+    {
+      "name": "EU window, neither measuring nor advertising declared: no sentence on data",
+      "screen": "choices",
+      "rule": {
+        "id": "eu-opt-in",
+        "model": "opt-in",
+        "perPurpose": {
+          "functional": "ask",
+          "analytics": "ask",
+          "marketing": "ask"
+        },
+        "gpc": false,
+        "usLinks": false,
+        "texts": "eu"
+      },
+      "config": {
+        "purposes": [
+          "functional"
+        ],
+        "policyUrl": null,
+        "ownReopenLink": false
+      },
+      "gpc": false,
+      "expect": [
+        "title#privacyChoices | reopen",
+        "close#choices.close",
+        "the window’s first sentence#choices.intro",
+        "a purpose: its name, its switch, its sentence, its scripts, the signal’s lock#row.*.title",
+        "button#save",
+        "button#rejectAll",
+        "button#acceptAll",
+        "the consent ID#consentId"
+      ]
     }
   ],
   "aboutAppWords": "The app's first screen and notice in the app words, for an app on a banner called Shop. lead and end only where the screen asks. Answers read through by hand; both kits answer them from the words they carry.",

@@ -58,6 +58,7 @@ enum Builder {
         m.close = w.t("choices.close")
         m.intro = w.t("choices.intro", ["name": c.name]) + " "
             + w.t("choices.change", ["button": m.title])
+            + (Words.saysKept(d.rule.id) ? " " + w.t("choices.kept") : "")
         if d.rule.usLinks {
             m.doNotSell = w.t("doNotSell")
             m.doNotSellRight = w.t("doNotSell.right")
@@ -80,6 +81,7 @@ enum Builder {
             }
             m.purposes.append(PurposeRow(
                 purpose: p, title: w.t("row.\(p.key).title"), text: w.t("row.\(p.key).text"),
+                uses: Words.saysUses(d.rule.id, p) ? w.t("row.uses") : nil,
                 usedBy: names.isEmpty ? nil
                     : w.t("usedBy", ["names": names.joined(separator: ", ")]),
                 checked: granted[p]))

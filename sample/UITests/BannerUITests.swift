@@ -296,6 +296,35 @@ final class BannerUITests: XCTestCase {
         picture("sentences-switzerland")
     }
 
+    /// In Europe the choices say under each tracking switch what data its tools use.
+    func testTheChoicesSayWhatDataToolsUse() throws {
+        try launch(answer: "answer-eu")
+        _ = appears("accept_all")
+        app.buttons["privacy-choices-row"].tap()
+        _ = appears("save")
+        let uses = app.staticTexts["uses-analytics"]
+        XCTAssertTrue(uses.waitForExistence(timeout: 10))
+        XCTAssertTrue(uses.label.contains("the screens you open"), uses.label)
+        picture("sentences-uses")
+    }
+
+    /// In Québec the choices say how long a choice is kept.
+    func testTheChoicesSayHowLongAChoiceIsKept() throws {
+        try launch(answer: "answer-eu") { (answer: inout [String: Any]) in
+            var rule = answer["rule"] as? [String: Any] ?? [:]
+            rule["id"] = "ca-qc-opt-in"
+            rule["texts"] = "ca-qc"
+            answer["rule"] = rule
+        }
+        _ = appears("accept_all")
+        app.buttons["privacy-choices-row"].tap()
+        _ = appears("save")
+        let intro = app.staticTexts["intro"]
+        XCTAssertTrue(intro.waitForExistence(timeout: 10))
+        XCTAssertTrue(intro.label.contains("kept for about six months"), intro.label)
+        picture("sentences-quebec")
+    }
+
     /// A switch behind the held choices can be scrolled clear of them, and its tap presses none.
     func testSidewaysASwitchBehindTheChoicesCanBeReached() throws {
         try launch(answer: "answer-eu")

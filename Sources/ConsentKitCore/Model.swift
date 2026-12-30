@@ -53,6 +53,8 @@ public struct PurposeRow: Sendable {
     public let purpose: Purpose
     public let title: String
     public let text: String
+    /// What data this purpose's tools use; `nil` where the law doesn't ask for it.
+    public let uses: String?
     public let usedBy: String?
     public let checked: Bool
 }

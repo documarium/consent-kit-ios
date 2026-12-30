@@ -3,7 +3,7 @@
   "version": "2",
   "languages": {
     "bg": {
-      "hash": "96bc8e0a65d8c9de4b3681002396a638ee08ad6fc3efcec7b9f8ea65face2c0a",
+      "hash": "fadafd4caa90bc7cc014cf4d11662a1e77110caff2087ddfee3e1689997b8c8b",
       "strings": {
         "lang": "bg",
         "reviewed": false,
@@ -24,6 +24,7 @@
         "policy": "Прочетете политиката за поверителност",
         "choices.intro": "Изберете кои инструменти за проследяване може да използва {name}. Необходимите за приложението винаги работят.",
         "choices.change": "Можете да промените избора си по всяко време от „{button}“.",
+        "choices.kept": "Изборът ви се пази около шест месеца.",
         "recipients": "Компании, които получават данни, ако разрешите всичко ({count}): {names}.",
         "recipients.abroad": "Данните може да се обработват извън Европейското икономическо пространство.",
         "recipients.abroad.us": "Данните може да се обработват извън Европейското икономическо пространство, например в САЩ.",
@@ -35,6 +36,7 @@
         "row.analytics.text": "Отчита как се използва приложението и може да записва какво правите в него, за да може да се подобрява.",
         "row.marketing.title": "Персонализирана реклама",
         "row.marketing.text": "Показва и измерва реклами в това приложение или другаде.",
+        "row.uses": "Използва данни като вашия IP адрес, информация за устройството ви и екраните, които отваряте.",
         "usedBy": "Използва се от: {names}",
         "save": "Запазване на моя избор",
         "consentId": "Вашият идентификатор на съгласие: {id}",
@@ -54,7 +56,7 @@
       }
     },
     "cs": {
-      "hash": "a1a0a9254dfa68db6c3a069c2d2c2d0edcfd811e25e4d257de847642bc45aa2f",
+      "hash": "2204249c4d61b895673f0b30cdaf6dc12b43f7b988f7933c0f6abc5ef0704307",
       "strings": {
         "lang": "cs",
         "reviewed": false,
@@ -75,6 +77,7 @@
         "policy": "Přečíst zásady ochrany osobních údajů",
         "choices.intro": "Vyberte, které nástroje pro sledování smí {name} používat. Ty, které aplikace potřebuje, běží vždy.",
         "choices.change": "Svou volbu můžete kdykoli změnit v části „{button}“.",
+        "choices.kept": "Vaše volba se uchovává přibližně šest měsíců.",
         "recipients": "Společnosti, které získají data, pokud povolíte vše ({count}): {names}.",
         "recipients.abroad": "Data mohou být zpracovávána mimo Evropský hospodářský prostor.",
         "recipients.abroad.us": "Data mohou být zpracovávána mimo Evropský hospodářský prostor, například ve Spojených státech.",
@@ -86,6 +89,7 @@
         "row.analytics.text": "Počítá, jak se aplikace používá, a může zaznamenávat, co v ní děláte, aby ji bylo možné zlepšovat.",
         "row.marketing.title": "Personalizovaná reklama",
         "row.marketing.text": "Zobrazuje a měří reklamy v této aplikaci i jinde.",
+        "row.uses": "Používá údaje, jako je vaše IP adresa, informace o vašem zařízení a obrazovky, které otevřete.",
         "usedBy": "Kdo je používá: {names}",
         "save": "Uložit moje volby",
         "consentId": "Vaše ID souhlasu: {id}",
@@ -105,7 +109,7 @@
       }
     },
     "da": {
-      "hash": "dcaec569ecf52e03024c2e43d6c8ec86433430e7d38ac24ebef2ba0ee92c7a18",
+      "hash": "c460d7ca2413b825078af79aa84657851679577e36bcc703fb2b7b2e7118d41a",
       "strings": {
         "lang": "da",
         "reviewed": false,
@@ -126,6 +130,7 @@
         "policy": "Læs privatlivspolitikken",
         "choices.intro": "Vælg, hvilke sporingsværktøjer {name} må bruge. De, som appen har brug for, er altid slået til.",
         "choices.change": "Du kan til enhver tid ændre dit valg under “{button}”.",
+        "choices.kept": "Dit valg gemmes i cirka seks måneder.",
         "recipients": "Virksomheder, der modtager data, hvis du tillader alt ({count}): {names}.",
         "recipients.abroad": "Data kan blive behandlet uden for Det Europæiske Økonomiske Samarbejdsområde.",
         "recipients.abroad.us": "Data kan blive behandlet uden for Det Europæiske Økonomiske Samarbejdsområde, for eksempel i USA.",
@@ -137,6 +142,7 @@
         "row.analytics.text": "Tæller, hvordan appen bruges, og kan registrere, hvad du gør i den, så den kan forbedres.",
         "row.marketing.title": "Personlig tilpassede reklamer",
         "row.marketing.text": "Viser og måler reklamer, i denne app eller andre steder.",
+        "row.uses": "Bruger data såsom din IP-adresse, oplysninger om din enhed og de skærme, du åbner.",
         "usedBy": "Bruges af: {names}",
         "save": "Gem mine valg",
         "consentId": "Dit samtykke-ID: {id}",
@@ -156,7 +162,7 @@
       }
     },
     "de": {
-      "hash": "148465bf90453d529d219bc4ab5462f070e6d4691aaa620dbca7090ee5bfaf1e",
+      "hash": "2573494d60768b39195ce4d2dc682172cfecf04c4ca03bc04bf11667669376d9",
       "strings": {
         "lang": "de",
         "reviewed": false,
@@ -177,6 +183,7 @@
         "policy": "Datenschutzerklärung lesen",
         "choices.intro": "Legen Sie fest, welche Tracking-Werkzeuge {name} verwenden darf. Die für die App erforderlichen sind immer aktiv.",
         "choices.change": "Sie können Ihre Auswahl jederzeit unter „{button}“ ändern.",
+        "choices.kept": "Ihre Auswahl wird etwa sechs Monate lang gespeichert.",
         "recipients": "Unternehmen, die Daten erhalten, wenn Sie alles erlauben ({count}): {names}.",
         "recipients.abroad": "Daten können außerhalb des Europäischen Wirtschaftsraums verarbeitet werden.",
         "recipients.abroad.us": "Daten können außerhalb des Europäischen Wirtschaftsraums verarbeitet werden, zum Beispiel in den USA.",
@@ -188,6 +195,7 @@
         "row.analytics.text": "Zählt, wie die App genutzt wird, und kann aufzeichnen, was Sie darin tun, damit sie verbessert werden kann.",
         "row.marketing.title": "Personalisierte Werbung",
         "row.marketing.text": "Zeigt und misst Werbung, in dieser App oder anderswo.",
+        "row.uses": "Verwendet Daten wie Ihre IP-Adresse, Angaben zu Ihrem Gerät und die Bildschirme, die Sie öffnen.",
         "usedBy": "Verwendet von: {names}",
         "save": "Meine Auswahl speichern",
         "consentId": "Ihre Einwilligungs-ID: {id}",
@@ -207,7 +215,7 @@
       }
     },
     "el": {
-      "hash": "989b4b63b64970ba7448df986971a0a00db7406008b6783b9ba335e2ec4f591e",
+      "hash": "dcf9c136bafed9de52bf9bd46839a647bfc2c10794f0e188a91b0658b4a7ac86",
       "strings": {
         "lang": "el",
         "reviewed": false,
@@ -228,6 +236,7 @@
         "policy": "Διαβάστε την πολιτική απορρήτου",
         "choices.intro": "Επιλέξτε ποια εργαλεία παρακολούθησης μπορεί να χρησιμοποιεί το {name}. Όσα χρειάζεται η εφαρμογή λειτουργούν πάντα.",
         "choices.change": "Μπορείτε να αλλάξετε την επιλογή σας ανά πάσα στιγμή στην ενότητα «{button}».",
+        "choices.kept": "Η επιλογή σας διατηρείται για περίπου έξι μήνες.",
         "recipients": "Εταιρείες που λαμβάνουν δεδομένα αν τα επιτρέψετε όλα ({count}): {names}.",
         "recipients.abroad": "Τα δεδομένα ενδέχεται να υποβάλλονται σε επεξεργασία εκτός του Ευρωπαϊκού Οικονομικού Χώρου.",
         "recipients.abroad.us": "Τα δεδομένα ενδέχεται να υποβάλλονται σε επεξεργασία εκτός του Ευρωπαϊκού Οικονομικού Χώρου, για παράδειγμα στις Ηνωμένες Πολιτείες.",
@@ -239,6 +248,7 @@
         "row.analytics.text": "Μετρά πώς χρησιμοποιείται η εφαρμογή και μπορεί να καταγράφει τι κάνετε σε αυτήν, ώστε να βελτιώνεται.",
         "row.marketing.title": "Εξατομικευμένες διαφημίσεις",
         "row.marketing.text": "Εμφανίζει και μετρά διαφημίσεις, σε αυτήν την εφαρμογή ή αλλού.",
+        "row.uses": "Χρησιμοποιεί δεδομένα όπως τη διεύθυνση IP σας, στοιχεία για τη συσκευή σας και τις οθόνες που ανοίγετε.",
         "usedBy": "Χρησιμοποιείται από: {names}",
         "save": "Αποθήκευση των επιλογών μου",
         "consentId": "Το αναγνωριστικό της συγκατάθεσής σας: {id}",
@@ -258,7 +268,7 @@
       }
     },
     "en": {
-      "hash": "366485afa17ecc649cd7a7b79f3ec6ea1196f55e1e75096587398923a62d2796",
+      "hash": "4e1ae7a5bf6bf832892f1317bd8dfd726f561bafe2da25c98d199b222f338477",
       "strings": {
         "lang": "en",
         "reviewed": false,
@@ -279,6 +289,7 @@
         "policy": "Read privacy policy",
         "choices.intro": "Choose which tracking tools {name} may use. Those the app needs always run.",
         "choices.change": "You can change your choice at any time from \"{button}\".",
+        "choices.kept": "Your choice is kept for about six months.",
         "recipients": "Companies that receive data if you allow everything ({count}): {names}.",
         "recipients.abroad": "Data may be processed outside the European Economic Area.",
         "recipients.abroad.us": "Data may be processed outside the European Economic Area, for example in the United States.",
@@ -290,6 +301,7 @@
         "row.analytics.text": "Counts how the app is used, and may record what you do in it, so it can be improved.",
         "row.marketing.title": "Personalised advertising",
         "row.marketing.text": "Shows and measures ads, in this app or elsewhere.",
+        "row.uses": "Uses data such as your IP address, details of your device and the screens you open.",
         "usedBy": "Used by: {names}",
         "save": "Save my choices",
         "consentId": "Your consent ID: {id}",
@@ -309,7 +321,7 @@
       }
     },
     "es": {
-      "hash": "ba916e5c62b7061dca278f6e79e4e619d778f0e830c28bfef82638a0db6dc1d7",
+      "hash": "a76a1318d8d07d8af473d74da24ba2290f0de4db8a9c9ef86c0c6a66c74e34c2",
       "strings": {
         "lang": "es",
         "reviewed": false,
@@ -330,6 +342,7 @@
         "policy": "Leer la política de privacidad",
         "choices.intro": "Elija qué herramientas de seguimiento puede usar {name}. Las que la aplicación necesita siempre funcionan.",
         "choices.change": "Puede cambiar su elección en cualquier momento desde «{button}».",
+        "choices.kept": "Su elección se conserva durante unos seis meses.",
         "recipients": "Empresas que reciben datos si lo permite todo ({count}): {names}.",
         "recipients.abroad": "Los datos pueden tratarse fuera del Espacio Económico Europeo.",
         "recipients.abroad.us": "Los datos pueden tratarse fuera del Espacio Económico Europeo, por ejemplo en Estados Unidos.",
@@ -341,6 +354,7 @@
         "row.analytics.text": "Cuenta cómo se usa la aplicación y puede registrar lo que hace en ella, para poder mejorarla.",
         "row.marketing.title": "Publicidad personalizada",
         "row.marketing.text": "Muestra y mide anuncios, en esta aplicación o en otros lugares.",
+        "row.uses": "Utiliza datos como su dirección IP, información sobre su dispositivo y las pantallas que abre.",
         "usedBy": "Utilizado por: {names}",
         "save": "Guardar mis opciones",
         "consentId": "Su ID de consentimiento: {id}",
@@ -360,7 +374,7 @@
       }
     },
     "et": {
-      "hash": "19f455f434e95e2d0f40ffbf898fcb1b8dd8ff189e86a62f159c7abeb9259ee4",
+      "hash": "57d2ae5f8c04936a4e9312cd914e18ff397f3182d76e9da33445eb8d3a3b9bf2",
       "strings": {
         "lang": "et",
         "reviewed": false,
@@ -381,6 +395,7 @@
         "policy": "Loe privaatsuspoliitikat",
         "choices.intro": "Valige, milliseid jälgimisvahendeid {name} tohib kasutada. Rakendusele vajalikud töötavad alati.",
         "choices.change": "Oma valikut saate igal ajal muuta jaotises „{button}“.",
+        "choices.kept": "Teie valikut säilitatakse umbes kuus kuud.",
         "recipients": "Ettevõtted, kes saavad andmeid, kui lubate kõik ({count}): {names}.",
         "recipients.abroad": "Andmeid võidakse töödelda väljaspool Euroopa Majanduspiirkonda.",
         "recipients.abroad.us": "Andmeid võidakse töödelda väljaspool Euroopa Majanduspiirkonda, näiteks Ameerika Ühendriikides.",
@@ -392,6 +407,7 @@
         "row.analytics.text": "Loendab, kuidas rakendust kasutatakse, ja võib salvestada, mida te selles teete, et seda parandada.",
         "row.marketing.title": "Isikupärastatud reklaam",
         "row.marketing.text": "Kuvab ja mõõdab reklaame selles rakenduses või mujal.",
+        "row.uses": "Kasutab andmeid, nagu teie IP-aadress, teave teie seadme kohta ja kuvad, mida avate.",
         "usedBy": "Kes neid kasutab: {names}",
         "save": "Salvesta minu valikud",
         "consentId": "Teie nõusoleku ID: {id}",
@@ -411,7 +427,7 @@
       }
     },
     "fi": {
-      "hash": "87a55f69efeff2f441338c82324dda4040278115b58b140b5a6fe66f071d8072",
+      "hash": "00267a1ae948e641d6aa211ce5b1297bb6206efadf4065092bd7c96ca2121ca8",
       "strings": {
         "lang": "fi",
         "reviewed": false,
@@ -432,6 +448,7 @@
         "policy": "Lue tietosuojaseloste",
         "choices.intro": "Valitse, mitä seurantatyökaluja {name} saa käyttää. Sovelluksen tarvitsemat toimivat aina.",
         "choices.change": "Voit muuttaa valintaasi milloin tahansa kohdassa ”{button}”.",
+        "choices.kept": "Valintasi säilytetään noin kuusi kuukautta.",
         "recipients": "Yritykset, jotka saavat tietoja, jos sallit kaikki ({count}): {names}.",
         "recipients.abroad": "Tietoja voidaan käsitellä Euroopan talousalueen ulkopuolella.",
         "recipients.abroad.us": "Tietoja voidaan käsitellä Euroopan talousalueen ulkopuolella, esimerkiksi Yhdysvalloissa.",
@@ -443,6 +460,7 @@
         "row.analytics.text": "Laskee, miten sovellusta käytetään, ja voi tallentaa, mitä teet siinä, jotta sitä voidaan parantaa.",
         "row.marketing.title": "Personoitu mainonta",
         "row.marketing.text": "Näyttää ja mittaa mainoksia tässä sovelluksessa tai muualla.",
+        "row.uses": "Käyttää tietoja, kuten IP-osoitettasi, laitteesi tietoja ja näyttöjä, jotka avaat.",
         "usedBy": "Näitä käyttää: {names}",
         "save": "Tallenna valintani",
         "consentId": "Suostumuksesi tunnus: {id}",
@@ -462,7 +480,7 @@
       }
     },
     "fil": {
-      "hash": "88be1ef5e24cfd6fc37573a3bdc8d0b681ed459ee4b819c6871e082b37d564c4",
+      "hash": "3f821b821b14e649da761b5ed4f0fae892ca01516485d6d5a8d1ff4c1ccba229",
       "strings": {
         "lang": "fil",
         "reviewed": false,
@@ -483,6 +501,7 @@
         "policy": "Basahin ang patakaran sa privacy",
         "choices.intro": "Piliin kung aling mga tool sa pagsubaybay ang maaaring gamitin ng {name}. Palaging tumatakbo ang mga kailangan ng app.",
         "choices.change": "Maaari ninyong baguhin ang inyong pinili anumang oras sa “{button}”.",
+        "choices.kept": "Iniingatan ang inyong pinili nang humigit-kumulang anim na buwan.",
         "recipients": "Mga kumpanyang tumatanggap ng data kung papayagan ninyo ang lahat ({count}): {names}.",
         "recipients.abroad": "Maaaring iproseso ang data sa labas ng European Economic Area.",
         "recipients.abroad.us": "Maaaring iproseso ang data sa labas ng European Economic Area, halimbawa sa United States.",
@@ -494,6 +513,7 @@
         "row.analytics.text": "Binibilang kung paano ginagamit ang app, at maaaring i-record ang ginagawa ninyo rito, para mapabuti ito.",
         "row.marketing.title": "Personalized na advertising",
         "row.marketing.text": "Nagpapakita at sumusukat ng mga ad, sa app na ito o sa ibang lugar.",
+        "row.uses": "Gumagamit ng data gaya ng inyong IP address, mga detalye ng inyong device at mga screen na binubuksan ninyo.",
         "usedBy": "Ginagamit ng: {names}",
         "save": "I-save ang aking mga pagpili",
         "consentId": "Ang inyong consent ID: {id}",
@@ -513,7 +533,7 @@
       }
     },
     "fr": {
-      "hash": "21b64ca49b52a05a1d2dfd241df4fd16770e61affff0ab2f7a59f3307d2b14f6",
+      "hash": "5a8c1c5c123eefb974d73dc29adb0254189bbea9a1aa4900055d175d451d8cdb",
       "strings": {
         "lang": "fr",
         "reviewed": false,
@@ -534,6 +554,7 @@
         "policy": "Lire la politique de confidentialité",
         "choices.intro": "Choisissez les outils de suivi que {name} peut utiliser. Ceux dont l’app a besoin fonctionnent toujours.",
         "choices.change": "Vous pouvez modifier votre choix à tout moment depuis « {button} ».",
+        "choices.kept": "Votre choix est conservé pendant environ six mois.",
         "recipients": "Entreprises qui reçoivent des données si vous autorisez tout ({count}) : {names}.",
         "recipients.abroad": "Les données peuvent être traitées en dehors de l’Espace économique européen.",
         "recipients.abroad.us": "Les données peuvent être traitées en dehors de l’Espace économique européen, par exemple aux États-Unis.",
@@ -545,6 +566,7 @@
         "row.analytics.text": "Compte la façon dont l’app est utilisée et peut enregistrer ce que vous y faites, afin de l’améliorer.",
         "row.marketing.title": "Publicité personnalisée",
         "row.marketing.text": "Affiche et mesure des publicités, dans cette app ou ailleurs.",
+        "row.uses": "Utilise des données telles que votre adresse IP, des informations sur votre appareil et les écrans que vous ouvrez.",
         "usedBy": "Utilisé par : {names}",
         "save": "Enregistrer mes choix",
         "consentId": "Votre identifiant de consentement : {id}",
@@ -564,7 +586,7 @@
       }
     },
     "ga": {
-      "hash": "fa00ca7cd8d11e6857fa3550693fd62e22abfb46492cdc741f69dcf3d5cd384b",
+      "hash": "9c0176e88a5a0ad1c0e5eb30d3d68b6256c0f06b904d687228eec00701131b03",
       "strings": {
         "lang": "ga",
         "reviewed": false,
@@ -585,6 +607,7 @@
         "policy": "Léigh an beartas príobháideachais",
         "choices.intro": "Roghnaigh na huirlisí rianaithe a bhfuil cead ag {name} iad a úsáid. Bíonn na cinn a theastaíonn ón aip ag obair i gcónaí.",
         "choices.change": "Is féidir leat do rogha a athrú am ar bith in “{button}”.",
+        "choices.kept": "Coinnítear do rogha ar feadh thart ar shé mhí.",
         "recipients": "Cuideachtaí a fhaigheann sonraí má cheadaíonn tú gach ceann ({count}): {names}.",
         "recipients.abroad": "Féadfar sonraí a phróiseáil lasmuigh den Limistéar Eorpach Eacnamaíoch.",
         "recipients.abroad.us": "Féadfar sonraí a phróiseáil lasmuigh den Limistéar Eorpach Eacnamaíoch, sna Stáit Aontaithe mar shampla.",
@@ -596,6 +619,7 @@
         "row.analytics.text": "Comhaireann sé an chaoi a n-úsáidtear an aip, agus féadfaidh sé an méid a dhéanann tú inti a thaifeadadh, chun gur féidir í a fheabhsú.",
         "row.marketing.title": "Fógraíocht phearsantaithe",
         "row.marketing.text": "Taispeánann agus tomhaiseann sé fógraí, san aip seo nó in áiteanna eile.",
+        "row.uses": "Úsáideann sé sonraí amhail do sheoladh IP, sonraí faoi do ghléas agus na scáileáin a osclaíonn tú.",
         "usedBy": "In úsáid ag: {names}",
         "save": "Sábháil mo roghanna",
         "consentId": "Aitheantas do thoilithe: {id}",
@@ -615,7 +639,7 @@
       }
     },
     "hi": {
-      "hash": "62b945e58ff758c42014f1f8bfc21a1150aed862855ac63e1a931e5787d4248c",
+      "hash": "a4db0397bca07fd7d88f85abf6305d7e417538d1aba7072563d9d1a32835b3f5",
       "strings": {
         "lang": "hi",
         "reviewed": false,
@@ -636,6 +660,7 @@
         "policy": "गोपनीयता नीति पढ़ें",
         "choices.intro": "चुनें कि {name} किन ट्रैकिंग टूल का उपयोग कर सकता है। ऐप के लिए ज़रूरी टूल हमेशा चलते हैं।",
         "choices.change": "आप अपनी पसंद कभी भी “{button}” से बदल सकते हैं।",
+        "choices.kept": "आपकी पसंद लगभग छह महीने तक रखी जाती है।",
         "recipients": "सभी की अनुमति देने पर डेटा पाने वाली कंपनियाँ ({count}): {names}।",
         "recipients.abroad": "डेटा को यूरोपीय आर्थिक क्षेत्र के बाहर प्रोसेस किया जा सकता है।",
         "recipients.abroad.us": "डेटा को यूरोपीय आर्थिक क्षेत्र के बाहर, उदाहरण के लिए संयुक्त राज्य अमेरिका में, प्रोसेस किया जा सकता है।",
@@ -647,6 +672,7 @@
         "row.analytics.text": "गिनता है कि ऐप का उपयोग कैसे होता है, और आप उसमें क्या करते हैं, यह रिकॉर्ड कर सकता है, ताकि ऐप को बेहतर बनाया जा सके।",
         "row.marketing.title": "वैयक्तिकृत विज्ञापन",
         "row.marketing.text": "इस ऐप में या कहीं और विज्ञापन दिखाता और मापता है।",
+        "row.uses": "आपका IP पता, आपके डिवाइस की जानकारी और आपके द्वारा खोली गई स्क्रीन जैसे डेटा का उपयोग करता है।",
         "usedBy": "इनके द्वारा उपयोग किया जाता है: {names}",
         "save": "मेरी पसंद सहेजें",
         "consentId": "आपकी सहमति आईडी: {id}",
@@ -666,7 +692,7 @@
       }
     },
     "hr": {
-      "hash": "5da8b80abe3b43e9fc07ef73ebcecd86bc9156a6f7018544a0bf3af942bbe6de",
+      "hash": "ff9b8f475e20b045c1dc3dc12bd7ddc3a7834c00f1a9694cd81cec3d5e8654e8",
       "strings": {
         "lang": "hr",
         "reviewed": false,
@@ -687,6 +713,7 @@
         "policy": "Pročitajte pravila o privatnosti",
         "choices.intro": "Odaberite koje alate za praćenje {name} smije koristiti. Oni koji su aplikaciji potrebni uvijek rade.",
         "choices.change": "Svoj odabir možete promijeniti u bilo kojem trenutku u odjeljku „{button}”.",
+        "choices.kept": "Vaš se odabir čuva otprilike šest mjeseci.",
         "recipients": "Tvrtke koje primaju podatke ako dopustite sve ({count}): {names}.",
         "recipients.abroad": "Podaci se mogu obrađivati izvan Europskog gospodarskog prostora.",
         "recipients.abroad.us": "Podaci se mogu obrađivati izvan Europskog gospodarskog prostora, na primjer u Sjedinjenim Američkim Državama.",
@@ -698,6 +725,7 @@
         "row.analytics.text": "Broji kako se aplikacija koristi i može bilježiti što u njoj radite kako bi se poboljšala.",
         "row.marketing.title": "Personalizirano oglašavanje",
         "row.marketing.text": "Prikazuje i mjeri oglase u ovoj aplikaciji ili drugdje.",
+        "row.uses": "Upotrebljava podatke kao što su vaša IP adresa, informacije o vašem uređaju i zasloni koje otvarate.",
         "usedBy": "Tko ih koristi: {names}",
         "save": "Spremi moj odabir",
         "consentId": "ID vaše privole: {id}",
@@ -717,7 +745,7 @@
       }
     },
     "hu": {
-      "hash": "c23753a93805d00a5ee32d73bb9a3b15ba28c1444f10c844edc292c725761da6",
+      "hash": "9ffe91fac65159a5ee21ff3a08ae0a4bc141dd4054d277b8d76440a8065b0e1a",
       "strings": {
         "lang": "hu",
         "reviewed": false,
@@ -738,6 +766,7 @@
         "policy": "Az adatvédelmi tájékoztató elolvasása",
         "choices.intro": "Válassza ki, mely követőeszközöket használhatja a(z) {name}. Az alkalmazáshoz szükségesek mindig aktívak.",
         "choices.change": "Döntését bármikor módosíthatja itt: „{button}”.",
+        "choices.kept": "Döntésének tárolási ideje körülbelül hat hónap.",
         "recipients": "Cégek, amelyek adatokat kapnak, ha mindent engedélyez ({count}): {names}.",
         "recipients.abroad": "Az adatokat az Európai Gazdasági Térségen kívül is kezelhetik.",
         "recipients.abroad.us": "Az adatokat az Európai Gazdasági Térségen kívül is kezelhetik, például az Egyesült Államokban.",
@@ -749,6 +778,7 @@
         "row.analytics.text": "Számolja, hogyan használják az alkalmazást, és rögzítheti, mit csinál benne, hogy az fejleszthető legyen.",
         "row.marketing.title": "Személyre szabott hirdetések",
         "row.marketing.text": "Hirdetéseket jelenít meg és mér ebben az alkalmazásban vagy máshol.",
+        "row.uses": "Olyan adatokat használ, mint az Ön IP-címe, az eszközének adatai és az Ön által megnyitott képernyők.",
         "usedBy": "Használja: {names}",
         "save": "Választásaim mentése",
         "consentId": "Az Ön hozzájárulási azonosítója: {id}",
@@ -768,7 +798,7 @@
       }
     },
     "hy": {
-      "hash": "bc6cfe1b60fcc94e61a17baff907b02ae6564411afdf0f5e3afd585c19f1739d",
+      "hash": "e2b561d18444b6eca844d8aa2c98cfff246eab1cbd0682f19729a01272a746ed",
       "strings": {
         "lang": "hy",
         "reviewed": false,
@@ -789,6 +819,7 @@
         "policy": "Կարդալ գաղտնիության քաղաքականությունը",
         "choices.intro": "Ընտրեք, թե հետագծման որ գործիքները կարող է օգտագործել {name}-ը։ Հավելվածին անհրաժեշտները միշտ աշխատում են։",
         "choices.change": "Ձեր ընտրությունը կարող եք ցանկացած պահի փոխել «{button}» բաժնում։",
+        "choices.kept": "Ձեր ընտրությունը պահպանվում է մոտ վեց ամիս։",
         "recipients": "Ընկերություններ, որոնք տվյալներ են ստանում, եթե թույլատրեք ամեն ինչ ({count})՝ {names}։",
         "recipients.abroad": "Տվյալները կարող են մշակվել Եվրոպական տնտեսական տարածքից դուրս։",
         "recipients.abroad.us": "Տվյալները կարող են մշակվել Եվրոպական տնտեսական տարածքից դուրս, օրինակ՝ ԱՄՆ-ում։",
@@ -800,6 +831,7 @@
         "row.analytics.text": "Հաշվում է, թե ինչպես է օգտագործվում հավելվածը, և կարող է գրանցել, թե ինչ եք անում դրանում, որպեսզի այն կատարելագործվի։",
         "row.marketing.title": "Անհատականացված գովազդ",
         "row.marketing.text": "Ցուցադրում և չափում է գովազդ այս հավելվածում կամ այլուր։",
+        "row.uses": "Օգտագործում է այնպիսի տվյալներ, ինչպիսիք են ձեր IP հասցեն, ձեր սարքի մասին տեղեկությունները և ձեր բացած էկրանները։",
         "usedBy": "Օգտագործվում է հետևյալի կողմից՝ {names}",
         "save": "Պահպանել իմ ընտրությունը",
         "consentId": "Ձեր համաձայնության ID-ն՝ {id}",
@@ -819,7 +851,7 @@
       }
     },
     "id": {
-      "hash": "8fd383ab99861555ac8f4ed689833a92b82ebff1ac2779b6e9f71b621c983833",
+      "hash": "e4cf07329a6bd7d59b1d50291a96845d88b13df7b10e1b5aeccfcf33497f1fbe",
       "strings": {
         "lang": "id",
         "reviewed": false,
@@ -840,6 +872,7 @@
         "policy": "Baca kebijakan privasi",
         "choices.intro": "Pilih alat pelacakan yang boleh digunakan {name}. Yang diperlukan aplikasi selalu berjalan.",
         "choices.change": "Anda dapat mengubah pilihan kapan saja melalui “{button}”.",
+        "choices.kept": "Pilihan Anda disimpan selama sekitar enam bulan.",
         "recipients": "Perusahaan yang menerima data jika Anda mengizinkan semuanya ({count}): {names}.",
         "recipients.abroad": "Data dapat diproses di luar Wilayah Ekonomi Eropa.",
         "recipients.abroad.us": "Data dapat diproses di luar Wilayah Ekonomi Eropa, misalnya di Amerika Serikat.",
@@ -851,6 +884,7 @@
         "row.analytics.text": "Menghitung cara aplikasi digunakan, dan dapat merekam apa yang Anda lakukan di dalamnya, agar aplikasi dapat ditingkatkan.",
         "row.marketing.title": "Iklan yang dipersonalisasi",
         "row.marketing.text": "Menampilkan dan mengukur iklan, di aplikasi ini atau di tempat lain.",
+        "row.uses": "Menggunakan data seperti alamat IP Anda, detail perangkat Anda, dan layar yang Anda buka.",
         "usedBy": "Digunakan oleh: {names}",
         "save": "Simpan pilihan saya",
         "consentId": "ID persetujuan Anda: {id}",
@@ -870,7 +904,7 @@
       }
     },
     "is": {
-      "hash": "5f201492fc97a2f6ce420e62dfdd85ea8bbaa7861699248690fdc0d13fb2a1e2",
+      "hash": "58b0b054309b288cb041577667b8acd6adcd44a7fa76414079e636cc4c12f1fd",
       "strings": {
         "lang": "is",
         "reviewed": false,
@@ -891,6 +925,7 @@
         "policy": "Lesa persónuverndarstefnu",
         "choices.intro": "Veldu hvaða rakningartól {name} má nota. Þau sem appið þarf eru alltaf virk.",
         "choices.change": "Þú getur breytt vali þínu hvenær sem er undir „{button}“.",
+        "choices.kept": "Val þitt er geymt í um það bil sex mánuði.",
         "recipients": "Fyrirtæki sem fá gögn ef þú leyfir allt ({count}): {names}.",
         "recipients.abroad": "Gögn kunna að vera unnin utan Evrópska efnahagssvæðisins.",
         "recipients.abroad.us": "Gögn kunna að vera unnin utan Evrópska efnahagssvæðisins, til dæmis í Bandaríkjunum.",
@@ -902,6 +937,7 @@
         "row.analytics.text": "Telur hvernig appið er notað og getur skráð hvað þú gerir í því svo hægt sé að bæta það.",
         "row.marketing.title": "Sérsniðnar auglýsingar",
         "row.marketing.text": "Birtir og mælir auglýsingar, í þessu appi eða annars staðar.",
+        "row.uses": "Notar gögn eins og IP-tölu þína, upplýsingar um tækið þitt og skjáina sem þú opnar.",
         "usedBy": "Notað af: {names}",
         "save": "Vista valið mitt",
         "consentId": "Auðkenni samþykkis þíns: {id}",
@@ -921,7 +957,7 @@
       }
     },
     "it": {
-      "hash": "536b238ee92e1e60be1afda37377b05b03c6ccb5616ed640ff0b14b5774cf891",
+      "hash": "3cc2350ac5d8be97195375e34d8c6aba3eb224266367824066532ab74b6ddcc9",
       "strings": {
         "lang": "it",
         "reviewed": false,
@@ -942,6 +978,7 @@
         "policy": "Leggi l’informativa sulla privacy",
         "choices.intro": "Scelga quali strumenti di tracciamento può usare {name}. Quelli necessari all’app sono sempre attivi.",
         "choices.change": "Può modificare la sua scelta in qualsiasi momento da «{button}».",
+        "choices.kept": "La sua scelta viene conservata per circa sei mesi.",
         "recipients": "Aziende che ricevono dati se consente tutto ({count}): {names}.",
         "recipients.abroad": "I dati possono essere trattati al di fuori dello Spazio economico europeo.",
         "recipients.abroad.us": "I dati possono essere trattati al di fuori dello Spazio economico europeo, ad esempio negli Stati Uniti.",
@@ -953,6 +990,7 @@
         "row.analytics.text": "Conta come viene usata l’app e può registrare ciò che vi fa, per poterla migliorare.",
         "row.marketing.title": "Pubblicità personalizzata",
         "row.marketing.text": "Mostra e misura annunci, in questa app o altrove.",
+        "row.uses": "Usa dati come il suo indirizzo IP, informazioni sul suo dispositivo e le schermate che apre.",
         "usedBy": "Usato da: {names}",
         "save": "Salva le mie scelte",
         "consentId": "Il suo ID di consenso: {id}",
@@ -972,7 +1010,7 @@
       }
     },
     "ja": {
-      "hash": "bd437f24dfeb891a7070d58f67b9847fe80eef8187502c6dda3b2a51ead5c512",
+      "hash": "834e54f9f9870bfaa3f783f317f784ee43d54b96bc6b335cf4bd585696a78d8f",
       "strings": {
         "lang": "ja",
         "reviewed": false,
@@ -993,6 +1031,7 @@
         "policy": "プライバシーポリシーを読む",
         "choices.intro": "{name} が使用できるトラッキングツールを選択してください。アプリに必要なものは常に動作します。",
         "choices.change": "選択内容は「{button}」からいつでも変更できます。",
+        "choices.kept": "選択内容は約6か月間保存されます。",
         "recipients": "すべて許可した場合にデータを受け取る企業（{count}）：{names}。",
         "recipients.abroad": "データは欧州経済領域の外で処理される場合があります。",
         "recipients.abroad.us": "データは欧州経済領域の外（米国など）で処理される場合があります。",
@@ -1004,6 +1043,7 @@
         "row.analytics.text": "アプリがどのように使われているかを集計し、アプリ内での操作を記録する場合があります。アプリの改善に役立てます。",
         "row.marketing.title": "パーソナライズ広告",
         "row.marketing.text": "このアプリやその他の場所で広告を表示し、その効果を測定します。",
+        "row.uses": "IPアドレス、お使いの端末の情報、開いた画面などのデータを使用します。",
         "usedBy": "使用するサービス：{names}",
         "save": "選択を保存",
         "consentId": "同意 ID：{id}",
@@ -1023,7 +1063,7 @@
       }
     },
     "ko": {
-      "hash": "18600c074ace1c3ca38774f1d50f73f09bf45b3cb22737e9f9b9f307f1aedaf8",
+      "hash": "0bd86f6df4d7c211d09b9eb50187eee34c9216d6e84fe4eac92283a95b2cad69",
       "strings": {
         "lang": "ko",
         "reviewed": false,
@@ -1044,6 +1084,7 @@
         "policy": "개인정보 처리방침 읽기",
         "choices.intro": "{name}에서 사용할 수 있는 추적 도구를 선택하세요. 앱에 필요한 도구는 항상 작동합니다.",
         "choices.change": "선택은 언제든지 ‘{button}’에서 변경하실 수 있습니다.",
+        "choices.kept": "선택하신 내용은 약 6개월 동안 보관됩니다.",
         "recipients": "모두 허용하면 데이터를 받는 회사({count}): {names}.",
         "recipients.abroad": "데이터는 유럽경제지역 밖에서 처리될 수 있습니다.",
         "recipients.abroad.us": "데이터는 유럽경제지역 밖(예: 미국)에서 처리될 수 있습니다.",
@@ -1055,6 +1096,7 @@
         "row.analytics.text": "앱이 어떻게 사용되는지 집계하고 앱에서 하신 일을 기록할 수 있으며, 이를 앱 개선에 활용합니다.",
         "row.marketing.title": "맞춤형 광고",
         "row.marketing.text": "이 앱 또는 다른 곳에서 광고를 표시하고 측정합니다.",
+        "row.uses": "IP 주소, 기기 정보, 열어 보신 화면과 같은 데이터를 사용합니다.",
         "usedBy": "사용하는 곳: {names}",
         "save": "내 선택 저장",
         "consentId": "동의 ID: {id}",
@@ -1074,7 +1116,7 @@
       }
     },
     "lt": {
-      "hash": "9749debf55dc842af745785c0e78293cfd663b8cf53c65ed8a899de2a8a4dc9b",
+      "hash": "f4eb92f87832a4abfeca845de53d0785657fbd3e6542979b33b3bd2121d7a8b7",
       "strings": {
         "lang": "lt",
         "reviewed": false,
@@ -1095,6 +1137,7 @@
         "policy": "Skaityti privatumo politiką",
         "choices.intro": "Pasirinkite, kurias sekimo priemones {name} gali naudoti. Programėlei būtinos veikia visada.",
         "choices.change": "Savo pasirinkimą galite bet kada pakeisti skiltyje „{button}“.",
+        "choices.kept": "Jūsų pasirinkimas saugomas apie šešis mėnesius.",
         "recipients": "Įmonės, gaunančios duomenis, jei leidžiate viską ({count}): {names}.",
         "recipients.abroad": "Duomenys gali būti tvarkomi už Europos ekonominės erdvės ribų.",
         "recipients.abroad.us": "Duomenys gali būti tvarkomi už Europos ekonominės erdvės ribų, pavyzdžiui, Jungtinėse Valstijose.",
@@ -1106,6 +1149,7 @@
         "row.analytics.text": "Skaičiuoja, kaip naudojama programėlė, ir gali įrašyti, ką joje darote, kad ją būtų galima tobulinti.",
         "row.marketing.title": "Suasmeninta reklama",
         "row.marketing.text": "Rodo reklamas šioje programėlėje arba kitur ir matuoja jų rezultatus.",
+        "row.uses": "Naudoja tokius duomenis kaip jūsų IP adresas, informacija apie jūsų įrenginį ir ekranai, kuriuos atveriate.",
         "usedBy": "Naudoja: {names}",
         "save": "Išsaugoti mano pasirinkimus",
         "consentId": "Jūsų sutikimo ID: {id}",
@@ -1125,7 +1169,7 @@
       }
     },
     "lv": {
-      "hash": "baf241bdcfa0d6097a8a64ca227ff59be6045206cef008b19b2927857bc15839",
+      "hash": "41da57ca4909a9252df50dbd517e11447369d7a5860d823b8578f63d669b96c9",
       "strings": {
         "lang": "lv",
         "reviewed": false,
@@ -1146,6 +1190,7 @@
         "policy": "Lasīt privātuma politiku",
         "choices.intro": "Izvēlieties, kurus izsekošanas rīkus {name} drīkst izmantot. Lietotnei nepieciešamie darbojas vienmēr.",
         "choices.change": "Savu izvēli varat jebkurā laikā mainīt sadaļā “{button}”.",
+        "choices.kept": "Jūsu izvēle tiek glabāta aptuveni sešus mēnešus.",
         "recipients": "Uzņēmumi, kas saņem datus, ja atļaujat visu ({count}): {names}.",
         "recipients.abroad": "Dati var tikt apstrādāti ārpus Eiropas Ekonomikas zonas.",
         "recipients.abroad.us": "Dati var tikt apstrādāti ārpus Eiropas Ekonomikas zonas, piemēram, Amerikas Savienotajās Valstīs.",
@@ -1157,6 +1202,7 @@
         "row.analytics.text": "Skaita, kā lietotne tiek izmantota, un var ierakstīt, ko jūs tajā darāt, lai to uzlabotu.",
         "row.marketing.title": "Personalizēta reklāma",
         "row.marketing.text": "Rāda un mēra reklāmas šajā lietotnē vai citur.",
+        "row.uses": "Izmanto tādus datus kā jūsu IP adrese, informācija par jūsu ierīci un ekrāni, ko atverat.",
         "usedBy": "Izmanto: {names}",
         "save": "Saglabāt manu izvēli",
         "consentId": "Jūsu piekrišanas ID: {id}",
@@ -1176,7 +1222,7 @@
       }
     },
     "mt": {
-      "hash": "a0c51fcd049543e58486734073a4aa1a9904c8a6ca50bf7d452eaba5fe9adf5a",
+      "hash": "68235b02949769a3d9e4e596973ea1ffb39b9cca8f292d6038416a8865a48359",
       "strings": {
         "lang": "mt",
         "reviewed": false,
@@ -1197,6 +1243,7 @@
         "policy": "Aqra l-politika tal-privatezza",
         "choices.intro": "Agħżel liema għodod tat-traċċar jista’ juża {name}. Dawk li l-app għandha bżonnhom jaħdmu dejjem.",
         "choices.change": "Tista’ tbiddel l-għażla tiegħek fi kwalunkwe ħin minn “{button}”.",
+        "choices.kept": "L-għażla tiegħek tinżamm għal madwar sitt xhur.",
         "recipients": "Kumpaniji li jirċievu d-data jekk tippermetti kollox ({count}): {names}.",
         "recipients.abroad": "Id-data tista’ tiġi pproċessata barra miż-Żona Ekonomika Ewropea.",
         "recipients.abroad.us": "Id-data tista’ tiġi pproċessata barra miż-Żona Ekonomika Ewropea, pereżempju fl-Istati Uniti.",
@@ -1208,6 +1255,7 @@
         "row.analytics.text": "Jgħodd kif tintuża l-app, u jista’ jirreġistra dak li tagħmel fiha, biex tkun tista’ tittejjeb.",
         "row.marketing.title": "Reklamar personalizzat",
         "row.marketing.text": "Juri u jkejjel ir-reklami, f’din l-app jew x’imkien ieħor.",
+        "row.uses": "Juża data bħall-indirizz IP tiegħek, dettalji dwar l-apparat tiegħek u l-iskrins li tiftaħ.",
         "usedBy": "Użat minn: {names}",
         "save": "Issejvja l-għażliet tiegħi",
         "consentId": "L-ID tal-kunsens tiegħek: {id}",
@@ -1227,7 +1275,7 @@
       }
     },
     "nb": {
-      "hash": "8cc83dfdf1d4658889fa5cb07355b4d986af34739401beed190242d40359e846",
+      "hash": "6f89649f77bfb0c44454a442c570780b2efca03fc7e4bd4e400c12a6c083f40c",
       "strings": {
         "lang": "nb",
         "reviewed": false,
@@ -1248,6 +1296,7 @@
         "policy": "Les personvernerklæringen",
         "choices.intro": "Velg hvilke sporingsverktøy {name} kan bruke. De som appen trenger, er alltid på.",
         "choices.change": "Du kan når som helst endre valget ditt under «{button}».",
+        "choices.kept": "Valget ditt lagres i omtrent seks måneder.",
         "recipients": "Selskaper som mottar data hvis du tillater alt ({count}): {names}.",
         "recipients.abroad": "Data kan bli behandlet utenfor Det europeiske økonomiske samarbeidsområdet.",
         "recipients.abroad.us": "Data kan bli behandlet utenfor Det europeiske økonomiske samarbeidsområdet, for eksempel i USA.",
@@ -1259,6 +1308,7 @@
         "row.analytics.text": "Teller hvordan appen brukes, og kan registrere hva du gjør i den, slik at den kan bli bedre.",
         "row.marketing.title": "Personlig tilpasset reklame",
         "row.marketing.text": "Viser og måler annonser, i denne appen eller andre steder.",
+        "row.uses": "Bruker data som IP-adressen din, opplysninger om enheten din og skjermene du åpner.",
         "usedBy": "Brukes av: {names}",
         "save": "Lagre valgene mine",
         "consentId": "Din samtykke-ID: {id}",
@@ -1278,7 +1328,7 @@
       }
     },
     "nl": {
-      "hash": "ffcd6e96530cf50d1b1611f690fa637dc0051a9b9527b37d9f0156f46bb1370d",
+      "hash": "562aba059ff720e68fb543b6015c8819f3728cc5c9479dfeed7caffc9bc24598",
       "strings": {
         "lang": "nl",
         "reviewed": false,
@@ -1299,6 +1349,7 @@
         "policy": "Privacybeleid lezen",
         "choices.intro": "Kies welke trackingtools {name} mag gebruiken. Wat de app nodig heeft, staat altijd aan.",
         "choices.change": "U kunt uw keuze op elk moment wijzigen via ‘{button}’.",
+        "choices.kept": "Uw keuze wordt ongeveer zes maanden bewaard.",
         "recipients": "Bedrijven die gegevens ontvangen als u alles toestaat ({count}): {names}.",
         "recipients.abroad": "Gegevens kunnen buiten de Europese Economische Ruimte worden verwerkt.",
         "recipients.abroad.us": "Gegevens kunnen buiten de Europese Economische Ruimte worden verwerkt, bijvoorbeeld in de Verenigde Staten.",
@@ -1310,6 +1361,7 @@
         "row.analytics.text": "Telt hoe de app wordt gebruikt en kan vastleggen wat u erin doet, zodat die kan worden verbeterd.",
         "row.marketing.title": "Gepersonaliseerde advertenties",
         "row.marketing.text": "Toont en meet advertenties, in deze app of elders.",
+        "row.uses": "Gebruikt gegevens zoals uw IP-adres, informatie over uw apparaat en de schermen die u opent.",
         "usedBy": "Gebruikt door: {names}",
         "save": "Mijn keuzes opslaan",
         "consentId": "Uw toestemmings-ID: {id}",
@@ -1329,7 +1381,7 @@
       }
     },
     "pl": {
-      "hash": "b8247f1326234395d2b0488d27dacefef1f05f62d69e518918abdae64a92dbb0",
+      "hash": "e707c35853fdf8f6997546b9cba4a0aadb7e65c80e1cc9b6f43e4d07a649589e",
       "strings": {
         "lang": "pl",
         "reviewed": false,
@@ -1350,6 +1402,7 @@
         "policy": "Polityka prywatności",
         "choices.intro": "Proszę wybrać, z jakich narzędzi śledzących może korzystać {name}. Te niezbędne do działania aplikacji są zawsze włączone.",
         "choices.change": "Wybór można zmienić w każdej chwili w sekcji „{button}”.",
+        "choices.kept": "Wybór jest przechowywany przez około sześć miesięcy.",
         "recipients": "Firmy, które otrzymują dane w razie zezwolenia na wszystko ({count}): {names}.",
         "recipients.abroad": "Dane mogą być przetwarzane poza Europejskim Obszarem Gospodarczym.",
         "recipients.abroad.us": "Dane mogą być przetwarzane poza Europejskim Obszarem Gospodarczym, na przykład w Stanach Zjednoczonych.",
@@ -1361,6 +1414,7 @@
         "row.analytics.text": "Zlicza, jak używana jest aplikacja, i może rejestrować, co Państwo w niej robią, aby można było ją ulepszać.",
         "row.marketing.title": "Spersonalizowana reklama",
         "row.marketing.text": "Wyświetla i mierzy reklamy w tej aplikacji lub w innych miejscach.",
+        "row.uses": "Wykorzystuje dane takie jak adres IP, informacje o urządzeniu i otwierane ekrany.",
         "usedBy": "Używane przez: {names}",
         "save": "Zapisz mój wybór",
         "consentId": "Państwa identyfikator zgody: {id}",
@@ -1380,7 +1434,7 @@
       }
     },
     "pt-BR": {
-      "hash": "299a72e8d2c6b9c835c94e1d12820e25cb72329b788d173b176d02a332ae4e16",
+      "hash": "ba4f380c33412eccd2aca1aba31eeb74885c794b322ef4a9d3dec217331fe7cc",
       "strings": {
         "lang": "pt-BR",
         "reviewed": false,
@@ -1401,6 +1455,7 @@
         "policy": "Ler a política de privacidade",
         "choices.intro": "Escolha quais ferramentas de rastreamento {name} pode usar. As que são necessárias ao app sempre funcionam.",
         "choices.change": "Você pode mudar sua escolha a qualquer momento em “{button}”.",
+        "choices.kept": "Sua escolha é mantida por cerca de seis meses.",
         "recipients": "Empresas que recebem dados se você permitir tudo ({count}): {names}.",
         "recipients.abroad": "Os dados podem ser tratados fora do Espaço Econômico Europeu.",
         "recipients.abroad.us": "Os dados podem ser tratados fora do Espaço Econômico Europeu, por exemplo nos Estados Unidos.",
@@ -1412,6 +1467,7 @@
         "row.analytics.text": "Conta como o app é usado e pode registrar o que você faz nele, para que ele possa ser melhorado.",
         "row.marketing.title": "Publicidade personalizada",
         "row.marketing.text": "Exibe e mede anúncios, neste app ou em outros lugares.",
+        "row.uses": "Usa dados como seu endereço IP, informações sobre seu dispositivo e as telas que você abre.",
         "usedBy": "Usado por: {names}",
         "save": "Salvar minhas escolhas",
         "consentId": "Seu ID de consentimento: {id}",
@@ -1431,7 +1487,7 @@
       }
     },
     "pt-PT": {
-      "hash": "2d1d8f09da660782758fadddb343392ac37e9a0985882efc5d370e00a2dc2a1f",
+      "hash": "bf6f7c0b96c1cf5741b7b7591fcb7287cfdcc1c3780566cafbc172a8eb834ec2",
       "strings": {
         "lang": "pt-PT",
         "reviewed": false,
@@ -1452,6 +1508,7 @@
         "policy": "Ler a política de privacidade",
         "choices.intro": "Escolha que ferramentas de rastreio {name} pode utilizar. As necessárias à app funcionam sempre.",
         "choices.change": "Pode alterar a sua escolha a qualquer momento em «{button}».",
+        "choices.kept": "A sua escolha é guardada durante cerca de seis meses.",
         "recipients": "Empresas que recebem dados se permitir tudo ({count}): {names}.",
         "recipients.abroad": "Os dados podem ser tratados fora do Espaço Económico Europeu.",
         "recipients.abroad.us": "Os dados podem ser tratados fora do Espaço Económico Europeu, por exemplo nos Estados Unidos.",
@@ -1463,6 +1520,7 @@
         "row.analytics.text": "Conta a forma como a app é utilizada e pode registar o que faz nela, para que possa ser melhorada.",
         "row.marketing.title": "Publicidade personalizada",
         "row.marketing.text": "Apresenta e mede anúncios, nesta app ou noutros locais.",
+        "row.uses": "Utiliza dados como o seu endereço IP, informações sobre o seu dispositivo e os ecrãs que abre.",
         "usedBy": "Utilizado por: {names}",
         "save": "Guardar as minhas escolhas",
         "consentId": "O seu ID de consentimento: {id}",
@@ -1482,7 +1540,7 @@
       }
     },
     "ro": {
-      "hash": "c7a80cd6ef7e94fb8f61acaecaee3c611361e5944de382a592be3d9eac999e89",
+      "hash": "7eba5d7bb99dd44757a285554fcb9741ddd07f5fb9d29166880b862b1c590aed",
       "strings": {
         "lang": "ro",
         "reviewed": false,
@@ -1503,6 +1561,7 @@
         "policy": "Citiți politica de confidențialitate",
         "choices.intro": "Alegeți ce instrumente de urmărire poate folosi {name}. Cele de care aplicația are nevoie funcționează întotdeauna.",
         "choices.change": "Vă puteți schimba alegerea oricând din „{button}”.",
+        "choices.kept": "Alegerea dumneavoastră este păstrată timp de aproximativ șase luni.",
         "recipients": "Companii care primesc date dacă permiteți toate ({count}): {names}.",
         "recipients.abroad": "Datele pot fi prelucrate în afara Spațiului Economic European.",
         "recipients.abroad.us": "Datele pot fi prelucrate în afara Spațiului Economic European, de exemplu în Statele Unite.",
@@ -1514,6 +1573,7 @@
         "row.analytics.text": "Numără modul în care este folosită aplicația și poate înregistra ce faceți în ea, pentru a putea fi îmbunătățită.",
         "row.marketing.title": "Publicitate personalizată",
         "row.marketing.text": "Afișează și măsoară reclame, în această aplicație sau în altă parte.",
+        "row.uses": "Folosește date precum adresa IP, informații despre dispozitivul dumneavoastră și ecranele pe care le deschideți.",
         "usedBy": "Folosit de: {names}",
         "save": "Salvează alegerile mele",
         "consentId": "ID-ul consimțământului dumneavoastră: {id}",
@@ -1533,7 +1593,7 @@
       }
     },
     "ru": {
-      "hash": "6325788c8a0e7892cbf0fae6e2ccfaa48de5982c2548bc0a762a74f5ed63fc65",
+      "hash": "7f5f951034561b3cc7fc33cc16127f64165c438051e717a466379dfcd52a7240",
       "strings": {
         "lang": "ru",
         "reviewed": false,
@@ -1554,6 +1614,7 @@
         "policy": "Прочитать политику конфиденциальности",
         "choices.intro": "Выберите, какие инструменты отслеживания может использовать {name}. Необходимые приложению работают всегда.",
         "choices.change": "Вы можете изменить свой выбор в любой момент в разделе «{button}».",
+        "choices.kept": "Ваш выбор хранится около шести месяцев.",
         "recipients": "Компании, которые получают данные, если вы разрешите всё ({count}): {names}.",
         "recipients.abroad": "Данные могут обрабатываться за пределами Европейской экономической зоны.",
         "recipients.abroad.us": "Данные могут обрабатываться за пределами Европейской экономической зоны, например в США.",
@@ -1565,6 +1626,7 @@
         "row.analytics.text": "Считает, как используется приложение, и может записывать, что вы в нём делаете, чтобы его можно было улучшать.",
         "row.marketing.title": "Персонализированная реклама",
         "row.marketing.text": "Показывает и оценивает рекламу в этом приложении или в других местах.",
+        "row.uses": "Использует такие данные, как ваш IP-адрес, сведения о вашем устройстве и экраны, которые вы открываете.",
         "usedBy": "Кто использует: {names}",
         "save": "Сохранить мой выбор",
         "consentId": "Ваш идентификатор согласия: {id}",
@@ -1584,7 +1646,7 @@
       }
     },
     "sk": {
-      "hash": "fd94dc9bdec68881e7e1df1fb7cf33f5c2de7ff929e23168e1bb77bc17eb0155",
+      "hash": "fc838d29ec00019a65053e2d576151110e2b3e1f0c5771810235886c60f8311c",
       "strings": {
         "lang": "sk",
         "reviewed": false,
@@ -1605,6 +1667,7 @@
         "policy": "Prečítať zásady ochrany súkromia",
         "choices.intro": "Vyberte, ktoré sledovacie nástroje smie {name} používať. Tie, ktoré aplikácia potrebuje, fungujú vždy.",
         "choices.change": "Svoj výber môžete kedykoľvek zmeniť v časti „{button}“.",
+        "choices.kept": "Váš výber sa uchováva približne šesť mesiacov.",
         "recipients": "Spoločnosti, ktoré dostanú údaje, ak povolíte všetko ({count}): {names}.",
         "recipients.abroad": "Údaje sa môžu spracúvať mimo Európskeho hospodárskeho priestoru.",
         "recipients.abroad.us": "Údaje sa môžu spracúvať mimo Európskeho hospodárskeho priestoru, napríklad v Spojených štátoch.",
@@ -1616,6 +1679,7 @@
         "row.analytics.text": "Počíta, ako sa aplikácia používa, a môže zaznamenávať, čo v nej robíte, aby sa dala zlepšiť.",
         "row.marketing.title": "Personalizovaná reklama",
         "row.marketing.text": "Zobrazuje a meria reklamy v tejto aplikácii alebo inde.",
+        "row.uses": "Používa údaje, ako je vaša IP adresa, informácie o vašom zariadení a obrazovky, ktoré otvoríte.",
         "usedBy": "Kto ich používa: {names}",
         "save": "Uložiť môj výber",
         "consentId": "ID vášho súhlasu: {id}",
@@ -1635,7 +1699,7 @@
       }
     },
     "sl": {
-      "hash": "c9ff7f82651dbb94c5fadc8dff2c93a4fc4964fd43f180a52b68f245134e7efe",
+      "hash": "6fb242d9c34f57f10187ec8f4b093241570217fa58dc24f10e18bbf6e335c3f0",
       "strings": {
         "lang": "sl",
         "reviewed": false,
@@ -1656,6 +1720,7 @@
         "policy": "Preberite pravilnik o zasebnosti",
         "choices.intro": "Izberite, katera orodja za sledenje sme uporabljati {name}. Tista, ki jih aplikacija potrebuje, vedno delujejo.",
         "choices.change": "Svojo izbiro lahko kadar koli spremenite v razdelku »{button}«.",
+        "choices.kept": "Vaša izbira se hrani približno šest mesecev.",
         "recipients": "Podjetja, ki prejmejo podatke, če dovolite vse ({count}): {names}.",
         "recipients.abroad": "Podatki se lahko obdelujejo zunaj Evropskega gospodarskega prostora.",
         "recipients.abroad.us": "Podatki se lahko obdelujejo zunaj Evropskega gospodarskega prostora, na primer v Združenih državah.",
@@ -1667,6 +1732,7 @@
         "row.analytics.text": "Šteje, kako se aplikacija uporablja, in lahko beleži, kaj v njej počnete, da jo je mogoče izboljšati.",
         "row.marketing.title": "Prilagojeno oglaševanje",
         "row.marketing.text": "Prikazuje in meri oglase v tej aplikaciji ali drugje.",
+        "row.uses": "Uporablja podatke, kot so vaš naslov IP, podatki o vaši napravi in zasloni, ki jih odprete.",
         "usedBy": "Kdo jih uporablja: {names}",
         "save": "Shrani mojo izbiro",
         "consentId": "Vaš ID privolitve: {id}",
@@ -1686,7 +1752,7 @@
       }
     },
     "sr": {
-      "hash": "d87a40c018c6465f84743cca10a9c0e4082848e0fec5013cd4727fb80af41d64",
+      "hash": "54aea0d7c3864476e37538a01169aaeb73c15785e7cb264c4fc444a8c03414ce",
       "strings": {
         "lang": "sr",
         "reviewed": false,
@@ -1707,6 +1773,7 @@
         "policy": "Прочитајте политику приватности",
         "choices.intro": "Изаберите које алатке за праћење {name} сме да користи. Оне које су апликацији потребне увек раде.",
         "choices.change": "Свој избор можете променити у било ком тренутку у одељку „{button}“.",
+        "choices.kept": "Ваш избор се чува око шест месеци.",
         "recipients": "Компаније које добијају податке ако дозволите све ({count}): {names}.",
         "recipients.abroad": "Подаци се могу обрађивати ван Европског економског простора.",
         "recipients.abroad.us": "Подаци се могу обрађивати ван Европског економског простора, на пример у САД.",
@@ -1718,6 +1785,7 @@
         "row.analytics.text": "Броји како се апликација користи и може да бележи шта у њој радите, како би се унапредила.",
         "row.marketing.title": "Персонализовано оглашавање",
         "row.marketing.text": "Приказује и мери огласе, у овој апликацији или другде.",
+        "row.uses": "Користи податке као што су ваша IP адреса, подаци о вашем уређају и екрани које отварате.",
         "usedBy": "Ко користи: {names}",
         "save": "Сачувај моје изборе",
         "consentId": "Ваш ИД пристанка: {id}",
@@ -1737,7 +1805,7 @@
       }
     },
     "sv": {
-      "hash": "b4ad1ba80ed4d08b3d0418b87ae4bd93759e735faa913f63748e119b34cbcec0",
+      "hash": "4f45dc705e92ebd4cc0bfab232bcac51306c666cf118a53ea397517ac79fccc0",
       "strings": {
         "lang": "sv",
         "reviewed": false,
@@ -1758,6 +1826,7 @@
         "policy": "Läs integritetspolicyn",
         "choices.intro": "Välj vilka spårningsverktyg {name} får använda. De som appen behöver är alltid aktiva.",
         "choices.change": "Du kan ändra ditt val när som helst under ”{button}”.",
+        "choices.kept": "Ditt val sparas i ungefär sex månader.",
         "recipients": "Företag som tar emot uppgifter om du tillåter allt ({count}): {names}.",
         "recipients.abroad": "Uppgifter kan behandlas utanför Europeiska ekonomiska samarbetsområdet.",
         "recipients.abroad.us": "Uppgifter kan behandlas utanför Europeiska ekonomiska samarbetsområdet, till exempel i USA.",
@@ -1769,6 +1838,7 @@
         "row.analytics.text": "Räknar hur appen används och kan registrera vad du gör i den, så att den kan förbättras.",
         "row.marketing.title": "Personanpassad reklam",
         "row.marketing.text": "Visar och mäter annonser, i den här appen eller på andra ställen.",
+        "row.uses": "Använder uppgifter som din IP-adress, information om din enhet och de skärmar du öppnar.",
         "usedBy": "Används av: {names}",
         "save": "Spara mina val",
         "consentId": "Ditt samtyckes-ID: {id}",
@@ -1788,7 +1858,7 @@
       }
     },
     "tk": {
-      "hash": "d416825c47ec321961eb683881b76b6406dad391774d5ade95ed4461cfea1e8b",
+      "hash": "fbd10b81d542c95e0f084d95dc6e26c5a264611d876291170f227e05d0722173",
       "strings": {
         "lang": "tk",
         "reviewed": false,
@@ -1809,6 +1879,7 @@
         "policy": "Gizlinlik syýasatyny okaň",
         "choices.intro": "{name} haýsy yzarlama gurallaryny ulanyp biler, saýlaň. Programma zerur bolanlar hemişe işleýär.",
         "choices.change": "Saýlawyňyzy islendik wagt “{button}” bölüminde üýtgedip bilersiňiz.",
+        "choices.kept": "Saýlawyňyz takmynan alty aý saklanýar.",
         "recipients": "Hemmesine rugsat berseňiz, maglumat alýan kompaniýalar ({count}): {names}.",
         "recipients.abroad": "Maglumatlar Ýewropa ykdysady zolagynyň daşynda işlenip bilner.",
         "recipients.abroad.us": "Maglumatlar Ýewropa ykdysady zolagynyň daşynda, mysal üçin ABŞ-da işlenip bilner.",
@@ -1820,6 +1891,7 @@
         "row.analytics.text": "Programmanyň nähili ulanylýandygyny sanaýar we onda näme edýändigiňizi ýazga alyp biler, şeýlelikde ol kämilleşdirilip bilner.",
         "row.marketing.title": "Şahsylaşdyrylan mahabat",
         "row.marketing.text": "Bu programmada ýa-da başga ýerde mahabatlary görkezýär we ölçeýär.",
+        "row.uses": "IP salgyňyz, enjamyňyz baradaky maglumatlar we açýan ekranlaryňyz ýaly maglumatlary ulanýar.",
         "usedBy": "Ulanýan: {names}",
         "save": "Saýlawlarymy ýatda sakla",
         "consentId": "Razylyk ID-ňiz: {id}",
@@ -1839,7 +1911,7 @@
       }
     },
     "tr": {
-      "hash": "42c9d2403884eb3555fe943304cefbc2b566a85994710d3f3292edd68508f9d3",
+      "hash": "fbfd87c0589744212485a535ca55b42d9781d0959b04f70f0d6fb5cd650d3380",
       "strings": {
         "lang": "tr",
         "reviewed": false,
@@ -1860,6 +1932,7 @@
         "policy": "Gizlilik politikasını okuyun",
         "choices.intro": "{name} tarafından hangi izleme araçlarının kullanılabileceğini seçin. Uygulamanın ihtiyaç duydukları her zaman çalışır.",
         "choices.change": "Seçiminizi istediğiniz zaman “{button}” üzerinden değiştirebilirsiniz.",
+        "choices.kept": "Seçiminiz yaklaşık altı ay saklanır.",
         "recipients": "Her şeye izin verirseniz veri alan şirketler ({count}): {names}.",
         "recipients.abroad": "Veriler Avrupa Ekonomik Alanı dışında işlenebilir.",
         "recipients.abroad.us": "Veriler Avrupa Ekonomik Alanı dışında, örneğin Amerika Birleşik Devletleri’nde işlenebilir.",
@@ -1871,6 +1944,7 @@
         "row.analytics.text": "Uygulamanın nasıl kullanıldığını sayar ve uygulamada ne yaptığınızı kaydedebilir, böylece uygulama geliştirilebilir.",
         "row.marketing.title": "Kişiselleştirilmiş reklam",
         "row.marketing.text": "Bu uygulamada veya başka yerlerde reklam gösterir ve ölçer.",
+        "row.uses": "IP adresiniz, cihazınıza ait bilgiler ve açtığınız ekranlar gibi verileri kullanır.",
         "usedBy": "Kullanan: {names}",
         "save": "Tercihlerimi kaydet",
         "consentId": "Rıza kimliğiniz: {id}",
@@ -1890,7 +1964,7 @@
       }
     },
     "uk": {
-      "hash": "021d509ddb07bfe03b17dfb8fbf35e00ada96ba86a91b092a156c019d2064250",
+      "hash": "0c180026c0189b77c87adb2ac6c8e4b2adb317ecf48fdff2197de8cfd9c053ec",
       "strings": {
         "lang": "uk",
         "reviewed": false,
@@ -1911,6 +1985,7 @@
         "policy": "Прочитати політику конфіденційності",
         "choices.intro": "Оберіть, які інструменти відстеження може використовувати {name}. Потрібні застосунку працюють завжди.",
         "choices.change": "Ви можете змінити свій вибір будь-коли в розділі «{button}».",
+        "choices.kept": "Ваш вибір зберігається близько шести місяців.",
         "recipients": "Компанії, які отримують дані, якщо ви дозволите все ({count}): {names}.",
         "recipients.abroad": "Дані можуть оброблятися за межами Європейської економічної зони.",
         "recipients.abroad.us": "Дані можуть оброблятися за межами Європейської економічної зони, наприклад у США.",
@@ -1922,6 +1997,7 @@
         "row.analytics.text": "Рахує, як використовується застосунок, і може записувати, що ви в ньому робите, щоб його можна було покращувати.",
         "row.marketing.title": "Персоналізована реклама",
         "row.marketing.text": "Показує й оцінює рекламу в цьому застосунку або деінде.",
+        "row.uses": "Використовує такі дані, як ваша IP-адреса, відомості про ваш пристрій і екрани, які ви відкриваєте.",
         "usedBy": "Хто використовує: {names}",
         "save": "Зберегти мій вибір",
         "consentId": "Ваш ідентифікатор згоди: {id}",
@@ -1941,7 +2017,7 @@
       }
     },
     "vi": {
-      "hash": "85e510724450cec0f7c49e8671de9b989fb5fee018f0c81c4dcdf493e0010111",
+      "hash": "8f31b2fc13f640c22a53b1b555f09b51e5ae417b65ce9ed2b2defa587a96abc1",
       "strings": {
         "lang": "vi",
         "reviewed": false,
@@ -1962,6 +2038,7 @@
         "policy": "Đọc chính sách quyền riêng tư",
         "choices.intro": "Chọn những công cụ theo dõi mà {name} được phép sử dụng. Những công cụ cần thiết cho ứng dụng luôn hoạt động.",
         "choices.change": "Bạn có thể thay đổi lựa chọn bất cứ lúc nào trong mục “{button}”.",
+        "choices.kept": "Lựa chọn của bạn được lưu trong khoảng sáu tháng.",
         "recipients": "Các công ty nhận dữ liệu nếu bạn cho phép tất cả ({count}): {names}.",
         "recipients.abroad": "Dữ liệu có thể được xử lý bên ngoài Khu vực Kinh tế Châu Âu.",
         "recipients.abroad.us": "Dữ liệu có thể được xử lý bên ngoài Khu vực Kinh tế Châu Âu, ví dụ tại Hoa Kỳ.",
@@ -1973,6 +2050,7 @@
         "row.analytics.text": "Đếm cách ứng dụng được sử dụng và có thể ghi lại những gì bạn làm trong đó, để cải thiện ứng dụng.",
         "row.marketing.title": "Quảng cáo được cá nhân hóa",
         "row.marketing.text": "Hiển thị và đo lường quảng cáo, trong ứng dụng này hoặc ở nơi khác.",
+        "row.uses": "Sử dụng dữ liệu như địa chỉ IP của bạn, thông tin về thiết bị của bạn và các màn hình bạn mở.",
         "usedBy": "Được sử dụng bởi: {names}",
         "save": "Lưu lựa chọn của tôi",
         "consentId": "Mã đồng ý của bạn: {id}",
@@ -1992,7 +2070,7 @@
       }
     },
     "zh-Hans": {
-      "hash": "57e6bc52484145072d32e2532ea2a69d404f4d2441b5fbe864320a1323fad2e6",
+      "hash": "6380346d832da09f008148dccadcf837cbd2ee8952d21b745316135d15c8141a",
       "strings": {
         "lang": "zh-Hans",
         "reviewed": false,
@@ -2013,6 +2091,7 @@
         "policy": "阅读隐私政策",
         "choices.intro": "请选择 {name} 可以使用哪些跟踪工具。应用所需的工具始终会运行。",
         "choices.change": "您可以随时在“{button}”中更改您的选择。",
+        "choices.kept": "您的选择会保存约六个月。",
         "recipients": "如果您全部允许，会收到数据的公司（{count}）：{names}。",
         "recipients.abroad": "数据可能会在欧洲经济区以外处理。",
         "recipients.abroad.us": "数据可能会在欧洲经济区以外处理，例如在美国。",
@@ -2024,6 +2103,7 @@
         "row.analytics.text": "统计应用的使用情况，并可能记录您在其中的操作，以便改进应用。",
         "row.marketing.title": "个性化广告",
         "row.marketing.text": "在本应用或其他地方展示并衡量广告。",
+        "row.uses": "使用您的 IP 地址、设备信息和您打开的界面等数据。",
         "usedBy": "使用方：{names}",
         "save": "保存我的选择",
         "consentId": "您的同意 ID：{id}",
@@ -2043,7 +2123,7 @@
       }
     },
     "zh-Hant": {
-      "hash": "cc463bec062167b92f61b8bd4ed91b3eb5a9b884d0de4b4a1616b6ff36994e15",
+      "hash": "ed4b1c037a65456cb19f3088de0d891e9bf479a779cc092d6cc4d2e7034ee919",
       "strings": {
         "lang": "zh-Hant",
         "reviewed": false,
@@ -2064,6 +2144,7 @@
         "policy": "閱讀隱私權政策",
         "choices.intro": "請選擇 {name} 可以使用哪些追蹤工具。應用程式所需的工具一律會執行。",
         "choices.change": "您可以隨時在「{button}」中變更您的選擇。",
+        "choices.kept": "您的選擇會保存約六個月。",
         "recipients": "如果您全部允許，會收到資料的公司（{count}）：{names}。",
         "recipients.abroad": "資料可能會在歐洲經濟區以外處理。",
         "recipients.abroad.us": "資料可能會在歐洲經濟區以外處理，例如在美國。",
@@ -2075,6 +2156,7 @@
         "row.analytics.text": "統計應用程式的使用情況，並可能記錄您在其中的操作，以便改善應用程式。",
         "row.marketing.title": "個人化廣告",
         "row.marketing.text": "在本應用程式或其他地方顯示並衡量廣告。",
+        "row.uses": "使用您的 IP 位址、裝置資訊和您開啟的畫面等資料。",
         "usedBy": "使用方：{names}",
         "save": "儲存我的選擇",
         "consentId": "您的同意 ID：{id}",

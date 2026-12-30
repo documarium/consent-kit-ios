@@ -182,6 +182,9 @@ struct ChoicesCard: View {
                 .accessibilityIdentifier("switch-\(row.purpose.key)")
                 .padding(.top, Look.purposePadding[0])
             words(row.text, 1)
+            if let uses = row.uses {
+                words(uses, 1).accessibilityIdentifier("uses-\(row.purpose.key)")
+            }
             if let used = row.usedBy {
                 words(used, Look.smallSize).padding(.top, Look.smallGap)
             }

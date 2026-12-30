@@ -95,6 +95,14 @@ public struct Words: Sendable {
         raw("notice.text").last.map(String.init) ?? ""
     }
 
+    /// Whether a choice's six months are said in the window.
+    static func saysKept(_ ruleId: String) -> Bool { ruleId == "ca-qc-opt-in" }
+
+    /// Whether the data a purpose's tools use is said under its switch.
+    static func saysUses(_ ruleId: String, _ purpose: Purpose) -> Bool {
+        ruleId == "eu-opt-in" && (purpose == .analytics || purpose == .marketing)
+    }
+
     public static func saysSale(_ texts: String, _ purposes: [Purpose],
                                 _ measuringSold: Bool) -> Bool {
         texts == "us" && (purposes.contains(.marketing) || measuringSold)

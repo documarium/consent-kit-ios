@@ -22,5 +22,7 @@ enum ElementNames {
         "the companies that receive data", "where they may be", "button", "the consent ID",
         "the policy link", "the right Do Not Sell or Share is for",
         "that data may be processed in other countries",
+        "at the end of the intro: how long a choice is kept",
+        "under the measuring and the advertising switch: what data these tools use",
     ]
 }

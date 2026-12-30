@@ -2,9 +2,9 @@
   "about": "What our iPhone and Android kits draw. Generated, not edited by hand. String keys only, never a reader’s words. A release build refuses while any value is marked awaiting-owner.",
   "parityVersion": 1,
   "sources": {
-    "cases.json": "2fc2cf0e4749f7ca54cdf19cf9de379f2dd4f1b44b8f74bc36ee98a4b5d2d41e",
-    "app-words.json": "39573e2d955790e5ac5591375492c41e0f673da7b6a0a2ee358f00a39e0d05d2",
-    "layout.ts": "4df704918de95279a5f7c64b43ae51bbd4052804b1a621f28d73686fd91dff7f"
+    "cases.json": "608a99cf566ba7a02a8f04ce998ad26645271f8c452121123bda136a21dc9152",
+    "app-words.json": "07bc671dd6b7225a22b09c68851f3b19fa40fa34cee70fc3629c499783ebee3a",
+    "layout.ts": "8c20b04dcf08a9b0eee3b0f58a609743287afe3e04045964330f63c23fabee98"
   },
   "words": {
     "status": "awaiting-owner",
@@ -2538,6 +2538,13 @@
           "when": "always"
         },
         {
+          "element": "at the end of the intro: how long a choice is kept",
+          "keys": [
+            "choices.kept"
+          ],
+          "when": "saysKept(rule.id)"
+        },
+        {
           "element": "the right Do Not Sell or Share is for",
           "keys": [
             "doNotSell.right"
@@ -2570,6 +2577,13 @@
             "gpcLocked"
           ],
           "when": "always"
+        },
+        {
+          "element": "under the measuring and the advertising switch: what data these tools use",
+          "keys": [
+            "row.uses"
+          ],
+          "when": "saysUses(rule.id, purpose)"
         },
         {
           "element": "the companies that receive data",
