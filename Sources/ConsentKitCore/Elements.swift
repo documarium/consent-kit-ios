@@ -10,11 +10,14 @@ public enum Elements {
         public var recipients: Int
         /// `us`, `other` or `nil`.
         public var abroad: String?
+        /// The answer says that data processed elsewhere is to be said.
+        public var elsewhere: Bool
         /// An app has no privacy signal; only the shared cases set it.
         public var gpc: Bool
 
         public init(rule: Rule, purposes: [Purpose], policyUrl: String?, ownReopenLink: Bool,
-                    measuringSold: Bool, recipients: Int, abroad: String?, gpc: Bool = false) {
+                    measuringSold: Bool, recipients: Int, abroad: String?, gpc: Bool = false,
+                    elsewhere: Bool = false) {
             self.rule = rule
             self.purposes = purposes
             self.policyUrl = policyUrl
@@ -23,6 +26,7 @@ public enum Elements {
             self.recipients = recipients
             self.abroad = abroad
             self.gpc = gpc
+            self.elsewhere = elsewhere
         }
     }
 
@@ -38,6 +42,15 @@ public enum Elements {
         case "running purposes": return !Words.runningUnasked(i.purposes, i.rule).isEmpty
         case "config.recipients": return i.recipients > 0
         case "rule.texts === eu": return i.rule.texts == "eu"
+        case "rule.texts === eu && config.recipients":
+            return i.rule.texts == "eu" && i.recipients > 0
+        case "data.elsewhere && config.recipients": return i.elsewhere && i.recipients > 0
+        case "saysProfiles(rule.id, config.purposes)":
+            return Words.saysProfiles(i.rule.id, i.purposes)
+        case "saysKept(rule.id)": return Words.saysKept(i.rule.id)
+        case "saysUses(rule.id, purpose)":
+            // Listed once when any declared purpose says it; drawn under each such switch.
+            return i.purposes.contains { Words.saysUses(i.rule.id, $0) }
         case "rule.texts === us && (config.purposes has marketing || config.measuringSold)":
             return Words.saysSale(i.rule.texts, i.purposes, i.measuringSold)
         default: return nil
@@ -53,6 +66,11 @@ public enum Elements {
             if !holds { continue }
             if e.keys.first?.hasPrefix("recipients.abroad") == true
                 && (i.recipients == 0 || i.abroad == nil) {
+                continue
+            }
+            // It ends the same paragraph, and only where the sentence on the EEA does not.
+            if e.keys.first?.hasPrefix("recipients.elsewhere") == true
+                && i.rule.texts == "eu" && i.abroad != nil {
                 continue
             }
             out.append(e.id)

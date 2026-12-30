@@ -58,7 +58,8 @@ final class SharedCasesTests: XCTestCase {
             purposesVersion: config["purposesVersion"]!.int!,
             reaskAcceptedVersion: config["reaskAcceptedVersion"]!.int!,
             measuringSold: config["measuringSold"]?.bool ?? false, stored: newest(c["stored"]),
-            now: Int64(c["now"]!.number!), gpc: gpc)
+            now: Int64(c["now"]!.number!), gpc: gpc,
+            optInDays: c["days"]?.int ?? Decide.consentOptInDays)
     }
 
     func testWhetherToAsk() {
@@ -108,11 +109,18 @@ final class SharedCasesTests: XCTestCase {
                 ownReopenLink: config["ownReopenLink"]!.bool!,
                 measuringSold: config["measuringSold"]?.bool ?? false,
                 recipients: r?["names"]?.array?.count ?? 0, abroad: r?["abroad"]?.string,
-                gpc: c["gpc"]!.bool!)
+                gpc: c["gpc"]!.bool!, elsewhere: c["elsewhere"]?.bool ?? false)
             XCTAssertEqual(c["expect"]!.strings!,
                            Elements.shown(Files.parity, c["screen"]!.string!, input),
                            c["name"]!.string!)
         }
+    }
+
+    /// A case's companies, as a banner's settings hold them; `nil` where it has none.
+    private func recipients(_ c: JSON) -> Config.Recipients? {
+        guard let r = c["recipients"], r.object != nil else { return nil }
+        return Config.Recipients(names: r["names"]!.strings!, count: r["count"]!.int!,
+                                 abroad: r["abroad"]?.string, links: [])
     }
 
     func testTheScreensWords() {
@@ -136,7 +144,9 @@ final class SharedCasesTests: XCTestCase {
             let first = w.firstWords("Shop",
                                      running: running.isEmpty ? nil
                                          : w.purposeList(running, scripts),
-                                     asking: w.purposeList(asking, scripts))
+                                     asking: w.purposeList(asking, scripts),
+                                     receives: rule.texts == "eu"
+                                         ? w.receivesWords(recipients(c)) : nil)
             for (key, want) in c["expect"]!.object! {
                 let got: String
                 switch key {

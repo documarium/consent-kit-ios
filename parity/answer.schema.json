@@ -11,6 +11,8 @@
     "every": { "type": "number", "minimum": 1 },
     "raised": { "const": true },
     "middle": { "const": true },
+    "elsewhere": { "const": true },
+    "days": { "type": "number", "minimum": 1 },
     "rule": { "$ref": "#/$defs/rule" },
     "testRule": { "$ref": "#/$defs/rule" },
     "config": { "$ref": "#/$defs/config" },

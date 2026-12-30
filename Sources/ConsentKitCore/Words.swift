@@ -95,6 +95,20 @@ public struct Words: Sendable {
         raw("notice.text").last.map(String.init) ?? ""
     }
 
+    /// Whether the window says these tools can identify a person or build a profile.
+    static func saysProfiles(_ ruleId: String, _ purposes: [Purpose]) -> Bool {
+        ruleId == "ca-qc-opt-in"
+            && (purposes.contains(.analytics) || purposes.contains(.marketing))
+    }
+
+    /// Whether a choice's six months are said in the window.
+    static func saysKept(_ ruleId: String) -> Bool { ruleId == "ca-qc-opt-in" }
+
+    /// Whether the data a purpose's tools use is said under its switch.
+    static func saysUses(_ ruleId: String, _ purpose: Purpose) -> Bool {
+        ruleId == "eu-opt-in" && (purpose == .analytics || purpose == .marketing)
+    }
+
     public static func saysSale(_ texts: String, _ purposes: [Purpose],
                                 _ measuringSold: Bool) -> Bool {
         texts == "us" && (purposes.contains(.marketing) || measuringSold)
@@ -110,15 +124,26 @@ public struct Words: Sendable {
                 parts.count > 1 ? String(parts[1]) : "")
     }
 
+    /// How many companies would receive personal data, and that it may leave the European
+    /// Economic Area where one of them may process it there. `nil` where no company is listed.
+    public func receivesWords(_ recipients: Config.Recipients?) -> String? {
+        guard let r = recipients, !r.names.isEmpty else { return nil }
+        let text = t("text.receives", ["count": String(r.count)])
+        return r.abroad == nil ? text : text + " " + t("text.receives.abroad")
+    }
+
     /// The first screen's words before its settings link and after it.
-    public func firstWords(_ name: String, running: String?, asking: String) -> (String, String) {
+    /// `receives` is `receivesWords`, where it is said.
+    public func firstWords(_ name: String, running: String?, asking: String,
+                           receives: String? = nil) -> (String, String) {
         let question = t(running == nil ? "text" : "text.more", ["purposes": asking])
         var before = ""
         if let running = running {
             before = t("notice.text", ["name": name, "purposes": running]) + " "
         }
         let withdraw = splitAt("text.withdraw", "button")
-        return (before + question + " " + withdraw.0, withdraw.1)
+        let said = receives.map { $0 + " " } ?? ""
+        return (before + question + " " + said + withdraw.0, withdraw.1)
     }
 
     /// The notice's sentence, and that information may be sold where it may.

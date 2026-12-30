@@ -53,8 +53,33 @@ public enum ConsentKit {
             done(ATTrackingManager.trackingAuthorizationStatus == .authorized)
             return
         }
-        ATTrackingManager.requestTrackingAuthorization { status in
-            DispatchQueue.main.async { done(status == .authorized) }
+        // Apple shows its question only to an app in front. Asked while the app is still opening,
+        // nothing is shown, so it waits for that.
+        whenActive {
+            // Looked at again: the yes may have gone while the app was coming to the front.
+            guard running?.mayAskTracking == true else {
+                done(false)
+                return
+            }
+            ATTrackingManager.requestTrackingAuthorization { status in
+                DispatchQueue.main.async { done(status == .authorized) }
+            }
+        }
+    }
+
+    private static func whenActive(_ ask: @escaping () -> Void) {
+        if UIApplication.shared.applicationState == .active {
+            ask()
+            return
+        }
+        var waiting: NSObjectProtocol?
+        waiting = NotificationCenter.default.addObserver(
+            forName: UIApplication.didBecomeActiveNotification, object: nil, queue: .main
+        ) { _ in
+            guard let observer = waiting else { return }
+            waiting = nil
+            NotificationCenter.default.removeObserver(observer)
+            ask()
         }
     }
 

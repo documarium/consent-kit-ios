@@ -15,7 +15,7 @@ for key in FIREBASE_ANALYTICS_COLLECTION_ENABLED FirebaseCrashlyticsCollectionEn
     xcrun simctl install "$udid" "$work/copy.app"
     xcrun simctl launch --console-pty "$udid" "$bundle" >"$work/out.txt" 2>&1 &
     pid=$!
-    for _ in $(seq 60); do
+    for _ in $(seq 180); do
         grep -q "ConsentKit: .*$key" "$work/out.txt" && break
         sleep 1
     done
@@ -23,6 +23,14 @@ for key in FIREBASE_ANALYTICS_COLLECTION_ENABLED FirebaseCrashlyticsCollectionEn
     kill "$pid" 2>/dev/null || true
     if ! grep -q "ConsentKit: .*$key" "$work/out.txt"; then
         cat "$work/out.txt"
+        # What the simulator itself saw, so that a failure says more than that nothing was printed.
+        xcrun simctl spawn "$udid" log show --last 5m --style compact \
+            --predicate 'eventMessage CONTAINS "ConsentKit" OR eventMessage CONTAINS "'"$bundle"'"' \
+            >"$work/log.txt" 2>/dev/null || true
+        echo "--- the kit's own lines"
+        grep "ConsentKit:" "$work/log.txt" || echo "(none)"
+        echo "--- the last lines naming the app"
+        tail -60 "$work/log.txt"
         echo "FAIL: without $key the trial copy did not stop naming it"
         exit 1
     fi

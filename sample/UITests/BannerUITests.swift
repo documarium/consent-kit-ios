@@ -16,14 +16,23 @@ final class BannerUITests: XCTestCase {
         app.terminate()
         server?.stop()
         XCUIDevice.shared.appearance = .light
+        XCUIDevice.shared.orientation = .portrait
     }
 
-    private func launch(answer: String? = nil, _ more: [String] = []) throws {
+    private func launch(answer: String? = nil, _ more: [String] = [],
+                        changed: ((inout [String: Any]) -> Void)? = nil) throws {
         var base = offline
         if let name = answer {
             let url = try XCTUnwrap(Bundle(for: BannerUITests.self)
                 .url(forResource: name, withExtension: "json"))
-            let server = try Server(answer: Data(contentsOf: url))
+            var data = try Data(contentsOf: url)
+            if let change = changed {
+                var object = try XCTUnwrap(JSONSerialization.jsonObject(with: data)
+                    as? [String: Any])
+                change(&object)
+                data = try JSONSerialization.data(withJSONObject: object)
+            }
+            let server = try Server(answer: data)
             server.start()
             self.server = server
             base = server.address
@@ -189,6 +198,164 @@ final class BannerUITests: XCTestCase {
         }
         button("accept_all").tap()
         gone("accept_all")
+    }
+
+    /// Sideways there is more card than screen: the choices stay at its foot.
+    func testSidewaysEveryChoiceStaysInView() throws {
+        try launch(answer: "answer-eu")
+        _ = appears("accept_all")
+        XCUIDevice.shared.orientation = .landscapeLeft
+        picture("first-sideways")
+        XCTAssertTrue(button("accept_all").isHittable)
+        XCTAssertTrue(button("reject_all").isHittable)
+        app.textViews["words"].links.firstMatch.tap()
+        _ = appears("save")
+        picture("choices-sideways")
+        for id in ["reject_all", "save", "accept_all"] {
+            XCTAssertTrue(button(id).isHittable, id)
+            XCTAssertGreaterThanOrEqual(button(id).frame.height, 44, id)
+        }
+        app.swipeUp()
+        app.swipeUp()
+        app.swipeUp()
+        picture("choices-sideways-end")
+        // By its frame: sideways, the link gives no point to press.
+        let policy = app.descendants(matching: .any).matching(identifier: "policy").firstMatch
+        XCTAssertTrue(policy.exists, "no policy link")
+        // Below the choices, and clear of the card's foot.
+        let screen = app.windows.firstMatch.frame
+        XCTAssertGreaterThanOrEqual(policy.frame.minY, button("reject_all").frame.maxY,
+                                    "policy at the end: \(policy.frame)")
+        XCTAssertLessThanOrEqual(policy.frame.maxY, screen.maxY - 40,
+                                 "policy at the end: \(policy.frame)")
+        button("reject_all").tap()
+        gone("reject_all")
+        XCTAssertEqual(allowed, "nothing")
+    }
+
+    /// The first screen at the largest text shows its choices without a scroll.
+    func testTheLargestTextShowsTheChoicesAtOnce() throws {
+        try launch(answer: "answer-eu", [
+            "-UIPreferredContentSizeCategoryName",
+            "UICTContentSizeCategoryAccessibilityXXXL",
+        ])
+        _ = appears("accept_all")
+        picture("largest-first")
+        XCTAssertTrue(button("reject_all").isHittable)
+        XCTAssertTrue(button("accept_all").isHittable)
+        sameSize()
+        // At the end of the words the choices still work.
+        for _ in 0..<4 { app.swipeUp() }
+        picture("largest-first-end")
+        button("accept_all").tap()
+        gone("accept_all")
+        XCTAssertEqual(allowed, "analytics, marketing")
+    }
+
+    /// In Europe the first screen says how many companies would receive data.
+    func testTheFirstScreenSaysWhoWouldReceiveData() throws {
+        try launch(answer: "answer-eu")
+        _ = appears("accept_all")
+        let words = app.textViews["words"].value as? String ?? ""
+        XCTAssertTrue(words.contains("Companies that would receive personal data: 2."), words)
+        XCTAssertTrue(words.contains("outside the European Economic Area"), words)
+        picture("sentences-europe")
+    }
+
+    /// In California the choices say what Do Not Sell or Share is for, above the button.
+    func testTheChoicesSayWhatDoNotSellIsFor() throws {
+        try launch(answer: "answer-us")
+        appears("notice_ok").tap()
+        gone("notice_ok")
+        app.buttons["privacy-choices-row"].tap()
+        _ = appears("save")
+        let right = app.staticTexts["do-not-sell-right"]
+        XCTAssertTrue(right.exists)
+        XCTAssertTrue(right.label.contains("company behind an app"), right.label)
+        picture("sentences-california")
+    }
+
+    /// Where the answer says so, the companies are followed by where else data may go.
+    func testTheChoicesSayDataMayGoToOtherCountries() throws {
+        try launch(answer: "answer-eu") { (answer: inout [String: Any]) in
+            var rule = answer["rule"] as? [String: Any] ?? [:]
+            rule["id"] = "ch-opt-in"
+            rule["texts"] = "default"
+            answer["rule"] = rule
+            answer["elsewhere"] = true
+        }
+        _ = appears("accept_all")
+        app.buttons["privacy-choices-row"].tap()
+        _ = appears("save")
+        let companies = app.textViews["recipients"]
+        XCTAssertTrue(companies.waitForExistence(timeout: 10))
+        let words = companies.value as? String ?? ""
+        XCTAssertTrue(words.contains("processed in other countries"), words)
+        app.swipeUp()
+        app.swipeUp()
+        picture("sentences-switzerland")
+    }
+
+    /// In Europe the choices say under each tracking switch what data its tools use.
+    func testTheChoicesSayWhatDataToolsUse() throws {
+        try launch(answer: "answer-eu")
+        _ = appears("accept_all")
+        app.buttons["privacy-choices-row"].tap()
+        _ = appears("save")
+        let uses = app.staticTexts["uses-analytics"]
+        XCTAssertTrue(uses.waitForExistence(timeout: 10))
+        XCTAssertTrue(uses.label.contains("the screens you open"), uses.label)
+        XCTAssertTrue(app.staticTexts["uses-marketing"].exists)
+        picture("sentences-uses")
+    }
+
+    /// In Québec the choices say how long a choice is kept.
+    func testTheChoicesSayHowLongAChoiceIsKept() throws {
+        try launch(answer: "answer-eu") { (answer: inout [String: Any]) in
+            var rule = answer["rule"] as? [String: Any] ?? [:]
+            rule["id"] = "ca-qc-opt-in"
+            rule["texts"] = "ca-qc"
+            answer["rule"] = rule
+        }
+        _ = appears("accept_all")
+        app.buttons["privacy-choices-row"].tap()
+        _ = appears("save")
+        let intro = app.staticTexts["intro"]
+        XCTAssertTrue(intro.waitForExistence(timeout: 10))
+        XCTAssertTrue(intro.label.contains("kept for about six months"), intro.label)
+        let profiles = app.staticTexts["profiles"]
+        XCTAssertTrue(profiles.exists)
+        XCTAssertTrue(profiles.label.contains("build a profile of you"), profiles.label)
+        picture("sentences-quebec")
+    }
+
+    /// A switch behind the held choices can be scrolled clear of them, and its tap presses none.
+    func testSidewaysASwitchBehindTheChoicesCanBeReached() throws {
+        try launch(answer: "answer-eu")
+        _ = appears("accept_all")
+        XCUIDevice.shared.orientation = .landscapeLeft
+        app.textViews["words"].links.firstMatch.tap()
+        _ = appears("save")
+        let marketing = app.switches.matching(NSPredicate(
+            format: "identifier == %@ OR label == %@",
+            "switch-marketing", "Personalised advertising")).firstMatch
+        XCTAssertTrue(marketing.waitForExistence(timeout: 10))
+        picture("choices-sideways-switch-before")
+        print("ConsentKitTest covered: switch \(marketing.frame), "
+            + "reject \(button("reject_all").frame)")
+        for _ in 0..<3 where marketing.frame.maxY > button("reject_all").frame.minY {
+            app.swipeUp(velocity: .slow)
+        }
+        picture("choices-sideways-switch-clear")
+        XCTAssertLessThanOrEqual(marketing.frame.maxY, button("reject_all").frame.minY,
+                                 "the switch stays behind the choices")
+        // Scrolled clear first, as a person would: the held choices take the touches over them.
+        marketing.tap()
+        picture("choices-sideways-switch")
+        XCTAssertTrue(button("save").exists, "a choice was pressed")
+        XCTAssertEqual(marketing.value as? String, "1")
+        print("ConsentKitTest cleared: switch \(marketing.frame), "
+            + "reject \(button("reject_all").frame)")
     }
 
     /// The choices window's policy link, at the phone's usual text size and at the largest.

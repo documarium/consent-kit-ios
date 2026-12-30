@@ -19,7 +19,9 @@ struct ChoicesCard: View {
     private var parts: [String] {
         var seen = Set<String>()
         return names.filter {
-            $0 != "close" && $0 != "where they may be" && seen.insert($0).inserted
+            $0 != "close" && $0 != "where they may be"
+                && $0 != "that data may be processed in other countries"
+                && seen.insert($0).inserted
         }
     }
 
@@ -58,8 +60,17 @@ struct ChoicesCard: View {
         case "title":
             title
         case "the window\u{2019}s first sentence":
-            words(window.intro, 1).padding(.bottom, Look.introGap)
+            // A sentence that follows it is a paragraph's gap below, and then comes the gap.
+            words(window.intro, 1)
+                .padding(.bottom, window.profiles == nil ? Look.introGap : Look.paragraphGap)
                 .accessibilityIdentifier("intro")
+        case "after the intro: that these tools can identify the visitor or build a profile":
+            words(window.profiles ?? "", Look.smallSize).padding(.bottom, Look.introGap)
+                .accessibilityIdentifier("profiles")
+        case "the right Do Not Sell or Share is for":
+            words(window.doNotSellRight ?? "", Look.smallSize)
+                .padding(.top, Look.paragraphGap)
+                .accessibilityIdentifier("do-not-sell-right")
         case "Do Not Sell or Share, across the window":
             ButtonRow(choices: [Choice(id: "do-not-sell-now", label: window.doNotSell ?? "") {
                 press.choose(window.drawn, "custom",
@@ -74,9 +85,9 @@ struct ChoicesCard: View {
         case "the companies that receive data":
             linked(recipients, width, "recipients").padding(.top, Look.paragraphGap)
         case "button":
-            ButtonRow(choices: buttons, width: width, theme: theme)
-                .padding(.top, Look.choicesRowMargin[0])
-                .padding(.bottom, Look.choicesRowMargin[2])
+            Held(theme: theme, margin: Look.choicesRowMargin) {
+                ButtonRow(choices: buttons, width: width, theme: theme)
+            }
         case "the consent ID":
             if let id = window.consentId {
                 words(id, Look.smallSize)
@@ -176,6 +187,10 @@ struct ChoicesCard: View {
                 .accessibilityIdentifier("switch-\(row.purpose.key)")
                 .padding(.top, Look.purposePadding[0])
             words(row.text, 1)
+            if let uses = row.uses {
+                words(uses, 1).accessibilityIdentifier("uses-\(row.purpose.key)")
+                    .padding(.top, Look.paragraphGap)
+            }
             if let used = row.usedBy {
                 words(used, Look.smallSize).padding(.top, Look.smallGap)
             }
