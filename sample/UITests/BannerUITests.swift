@@ -342,7 +342,7 @@ final class BannerUITests: XCTestCase {
         XCTAssertTrue(marketing.waitForExistence(timeout: 10))
         picture("choices-sideways-switch-before")
         print("ConsentKitTest covered: switch \(marketing.frame), "
-            + "reject \(button("reject_all").frame), hittable \(marketing.isHittable)")
+            + "reject \(button("reject_all").frame)")
         for _ in 0..<3 where marketing.frame.maxY > button("reject_all").frame.minY {
             app.swipeUp(velocity: .slow)
         }

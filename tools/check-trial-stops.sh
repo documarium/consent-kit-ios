@@ -26,7 +26,11 @@ for key in FIREBASE_ANALYTICS_COLLECTION_ENABLED FirebaseCrashlyticsCollectionEn
         # What the simulator itself saw, so that a failure says more than that nothing was printed.
         xcrun simctl spawn "$udid" log show --last 5m --style compact \
             --predicate 'eventMessage CONTAINS "ConsentKit" OR eventMessage CONTAINS "'"$bundle"'"' \
-            2>/dev/null | tail -60 || true
+            >"$work/log.txt" 2>/dev/null || true
+        echo "--- the kit's own lines"
+        grep "ConsentKit:" "$work/log.txt" || echo "(none)"
+        echo "--- the last lines naming the app"
+        tail -60 "$work/log.txt"
         echo "FAIL: without $key the trial copy did not stop naming it"
         exit 1
     fi
