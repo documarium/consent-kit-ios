@@ -19,12 +19,20 @@ final class BannerUITests: XCTestCase {
         XCUIDevice.shared.orientation = .portrait
     }
 
-    private func launch(answer: String? = nil, _ more: [String] = []) throws {
+    private func launch(answer: String? = nil, _ more: [String] = [],
+                        changed: ((inout [String: Any]) -> Void)? = nil) throws {
         var base = offline
         if let name = answer {
             let url = try XCTUnwrap(Bundle(for: BannerUITests.self)
                 .url(forResource: name, withExtension: "json"))
-            let server = try Server(answer: Data(contentsOf: url))
+            var data = try Data(contentsOf: url)
+            if let change = changed {
+                var object = try XCTUnwrap(JSONSerialization.jsonObject(with: data)
+                    as? [String: Any])
+                change(&object)
+                data = try JSONSerialization.data(withJSONObject: object)
+            }
+            let server = try Server(answer: data)
             server.start()
             self.server = server
             base = server.address
@@ -238,6 +246,50 @@ final class BannerUITests: XCTestCase {
         button("accept_all").tap()
         gone("accept_all")
         XCTAssertEqual(allowed, "analytics, marketing")
+    }
+
+    /// In Europe the first screen says how many companies would receive data.
+    func testTheFirstScreenSaysWhoWouldReceiveData() throws {
+        try launch(answer: "answer-eu")
+        _ = appears("accept_all")
+        let words = app.textViews["words"].value as? String ?? ""
+        XCTAssertTrue(words.contains("Companies that would receive personal data: 2."), words)
+        XCTAssertTrue(words.contains("outside the European Economic Area"), words)
+        picture("sentences-europe")
+    }
+
+    /// In California the choices say what Do Not Sell or Share is for, above the button.
+    func testTheChoicesSayWhatDoNotSellIsFor() throws {
+        try launch(answer: "answer-us")
+        appears("notice_ok").tap()
+        gone("notice_ok")
+        app.buttons["privacy-choices-row"].tap()
+        _ = appears("save")
+        let right = app.staticTexts["do-not-sell-right"]
+        XCTAssertTrue(right.exists)
+        XCTAssertTrue(right.label.contains("company behind an app"), right.label)
+        picture("sentences-california")
+    }
+
+    /// Where the answer says so, the companies are followed by where else data may go.
+    func testTheChoicesSayDataMayGoToOtherCountries() throws {
+        try launch(answer: "answer-eu") { (answer: inout [String: Any]) in
+            var rule = answer["rule"] as? [String: Any] ?? [:]
+            rule["id"] = "ch-opt-in"
+            rule["texts"] = "default"
+            answer["rule"] = rule
+            answer["elsewhere"] = true
+        }
+        _ = appears("accept_all")
+        app.buttons["privacy-choices-row"].tap()
+        _ = appears("save")
+        let companies = app.textViews["recipients"]
+        XCTAssertTrue(companies.waitForExistence(timeout: 10))
+        let words = companies.value as? String ?? ""
+        XCTAssertTrue(words.contains("processed in other countries"), words)
+        app.swipeUp()
+        app.swipeUp()
+        picture("sentences-switzerland")
     }
 
     /// A switch behind the held choices is scrolled clear of them, and its tap presses no choice.
