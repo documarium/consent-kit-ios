@@ -2,12 +2,12 @@
   "about": "What our iPhone and Android kits draw. Generated, not edited by hand. String keys only, never a reader’s words. A release build refuses while any value is marked awaiting-owner.",
   "parityVersion": 1,
   "sources": {
-    "cases.json": "3591b9e6a37cb0f5db6bb9980ebb9c587df9508fd73a396faa8c472009f0b20c",
-    "app-words.json": "632699bd662424b9ba9b28cddbee23806716f8f13bcf3d26116574759b27b5b8",
-    "layout.ts": "c8c4f3e592798c338e0ca8af5bf07ba294f5ec83d9e6f4a2579c3a8140a3d21f"
+    "cases.json": "48773a28acb1d66fbcef2187dbee8c7e1572e07453fb45f4d3e50c0a563bbc66",
+    "app-words.json": "d49bb80d820af95d72b9ee86a178ed4533d8a534a9247d08a4aead3f8ec875df",
+    "layout.ts": "5601137056c45e1679e81d548f5a838a8710d038d694e086112a23634e73e55e"
   },
   "words": {
-    "status": "awaiting-owner",
+    "status": "approved",
     "ledger": "app-banner.words"
   },
   "approved": {
@@ -23,7 +23,7 @@
       "value": "auto",
       "ios": "Light and dark from the member are followed. On auto, the phone's dark setting, or the app's own (overrideUserInterfaceStyle), picks the dark card. There is no page behind to read.",
       "android": "Light and dark from the member are followed. On auto, the night setting of the screen the card is on picks the dark card, one the app set for that screen included. There is no page behind to read.",
-      "status": "awaiting-owner"
+      "status": "approved"
     }
   ],
   "vars": {
@@ -150,7 +150,7 @@
           "v": 1
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "tintDark": {
       "css": ".68",
@@ -172,7 +172,7 @@
           "v": 1
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "glassBlur": {
       "css": "18px",
@@ -199,7 +199,7 @@
           "v": 0
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "glassColour": {
       "css": "3",
@@ -226,7 +226,7 @@
           "v": 1
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "outlineLight": {
       "css": ".4",
@@ -275,7 +275,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "cardPadding": {
       "css": "12px 24px 6px",
@@ -295,7 +295,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "sheen": {
       "css": "linear-gradient(175deg,rgba(255,255,255,var(--sheen)),transparent 42%)",
@@ -336,7 +336,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "cardShadow": {
       "css": "inset 0 1px 0 var(--rim),inset 0 -1px 0 var(--low),inset 0 0 0 1px var(--low),inset 0 0 14px 0 var(--low),0 0 0 1px var(--edge),0 20px 50px -10px rgba(0,0,0,.3),0 3px 10px rgba(0,0,0,.09)",
@@ -470,7 +470,7 @@
           ]
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "opaqueGround": {
       "css": "rgb(var(--g))",
@@ -486,7 +486,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "entranceTime": {
       "css": ".18s",
@@ -501,7 +501,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "entranceEasing": {
       "css": "ease-out",
@@ -522,7 +522,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "entranceFrom": {
       "css": "0",
@@ -537,7 +537,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "entranceTo": {
       "css": "1",
@@ -552,7 +552,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "groundLight": {
       "css": "255,255,255",
@@ -571,7 +571,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "inkLight": {
       "css": "11,11,13",
@@ -590,7 +590,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "textLight": {
       "css": "#0b0b0d",
@@ -610,7 +610,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "invertLight": {
       "css": "#fff",
@@ -630,7 +630,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "rimLight": {
       "css": "rgba(255,255,255,.95)",
@@ -650,7 +650,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "edgeLight": {
       "css": "rgba(0,0,0,.16)",
@@ -670,7 +670,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "lowLight": {
       "css": "rgba(255,255,255,.7)",
@@ -690,7 +690,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "sheenLight": {
       "css": ".28",
@@ -705,7 +705,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "buttonFillLight": {
       "css": "rgba(255,255,255,.35)",
@@ -725,7 +725,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "groundDark": {
       "css": "20,20,24",
@@ -744,7 +744,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "inkDark": {
       "css": "255,255,255",
@@ -763,7 +763,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "textDark": {
       "css": "#fff",
@@ -783,7 +783,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "invertDark": {
       "css": "#0b0b0d",
@@ -803,7 +803,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "rimDark": {
       "css": "rgba(255,255,255,.5)",
@@ -823,7 +823,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "edgeDark": {
       "css": "rgba(255,255,255,.2)",
@@ -843,7 +843,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "lowDark": {
       "css": "rgba(255,255,255,.12)",
@@ -863,7 +863,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "sheenDark": {
       "css": ".07",
@@ -878,7 +878,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "buttonFillDark": {
       "css": "rgba(255,255,255,.07)",
@@ -898,7 +898,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "textSize": {
       "css": "clamp(15px,1em,18px)",
@@ -925,7 +925,7 @@
           "v": 16
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "textLeading": {
       "css": "1.45",
@@ -940,7 +940,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "titleSize": {
       "css": "1.1em",
@@ -955,7 +955,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "titleWeight": {
       "css": "650",
@@ -980,7 +980,7 @@
           "v": 600
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "titleLeading": {
       "css": "1.3",
@@ -995,7 +995,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "titlePadding": {
       "css": "8px 0",
@@ -1015,7 +1015,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "paragraphGap": {
       "css": "8px",
@@ -1030,7 +1030,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "smallSize": {
       "css": ".86em",
@@ -1045,7 +1045,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "smallLinkSize": {
       "css": "1em",
@@ -1060,7 +1060,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "smallGap": {
       "css": "3px",
@@ -1075,7 +1075,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "idGap": {
       "css": "8px",
@@ -1090,7 +1090,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "topGap": {
       "css": "0 16px",
@@ -1110,7 +1110,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "firstPaddingTop": {
       "css": "20px",
@@ -1125,7 +1125,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "firstPaddingBottom": {
       "css": "24px",
@@ -1140,7 +1140,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "inlineLinkMargin": {
       "css": "-8px 0",
@@ -1180,7 +1180,7 @@
           ]
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "inlineLinkPadding": {
       "css": "8px 0",
@@ -1220,7 +1220,7 @@
           ]
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "inlineLinkSize": {
       "css": "1em",
@@ -1235,7 +1235,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "underline": {
       "css": "rgba(var(--k),.7)",
@@ -1257,7 +1257,7 @@
           "alpha": 1
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "underlineOffset": {
       "css": "3px",
@@ -1282,7 +1282,7 @@
           "v": 0
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "policyLow": {
       "css": "-1px",
@@ -1307,7 +1307,7 @@
           "v": 0
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "iconAlign": {
       "css": "-1px",
@@ -1322,7 +1322,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "iconGap": {
       "css": "9px",
@@ -1337,7 +1337,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "rowGap": {
       "css": "10px",
@@ -1352,7 +1352,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "rowMargin": {
       "css": "14px 0 0",
@@ -1372,7 +1372,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "buttonHeight": {
       "css": "46px",
@@ -1392,7 +1392,7 @@
           "v": 48
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "buttonPadding": {
       "css": "10px 18px",
@@ -1412,7 +1412,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "buttonRadius": {
       "css": "23px",
@@ -1427,7 +1427,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "buttonOutline": {
       "css": "inset 0 0 0 1.5px rgba(var(--k),var(--ring))",
@@ -1455,7 +1455,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "buttonWeight": {
       "css": "600",
@@ -1475,7 +1475,7 @@
           "v": 600
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "wideMargin": {
       "css": "12px 0 14px",
@@ -1495,7 +1495,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "linksGap": {
       "css": "0 16px",
@@ -1515,7 +1515,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "linkHeight": {
       "css": "44px",
@@ -1535,7 +1535,7 @@
           "v": 48
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "linkSize": {
       "css": ".9em",
@@ -1550,7 +1550,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "choicesTintLight": {
       "css": ".86",
@@ -1570,7 +1570,7 @@
           "v": 1
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "choicesTintDark": {
       "css": ".84",
@@ -1590,7 +1590,7 @@
           "v": 1
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "choicesPaddingTop": {
       "css": "16px",
@@ -1605,7 +1605,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "backdrop": {
       "css": "rgba(0,0,0,.28)",
@@ -1625,7 +1625,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "closeSize": {
       "css": "44px",
@@ -1645,7 +1645,7 @@
           "v": 48
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "closeMargin": {
       "css": "-4px -12px -4px 0",
@@ -1665,7 +1665,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "closeRadius": {
       "css": "22px",
@@ -1680,7 +1680,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "closeGlyph": {
       "css": "22px",
@@ -1695,7 +1695,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "closeLeading": {
       "css": "1",
@@ -1710,7 +1710,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "choicesRowMargin": {
       "css": "10px 0 6px",
@@ -1730,7 +1730,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "introGap": {
       "css": "10px",
@@ -1745,7 +1745,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "purposeRule": {
       "css": "1px solid rgba(var(--k),.2)",
@@ -1765,7 +1765,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "purposePadding": {
       "css": "6px 0 12px",
@@ -1785,7 +1785,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "labelGap": {
       "css": "14px",
@@ -1800,7 +1800,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "labelHeight": {
       "css": "44px",
@@ -1820,7 +1820,7 @@
           "v": 48
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "labelWeight": {
       "css": "650",
@@ -1845,7 +1845,7 @@
           "v": 600
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "switchWidth": {
       "css": "50px",
@@ -1860,7 +1860,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "switchHeight": {
       "css": "30px",
@@ -1875,7 +1875,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "switchRadius": {
       "css": "15px",
@@ -1890,7 +1890,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "switchOutline": {
       "css": "inset 0 0 0 2px rgba(var(--k),.65)",
@@ -1918,7 +1918,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "knobInset": {
       "css": "6px",
@@ -1933,7 +1933,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "knobSize": {
       "css": "18px",
@@ -1948,7 +1948,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "knobRadius": {
       "css": "50%",
@@ -1963,7 +1963,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "knobOffOpacity": {
       "css": ".75",
@@ -1978,7 +1978,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "knobOn": {
       "css": "26px",
@@ -1993,7 +1993,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "knobOnOpacity": {
       "css": "1",
@@ -2008,7 +2008,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "switchDisabled": {
       "css": ".5",
@@ -2023,7 +2023,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "focusRing": {
       "css": "2px solid var(--fg)",
@@ -2052,7 +2052,7 @@
           "v": "focus"
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "focusOffset": {
       "css": "2px",
@@ -2077,7 +2077,7 @@
           "v": "focus"
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "focusInset": {
       "css": "-6px",
@@ -2102,7 +2102,7 @@
           "v": "focus"
         }
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "narrow": {
       "css": "(max-width:640px)",
@@ -2117,7 +2117,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "phoneBottom": {
       "css": "10px",
@@ -2132,7 +2132,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "phoneSides": {
       "css": "20px",
@@ -2147,7 +2147,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "phoneMaxHeight": {
       "css": "calc(100vh - 20px)",
@@ -2162,7 +2162,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "phonePadding": {
       "css": "16px 18px 4px",
@@ -2182,7 +2182,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "phoneLinksGap": {
       "css": "0 14px",
@@ -2202,7 +2202,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "phoneTitlePadding": {
       "css": "0 0 6px",
@@ -2222,7 +2222,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "phoneChoicesPaddingTop": {
       "css": "14px",
@@ -2237,7 +2237,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "phoneFirstPadding": {
       "css": "18px",
@@ -2252,7 +2252,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "iconPaper": {
       "css": "#fff",
@@ -2272,7 +2272,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "iconBlue": {
       "css": "#0066ff",
@@ -2292,7 +2292,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     },
     "linkGap": {
       "css": "  ",
@@ -2358,7 +2358,7 @@
       "android": {
         "draws": "exact"
       },
-      "status": "awaiting-owner"
+      "status": "approved"
     }
   },
   "screens": [
@@ -2399,7 +2399,17 @@
           "element": "how many companies would receive data",
           "keys": [
             "text.receives",
-            "text.receives.abroad"
+            "text.receives.abroad",
+            "text.receives.1",
+            "text.receives.2",
+            "text.receives.3",
+            "text.receives.4",
+            "text.receives.5",
+            "text.receives.6",
+            "text.receives.7",
+            "text.receives.8",
+            "text.receives.9",
+            "text.receives.10"
           ],
           "when": "rule.texts === eu && config.recipients"
         },

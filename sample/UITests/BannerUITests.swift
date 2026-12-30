@@ -257,7 +257,7 @@ final class BannerUITests: XCTestCase {
         try launch(answer: "answer-eu")
         _ = appears("accept_all")
         let words = app.textViews["words"].value as? String ?? ""
-        XCTAssertTrue(words.contains("Companies that would receive personal data: 2."), words)
+        XCTAssertTrue(words.contains("Two companies would receive personal data."), words)
         XCTAssertTrue(words.contains("outside the European Economic Area"), words)
         picture("sentences-europe")
     }

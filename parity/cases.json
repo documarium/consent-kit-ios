@@ -3222,7 +3222,7 @@
       "ownReopenLink": false,
       "measuringSold": false,
       "expect": {
-        "lead": "Allow tracking for measuring how the app is used and personalised ads? Companies that would receive personal data: 3. It may be processed outside the European Economic Area. You can withdraw your consent at any time in ",
+        "lead": "Allow tracking for measuring how the app is used and personalised ads? Three companies would receive personal data. It may be processed outside the European Economic Area. You can withdraw your consent at any time in ",
         "end": ", in the app’s settings.",
         "settings": "Privacy choices",
         "notice": "Shop uses tracking for measuring how the app is used and personalised ads.",
@@ -3265,7 +3265,7 @@
       "ownReopenLink": false,
       "measuringSold": false,
       "expect": {
-        "lead": "Allow tracking for measuring how the app is used and personalised ads? Companies that would receive personal data: 1. You can withdraw your consent at any time in ",
+        "lead": "Allow tracking for measuring how the app is used and personalised ads? One company would receive personal data. You can withdraw your consent at any time in ",
         "end": ", in the app’s settings.",
         "settings": "Privacy choices",
         "notice": "Shop uses tracking for measuring how the app is used and personalised ads.",
