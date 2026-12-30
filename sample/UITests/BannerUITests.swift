@@ -219,11 +219,15 @@ final class BannerUITests: XCTestCase {
         app.swipeUp()
         app.swipeUp()
         picture("choices-sideways-end")
-        // By its frame: sideways, the link inside it gives no point to press.
-        let policy = app.textViews["policy"]
+        // By its frame: sideways, the link gives no point to press.
+        let policy = app.descendants(matching: .any).matching(identifier: "policy").firstMatch
         XCTAssertTrue(policy.exists, "no policy link")
-        XCTAssertTrue(app.windows.firstMatch.frame.contains(policy.frame),
-                      "policy at the end: \(policy.frame)")
+        // Below the choices, and clear of the card's foot.
+        let screen = app.windows.firstMatch.frame
+        XCTAssertGreaterThanOrEqual(policy.frame.minY, button("reject_all").frame.maxY,
+                                    "policy at the end: \(policy.frame)")
+        XCTAssertLessThanOrEqual(policy.frame.maxY, screen.maxY - 40,
+                                 "policy at the end: \(policy.frame)")
         button("reject_all").tap()
         gone("reject_all")
         XCTAssertEqual(allowed, "nothing")
@@ -292,7 +296,7 @@ final class BannerUITests: XCTestCase {
         picture("sentences-switzerland")
     }
 
-    /// A switch behind the held choices is scrolled clear of them, and its tap presses no choice.
+    /// A switch behind the held choices can be scrolled clear of them, and its tap presses none.
     func testSidewaysASwitchBehindTheChoicesCanBeReached() throws {
         try launch(answer: "answer-eu")
         _ = appears("accept_all")
@@ -312,8 +316,8 @@ final class BannerUITests: XCTestCase {
         picture("choices-sideways-switch-clear")
         XCTAssertLessThanOrEqual(marketing.frame.maxY, button("reject_all").frame.minY,
                                  "the switch stays behind the choices")
-        // The element is the whole row; only the switch, at its right end, takes a tap.
-        marketing.coordinate(withNormalizedOffset: CGVector(dx: 0.96, dy: 0.5)).tap()
+        // Scrolled clear first, as a person would: the held choices take the touches over them.
+        marketing.tap()
         picture("choices-sideways-switch")
         XCTAssertTrue(button("save").exists, "a choice was pressed")
         XCTAssertEqual(marketing.value as? String, "1")

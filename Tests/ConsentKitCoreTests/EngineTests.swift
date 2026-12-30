@@ -593,6 +593,26 @@ final class EngineTests: XCTestCase {
         return e
     }
 
+    func testAChoiceIsKeptForAsLongAsOurAnswerSays() {
+        let day: Int64 = 24 * 60 * 60_000
+        let phone = Phone()
+        var answered = JSON.parse(answer("answer-eu"))!.object!
+        answered["days"] = .number(184)
+        phone.answerText = JSON.object(answered).text
+        let e = started(phone)
+        let s = Screen()
+        e.openChoices(s)
+        e.choose(s.windows[0].drawn, "accept_all")
+        let chosen = phone.now
+
+        // With no connection, the time kept with the answer still holds.
+        phone.online = false
+        phone.now = chosen + 183 * day
+        XCTAssertEqual([.analytics, .marketing], allowed(started(phone)))
+        phone.now = chosen + 185 * day
+        XCTAssertEqual([], allowed(started(phone)))
+    }
+
     func testANewAppKeyKeepsEarlierRefusalsAndNeverAYes() {
         let phone = Phone()
         phone.answerText = answer("answer-us")
