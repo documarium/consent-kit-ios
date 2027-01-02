@@ -79,7 +79,7 @@ struct ChoicesCard: View {
                 .padding(.top, Look.wideMargin[0])
                 .padding(.bottom, Look.wideMargin[2])
         case "the California line":
-            linked(californiaLine, width, "limit")
+            linked(californiaLine, width, "limit").padding(.bottom, Look.introGap)
         case "a purpose: its name, its switch, its sentence, its scripts, the signal\u{2019}s lock":
             ForEach(window.purposes, id: \.purpose.rawValue) { purpose($0, width) }
         case "the companies that receive data":
