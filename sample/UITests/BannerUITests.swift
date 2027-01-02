@@ -272,6 +272,11 @@ final class BannerUITests: XCTestCase {
         let right = app.staticTexts["do-not-sell-right"]
         XCTAssertTrue(right.exists)
         XCTAssertTrue(right.label.contains("company behind an app"), right.label)
+        // Room between the sentence under the button and the line above the first switch.
+        let limit = app.textViews["limit"]
+        XCTAssertTrue(limit.waitForExistence(timeout: 10))
+        let first = app.switches["switch-analytics"]
+        XCTAssertGreaterThanOrEqual(first.frame.minY - limit.frame.maxY, 10)
         picture("sentences-california")
     }
 
